@@ -15,16 +15,13 @@ var artist_ejdic = {
 ,"45acp" : "45ACP"
 ,"4uu" : "4UU"
 ,"r-wade" : ["70B", "R.c.W.d"]
-,"8000" : ["はっせん", "8000"]
 ,"846gou" : "846号"
 ,"92m" : "92M"
 ,"a.k" : "A・K"
 ,"a1" : "A1"
 ,"ab" : "AB"
 ,"abbb" : "ABBB"
-,"abu" : "ABU"
 ,"acid.909" : "Acid・909"
-,"agape" : "Agape"
 ,"ak" : "AK"
 ,"akr" : "AKR"
 ,"alber" : "Alber"
@@ -63,38 +60,28 @@ var artist_ejdic = {
 ,"gggg" : "GGGG"
 ,"ggi" : "GGぃ"
 ,"gmkj" : "GMKJ"
-,"gody" : "Gody"
-,"gorani" : "Gorani"
 ,"gsus" : "GSUS"
 ,"gun" : "GUN"
 ,"h.you" : ["H・YOU", "H.you"]
 ,"h9" : "H9"
 ,"ham" : "HAM"
 ,"hb" : "HB"
-,"hellap" : "hellaP"
 ,"tsusauto" : "ＨＧＴラボ"
-,"hg chagawa" : "HG茶川"
 ,"h-h" : "H-H"
 ,"hirno" : "Hirno"
-,"hiviki.n" : ["Hiviki N", "HivikiN", "時丸佳久"]
-,"hiya" : "Hiya"
 ,"h-magic" : "H-magic"
 ,"hroz" : "Hroz"
 ,"hydrant" : "HYDRANT"
-,"hyji" : "灰司"
 ,"i" : "I"
 ,"i4u" : "I4U"
 ,"iapoc" : "IAPOC"
 ,"ii" : "I・I"
 ,"is" : ["iS", "椅子"]
 ,"j" : "J"
-,"jacky" : "Jacky"
 ,"jj.jj" : "JJ.JJ"
 ,"jjune" : "JJune"
 ,"jmao" : "JMao睫毛"
 ,"jmg" : "JMG"
-,"joe dandis" : "JOE DANDIS"
-,"john.t.h." : "JOHN.T.H"
 ,"jp06" : "JP06"
 ,"jun686" : "Jun686"
 ,"k.a.r" : "K.A.R"
@@ -105,11 +92,9 @@ var artist_ejdic = {
 ,"kdash" : ["K/DASH", "K／DASH"]
 ,"kinn" : "KINN"
 ,"kloah" : ["Kloah", "クロア13"]
-,"niwa yukari" : ["KOALA", "生皮ＫＯＡＬＡ"]
 ,"ks" : "KS"
 ,"kumasteam" : "KumaSteam"
 ,"kuutamo" : "KUUTAMO"
-,"k-ko" : "K子"
 ,"laika" : "LAIKA"
 ,"lien" : "Lien"
 ,"lin" : "LIN"
@@ -118,25 +103,19 @@ var artist_ejdic = {
 ,"lupus" : ["LUPUS", "中嶋るぷす"]
 ,"m-5" : "M-5"
 ,"mak" : "MAK"
-,"marcy dog" : "MARCYどっぐ"
 ,"megus" : "MEGU'S"
-,"mgmee" : "MGMEE"
-,"mg joe" : ["MGジョー", "マシンガンジョー"]
 ,"m-hiro" : "M-HIRO"
 ,"mild7" : "MILD7"
 ,"mine" : "MINE"
 ,"minitity" : "MINITITY"
 ,"min-naraken" : "MIN-NARAKEN"
-,"miss black" : "MISS BLACK"
 ,"mk" : "MK"
 ,"ml" : "ML"
 ,"milkexplorer" : "MLKx"
 ,"mmchair" : "MM"
 ,"m-max" : "M-MAX"
 ,"mogg" : "Mogg"
-,"momomo" : ["momomo", "ももも合衆国"]
 ,"mondo.k" : "MONDO.K"
-,"mon-mon" : "MON-MON"
 ,"moo" : "Moo"
 ,"mr.lostman" : "Mr.Lostman"
 ,"mr.way" : "Mr.way"
@@ -144,12 +123,7 @@ var artist_ejdic = {
 ,"mu." : "MU"
 ,"muk" : "MUK"
 ,"mumu" : "MUMU"
-,"muta no yoi oniku" : "mutaの良いお肉"
-,"m ecchi kei" : "Mえっち系"
-,"mda starou" : "MだSたろう"
-,"n.o. chachamaru" : ["N.O.ちゃちゃ丸", "N.O-茶々丸"]
 ,"n820" : ["えぬはに", "N820"]
-,"nadare" : "NADARE"
 ,"nago.k" : "NAGO.K"
 ,"nandz" : "NandZ"
 ,"nas-o" : "NAS-O"
@@ -157,42 +131,20 @@ var artist_ejdic = {
 ,"newmen" : "NEWMEN"
 ,"newpix" : "NEWPIX"
 ,"ni theta" : "Niθ"
-,"no.gomes" : "NO.ゴメス"
-,"nobu-chin" : "Nobu-Chin"
-,"nodame" : ["nod飴", "天野どん"]
 ,"noe" : "Noe"
 ,"noise" : "Noise"
 ,"nom" : "Nom"
 ,"nr" : "NR"
 ,"nt00" : "NT00"
 ,"ntntgngn" : "NTNTGNGN"
-,"nyan" : ["NYAN", "祥寺はるか"]
-,"nylon" : "ナイロン"
 ,"o.ri" : "O.Ri"
 ,"o3zone" : "O3zone"
-,"oda koziki" : "oda古事記"
-,"ogataaz" : ["Ogata Az", "OgataAz"]
-,"outa" : "OH太"
 ,"oka" : "OKA"
 ,"p19" : "P19"
-,"pacific" : "PACIFIC"
-,"paint robo" : "ペイントロボ"
-,"paradise d" : ["PARADISE“D”", "PARADISE\"D\""]
-,"nathaniel pennel" : "Pennel"
-,"pennel" : "Pennel"
-,"penguindou" : ["PEN吟堂", "筆吟堂"]
-,"philly" : "Philly"
-,"pikazo" : "Pikazo"
-,"pin vice" : "PIN・VICE"
 ,"pj-1" : ["PJ-1", "高崎隆"]
-,"plum" : "ぷらむ"
 ,"polier" : "POLIER"
-,"ponpon" : "PONPON"
 ,"prhs" : "Prhs"
-,"prime" : "Prime"
-,"proper" : "PROPER"
 ,"p-chan" : "Pちゃん"
-,"q" : "Q"
 ,"q-gaku" : "Q-Gaku"
 ,"qndebaser" : "qNdEbASeR"
 ,"qpman" : "QPMAN"
@@ -207,7 +159,6 @@ var artist_ejdic = {
 ,"reys" : ["REY’s.", "REY'S."]
 ,"re shimashima" : "Re:しましま"
 ,"rhasta" : "Rhasta"
-,"ribyuhki" : ["Rib:y[uhki]", "リブユウキ"]
 ,"rin-45 degrees celsius" : ["Rin-45C", "Rin-45℃"]
 ,"rinrin" : "RINRIN"
 ,"road" : "Road"
@@ -224,7 +175,6 @@ var artist_ejdic = {
 ,"shock-art" : "Shock-Art"
 ,"shuko" : "SHUKO"
 ,"sian" : "Sian"
-,"sid daisuke" : ["士土大介", "士土美紗子"]
 ,"sinensian" : "Sinensian"
 ,"sin-go" : "Sin-Go"
 ,"sink" : "SINK"
@@ -266,6 +216,7 @@ var artist_ejdic = {
 ,"kobayashi sara" : ["TEN CATE", "小林紗良", "鴣羽翔", "こばしょー"]
 ,"tenkla" : ["tenkla", "土居坂崎"]
 ,"tenyati" : "TenYati"
+,"thalia" : "Thalia"
 ,"thor" : "THOR"
 ,"tj-type1" : "TJ-type1"
 ,"tks" : "TKS"
@@ -312,11 +263,10 @@ var artist_ejdic = {
 ,"ziran" : "ZIRAN"
 ,"zol" : ["ZOL", "キャプテン・キーゼル", "めんげれくん"]
 ,"zukiki" : "ZUKI樹"
-,"zummy" : "Zummy"
-,"z-ton" : "Zトン"
 ,"aako" : "あ～こ"
 ,"arthurs trike" : "アーサーストライク"
 ,"arsenal" : ["アーセナル", "左倉かなを"]
+,"a-ta" : "アータ"
 ,"art post" : "アート・ポスト"
 ,"aa mou souiu koto ni naru" : "ああもうそういうことになる"
 ,"r" : "あーる。"
@@ -448,6 +398,7 @@ var artist_ejdic = {
 ,"aono daioh" : "あおのだいおー"
 ,"aoha" : "あおは"
 ,"aoba ei" : "青葉エイ"
+,"aoba soyogi" : "青羽そよぎ"
 ,"ao banana" : "青ばなな"
 ,"aoba hachi" : "青葉はち"
 ,"ao madousi" : "蒼惑う子"
@@ -514,7 +465,6 @@ var artist_ejdic = {
 ,"akatsuki katsuie" : "暁勝家"
 ,"akatsuki shion" : "あかつきしおん"
 ,"akatsuki hiziri" : "あかつき聖"
-,"akatsuki mao" : "あかつきまお"
 ,"akatsuki myuuto" : "赤月みゅうと"
 ,"akanagi" : ["AKANAGI", "あかなぎ"]
 ,"akana meiko" : "赤名芽衣子"
@@ -526,8 +476,10 @@ var artist_ejdic = {
 ,"akaneya" : "茜屋"
 ,"akabashi" : "アカバシ"
 ,"akabane" : "アカバネ"
+,"akahara imori" : "赤波羅いもり"
 ,"akahito" : "赤人"
 ,"akahira kirin" : ["あかひらきりん", "あかひら"]
+,"agape" : "Agape"
 ,"akahoshi kenji" : "赤星健次"
 ,"akamaru jyunya" : "あかまる純也"
 ,"akari kyousuke" : "あかりきょうすけ"
@@ -545,6 +497,7 @@ var artist_ejdic = {
 ,"akizawa kazuhiko" : "秋澤和彦"
 ,"akishima shun" : "昭嶋しゅん"
 ,"akishiro akino" : "秋白秋乃"
+,"akisuko" : "あきすこ"
 ,"aki suzuki" : ["秋鈴木", "猫都夏椅"]
 ,"akisoba" : "秋蕎麦"
 ,"akizora sawayaka" : "秋空さわやか"
@@ -562,6 +515,7 @@ var artist_ejdic = {
 ,"akitsu mikami" : "現津みかみ"
 ,"akito" : "Akito"
 ,"akinaie" : "春夏冬工"
+,"akinaga nao" : "秋永なお"
 ,"akino komichi" : "秋乃こみち"
 ,"akino shin" : "あきのしん"
 ,"akino subaru" : "秋野すばる"
@@ -572,7 +526,6 @@ var artist_ejdic = {
 ,"akiha" : ["あきは@", "akiha"]
 ,"akiha at" : "あきは＠"
 ,"akiba nagi" : ["秋葉凪樹", "秋葉凪人"]
-,"akiba maou" : "秋葉魔王"
 ,"akiba ryu" : "暁葉龍"
 ,"akiba wataru" : "秋葉わたる"
 ,"akihiko" : "あきひこ"
@@ -604,7 +557,6 @@ var artist_ejdic = {
 ,"akutenkou" : "悪天候"
 ,"aguni" : "あぐに"
 ,"akuno toujou" : "悪の東杖"
-,"akubinium" : "あくびにうむ"
 ,"akubine kokoro" : "阿久美寝心"
 ,"acbins" : "あくびんす"
 ,"akuma" : ["A☆くま", "あくま"]
@@ -627,6 +579,7 @@ var artist_ejdic = {
 ,"asaomi shimura" : "あさおみ志群"
 ,"asaka" : "安佐川"
 ,"asaga aoi" : "浅賀葵"
+,"asakaze abyss" : "朝風あびす"
 ,"asakaze maron" : "浅風まろん"
 ,"asakatsu teishoku" : "あさかつ定食"
 ,"asagami" : "あさがみ"
@@ -717,6 +670,7 @@ var artist_ejdic = {
 ,"asuka yumiki" : ["飛鳥弓樹", "飛鳥", "やまぐちみゆき"]
 ,"asuka rina" : "飛鳥梨菜"
 ,"asuka nashina" : "飛鳥梨菜"
+,"asuka ren" : "飛鳥蓮"
 ,"azuki kurenai" : "あずき紅"
 ,"azukiko" : "あずきこ"
 ,"azusa m" : "azusa_m"
@@ -793,6 +747,7 @@ var artist_ejdic = {
 ,"abayama" : "あばやま"
 ,"abi" : "あび"
 ,"avis" : "あびすぽっと"
+,"abu" : "ABU"
 ,"af kuro" : "アフ黒"
 ,"new ab" : ["亜部脳丸", "にゅ～AB", "亞部脳丸", "あ～び～NORMAL", "にゅーAB"]
 ,"abu hyaku" : "あぶひゃく"
@@ -814,11 +769,13 @@ var artist_ejdic = {
 ,"abe ryu" : "悪部瑠"
 ,"ahen" : "AHEN"
 ,"appendix" : "AppendiX"
+,"apoidea" : "Apoidea"
 ,"afostar-san" : "あほすたさん"
 ,"ahobaka" : "AHOBAKA"
 ,"abo manten" : "阿保満天"
 ,"amama" : "あまあま"
 ,"amaama" : "天2"
+,"amairo ayame" : "甘色アヤメ"
 ,"amaori tatsuki" : "天織龍樹"
 ,"amagai yukino" : "天海雪乃"
 ,"amagaeru" : "あまがえる"
@@ -835,7 +792,6 @@ var artist_ejdic = {
 ,"amakusa tobari" : "天草帳"
 ,"amakuchi" : "甘口"
 ,"amakura" : "アマクラ"
-,"amaguri cho-ko" : ["天栗ちょーこ", "甘栗ちょーこ"]
 ,"amasaka takashi" : "天坂隆志"
 ,"amazato" : "雨砂糖"
 ,"amashoku" : "あましょく"
@@ -994,6 +950,7 @@ var artist_ejdic = {
 ,"aramaki shake" : "新巻鮭"
 ,"aran rei" : ["阿乱レイ", "阿乱霊", "アラン霊"]
 ,"ari" : "あり"
+,"aria." : "ありあ。"
 ,"ariichi kyuu" : "有一九"
 ,"ariesu watanabe" : "ありえす渡辺"
 ,"arika" : "ARIKA"
@@ -1089,6 +1046,7 @@ var artist_ejdic = {
 ,"announ" : "暗ノ吽"
 ,"anno hideaki" : "庵野秀明"
 ,"annomike" : "あんのみけ"
+,"anbowl" : "あんぼーる"
 ,"anma" : "安間"
 ,"anmitsu sou" : "あんみつ草"
 ,"anmo night" : "暗藻ナイト"
@@ -1130,6 +1088,7 @@ var artist_ejdic = {
 ,"senjou maiko" : "戦上まい子"
 ,"ikusa ryuji" : "いくさりゅうじ"
 ,"ixianim" : "イクシアニム"
+,"ixy" : "Ixy"
 ,"ikujinashi no fetishist" : "いくじなしのフェティシスト"
 ,"ikuta takanon" : "いくたたかのん"
 ,"iguchi sentarou" : "井口千太郎"
@@ -1212,8 +1171,6 @@ var artist_ejdic = {
 ,"izumi tsubasu" : "和泉つばす"
 ,"izuminoaru" : "イズミノアル"
 ,"izumi hiro 4gou" : "伊豆美尋4号"
-,"izumi hiroshi" : "和泉ひろし"
-,"izumi hiroshi 4 gou" : "伊豆美尋4号"
 ,"izumi makoto" : "泉水真琴"
 ,"izumi mahiru" : "泉まひる"
 ,"izumi banya" : ["和泉万夜", "inkey"]
@@ -1261,7 +1218,6 @@ var artist_ejdic = {
 ,"ichiki tomoe" : "壱樹ともえ"
 ,"ichigin" : "いちぎん"
 ,"kameyoshi ichiko" : ["いちこ", "亀吉いちこ"]
-,"ichico" : ["いちこ", "亀吉いちこ"]
 ,"ichigo" : "いちご"
 ,"ichiko" : ["いちこ", "亀吉いちこ"]
 ,"ichigoh" : "1号"
@@ -1478,7 +1434,6 @@ var artist_ejdic = {
 ,"uirou" : "うぃろう"
 ,"wing bird" : "WING☆BIRD"
 ,"winter" : "うぃんたぁ"
-,"uuizumi" : "うういずみ"
 ,"umon" : "ウーモン"
 ,"u-ring" : "うーりん"
 ,"uekan" : "うえかん"
@@ -1505,6 +1460,7 @@ var artist_ejdic = {
 ,"uemukai dai" : "上向だい"
 ,"ueyama yousuke" : ["うえやま洋介犬", "うえやま洋介"]
 ,"uo" : "うお"
+,"uouo" : "うおうお"
 ,"uousaoh" : "魚ウサ王"
 ,"uo denim" : "魚デニム"
 ,"uona telepin" : "うおなてれぴん"
@@ -1544,7 +1500,6 @@ var artist_ejdic = {
 ,"usi" : ["USI", "usi"]
 ,"ujiie moku" : "氏家もく"
 ,"ushio kiyoshi" : "潮汐きよし"
-,"ushikani gassen" : "牛蟹合戦"
 ,"uziga waita" : ["氏賀Y太", "氏賀涌太"]
 ,"ushi kousen" : "牛工船"
 ,"ujishiba takako" : ["氏柴貴子", "氏柴貴鼓"]
@@ -1711,7 +1666,6 @@ var artist_ejdic = {
 ,"urotan" : "うろたん"
 ,"urotsuki" : "うろつき"
 ,"urozuki akira" : "宇路月あきら"
-,"uwabaki hakutarou" : "上履伯太郎"
 ,"uwa bami" : "卯和馬実"
 ,"un equals shokutarou" : "うん＝食太郎"
 ,"untue" : "ウンツエ"
@@ -1724,6 +1678,7 @@ var artist_ejdic = {
 ,"eiji" : "Eiジ"
 ,"eisen" : "英戦"
 ,"eichi" : ["Eichi", "永地"]
+,"hg chagawa" : "HG茶川"
 ,"h dash" : "エイチダッシュ"
 ,"a-10" : "A-10"
 ,"eightman" : "えいとまん"
@@ -1776,6 +1731,7 @@ var artist_ejdic = {
 ,"enishi" : "えにし"
 ,"enu" : "ゑぬ"
 ,"enu-yamayama" : "えぬーやまやま"
+,"n.o. chachamaru" : ["N.O.ちゃちゃ丸", "N.O-茶々丸"]
 ,"eno akira" : "えのあきら"
 ,"enoka" : "江ノカ"
 ,"enoki" : "えのき"
@@ -1795,7 +1751,9 @@ var artist_ejdic = {
 ,"ebi ebi" : "エビエビ"
 ,"eb110ss" : "EB110SS"
 ,"omitsu" : ["えびおみつ", "さとうみつ"]
+,"ebiken" : "エビケン"
 ,"ebisu" : "えびす"
+,"ebisujima misato" : "戎島実里"
 ,"ebisubashi seizou" : "戎橋政造"
 ,"ebisumaru" : "恵比寿丸"
 ,"abzome" : "エビゾメ"
@@ -1807,6 +1765,7 @@ var artist_ejdic = {
 ,"ehime iyo" : ["愛媛伊代", "愛媛イヨ", "愛媛伊予"]
 ,"f mushoku" : "F無職"
 ,"ema" : "絵魔"
+,"emaki" : "えまき"
 ,"emina" : "えみーな"
 ,"emine kendama" : "遠峰犬玉"
 ,"emily" : "Emily"
@@ -1814,7 +1773,9 @@ var artist_ejdic = {
 ,"emu" : "ゑむ"
 ,"emua" : "えむあ"
 ,"m and m" : "M＆M"
+,"m ecchi kei" : "Mえっち系"
 ,"emuo" : "えむお"
+,"mda starou" : "MだSたろう"
 ,"emuten" : "えむテン"
 ,"emupii" : "えむぴい"
 ,"emumiya nyamu" : "えむみやにゃむ"
@@ -1825,7 +1786,6 @@ var artist_ejdic = {
 ,"emon" : "衛門"
 ,"emons" : "えもんず"
 ,"eriko yuka" : "絵莉子有香"
-,"eryu" : "えりゅ"
 ,"el" : "EL"
 ,"el bondage" : ["エル・ボンデージ", "エル・ボンテージ", "牧村みき"]
 ,"eruu" : "えるう"
@@ -1857,6 +1817,7 @@ var artist_ejdic = {
 ,"endou risawo" : "遠藤りさを"
 ,"endori" : "えんどり"
 ,"endles" : "炎℃れす"
+,"ennorei" : "円之怜"
 ,"endou okito" : ["袁藤沖人", "おはぎさん"]
 ,"enpuro" : "えんぷろ"
 ,"enya maru" : "円谷まる"
@@ -1872,6 +1833,7 @@ var artist_ejdic = {
 ,"oujano kaze" : "王者之風"
 ,"ouse aya" : "逢瀬絢"
 ,"ousono wataru" : "桜園わたる"
+,"outa" : "OH太"
 ,"ouchi kaeru" : ["楝蛙", "御家かえる"]
 ,"sakurazuki masaru" : "桜月マサル"
 ,"outou chieri" : ["桜桃千絵里", "無洗米"]
@@ -1947,7 +1909,6 @@ var artist_ejdic = {
 ,"ohtsuki suzuki" : "大槻涼樹"
 ,"ootsuki nekoji" : "大槻ネコヂ"
 ,"ootsuki hiroko" : "大槻弘子"
-,"ootsuki miu" : "大槻ミゥ"
 ,"ootsuki michiro" : "大槻ミチロヲ"
 ,"ohtsuki yasuhiko" : "大槻保彦"
 ,"ootsuki wataru" : "大月渉"
@@ -1960,6 +1921,7 @@ var artist_ejdic = {
 ,"oonuki makuri" : "大貫まくり"
 ,"ohnuma hiroshi" : "おおぬまひろし"
 ,"oono" : "オオノ"
+,"ohno kanae" : "大野かなえ"
 ,"oono tetsuya" : "大野哲也"
 ,"oono yasuyuki" : "大野安之"
 ,"over line" : "オーバーライン"
@@ -2006,6 +1968,7 @@ var artist_ejdic = {
 ,"gyotoukotsu" : ["OKASIRA", "魚頭骨"]
 ,"oka sundome" : "岡すんどめ"
 ,"ogata" : "Ogata"
+,"ogataaz" : ["Ogata Az", "OgataAz"]
 ,"okada kazuto" : "岡田和人"
 ,"ogata gatarou" : ["オガタガタロー", "がたやん"]
 ,"okada kou" : "岡田コウ"
@@ -2129,6 +2092,8 @@ var artist_ejdic = {
 ,"otakuda takumi" : "緒択田たくみ"
 ,"ootsuka mahiro" : ["大塚まひろ", "オタクビーム"]
 ,"oda kenichi" : "おだけんいち"
+,"oda koziki" : "oda古事記"
+,"apart" : "おだねるapart"
 ,"otabe sakura" : "おたべさくら"
 ,"odawara hakone" : "オダワラハコネ"
 ,"ochi gento" : "越智源斗"
@@ -2253,6 +2218,7 @@ var artist_ejdic = {
 ,"oroneko" : "おろねこ"
 ,"owari umeshige" : "尾張ウメシゲ"
 ,"owari ningen" : "おわりにんげん"
+,"onkyu" : "オンキュウ"
 ,"onsen nakaya" : "おんせんなかや"
 ,"onsen mikan" : "温泉みかん"
 ,"onda takeshi" : "恩田武史"
@@ -2272,6 +2238,7 @@ var artist_ejdic = {
 ,"kaisen chuui" : "開栓注意"
 ,"kaisenbatake no yuu" : "海鮮畑の遊"
 ,"kaida bora" : "廻田ぼら"
+,"kaidiu" : "かいぢう"
 ,"kaiduka" : "かいづか"
 ,"kaitenfude" : "回転筆"
 ,"kaidou j1" : "蚕堂j1"
@@ -2489,6 +2456,7 @@ var artist_ejdic = {
 ,"guts shihan" : "ガッツ師範"
 ,"guts no kani" : "ガッツ師範"
 ,"gattsun" : "ガッツン"
+,"katsuto" : "かつと"
 ,"kappa" : "かっぱ"
 ,"kappa yoshimi" : "かっぱよしみ"
 ,"kappipe" : "かっぴぺ"
@@ -2582,6 +2550,7 @@ var artist_ejdic = {
 ,"kabu teriko" : "かぶてりこ"
 ,"kaburana" : "かぶらな"
 ,"gabri-l" : "雅舞罹-L"
+,"kabe tarou" : "かべ太郎"
 ,"kaho" : "香穂"
 ,"kapo" : "カポ"
 ,"kabocha" : "南瓜"
@@ -2742,6 +2711,7 @@ var artist_ejdic = {
 ,"kawamoto hiroshi" : ["かわもとひろし", "河本ひろし"]
 ,"kawamoto yoshiki" : "川本良樹"
 ,"kawamori misaki" : "かわもりみさき"
+,"kawayoi" : "かわよい"
 ,"kawara keisuke" : ["瓦敬助", "三部敬", "三部けい"]
 ,"kawarazaki harurou" : ["河原崎晴郎", "河原崎はるろー"]
 ,"kawarajima koh" : ["かわらじま晃", "かわらじまコウ"]
@@ -2833,6 +2803,7 @@ var artist_ejdic = {
 ,"kigetu miya" : "キゲツミヤ"
 ,"kiken shisou" : "危険思想"
 ,"peko" : ["peko", "きか", "きこ"]
+,"kigome" : "きごみー"
 ,"kisa kazuyuki" : "吉舎和幸"
 ,"kisaki saki" : ["きさきさき", "キサキサキ"]
 ,"kisaki sora" : "木咲空"
@@ -3054,6 +3025,7 @@ var artist_ejdic = {
 ,"kirishima hinata" : "霧嶋ひなた"
 ,"kirise mitsuru" : "霧瀬ミツル"
 ,"kiritachi noboru" : "桐立のぼる"
+,"kiritto" : "キリッと"
 ,"kirinama" : "きりなま"
 ,"kirino bonjin" : "桐乃梵人"
 ,"kirino mokutan" : "きりの木炭"
@@ -3101,7 +3073,6 @@ var artist_ejdic = {
 ,"gintarou" : "ぎん太郎"
 ,"gincha" : "銀茶"
 ,"kintoki" : "金時"
-,"kinniku munage" : "筋肉胸毛"
 ,"kinnotama" : ["きんのたま▼", "またのんき▼"]
 ,"ginhaha" : "ぎんハハ"
 ,"kinmedai pink" : "金目鯛ぴんく"
@@ -3127,7 +3098,6 @@ var artist_ejdic = {
 ,"kukado rio" : "九門りお"
 ,"kuga mayuri" : "久我繭莉"
 ,"kugami angning" : "九神杏仁"
-,"kugami annin" : "九神杏仁"
 ,"kugayama mio" : "久雅山美桜"
 ,"kugayama rikako" : "久我山リカコ"
 ,"kugara" : "くがら"
@@ -3150,6 +3120,7 @@ var artist_ejdic = {
 ,"kusayarou" : "草野郎"
 ,"kushikatsu koumei" : "串カツ孔明"
 ,"kushida ashura" : "くしだあしゅら"
+,"kujahumi" : "クジャフミ"
 ,"kujo shima" : "九條しま"
 ,"kujou shirei" : "九条志玲"
 ,"kujou danbo" : "九条だんぼ"
@@ -3202,6 +3173,7 @@ var artist_ejdic = {
 ,"kuba yodomu" : "紅端よどむ"
 ,"nikurotsuchi hoshi" : "くびなが"
 ,"kubukurin" : "九部玖凛"
+,"kuhen10" : "クヘン拾"
 ,"kubo shiyun" : "久保しゆん"
 ,"kubota chihiro" : "久保田チヒロ"
 ,"kuma" : "KUMA"
@@ -3210,7 +3182,6 @@ var artist_ejdic = {
 ,"hanao." : "熊尾もふもふ"
 ,"kumakiti" : "隈吉"
 ,"kumaki toshikazu" : "熊木十志和"
-,"kumakito shikazu" : "熊木十志和"
 ,"kumakou" : "くまこう"
 ,"kumasaka ramao" : "くま坂らま男"
 ,"kumasaku tamizou" : "クマ作民三"
@@ -3362,6 +3333,7 @@ var artist_ejdic = {
 ,"kurozu" : "くろず"
 ,"kurosu gatari" : "黒巣ガタリ"
 ,"kurosugi shinsaku" : "黒杉晋作"
+,"kurosuke" : "黒すけ"
 ,"kuroseimu" : "クロセイム"
 ,"kuroda akimi" : "黒田晶見"
 ,"kuroda ariake" : "黒田有明"
@@ -3405,6 +3377,7 @@ var artist_ejdic = {
 ,"keiki" : "けーき"
 ,"kei cube" : "ケイキューブ"
 ,"kei kei" : "啓々"
+,"k-ko" : "K子"
 ,"keikoto" : "けいこと"
 ,"kei jiei" : ["けいじえい", "KEIJIEI"]
 ,"keijima yuu" : "圭島ゆう"
@@ -3450,7 +3423,9 @@ var artist_ejdic = {
 ,"kemuri haku" : "煙ハク"
 ,"kemosuke" : "けもすけ"
 ,"kemonono" : "けものの★"
+,"kemomimi eki" : "けもみみ駅"
 ,"keraton" : "ケラトン"
+,"kereno" : "けれの"
 ,"kerenme" : "ケレンメ"
 ,"gero" : "げろ"
 ,"gerotan" : "げろたん"
@@ -3480,6 +3455,7 @@ var artist_ejdic = {
 ,"mizuguchi takashi" : "水口鷹志"
 ,"core-suke" : "コア助"
 ,"koayako" : "コアヤアコ"
+,"niwa yukari" : ["KOALA", "生皮ＫＯＡＬＡ"]
 ,"koari" : "小蟻"
 ,"sugou hiroyuki" : ["鯉王", "菅生博倖"]
 ,"koio minato" : ["恋緒みなと", "こいおみなと"]
@@ -3514,7 +3490,7 @@ var artist_ejdic = {
 ,"kousaka tsutomu" : "香坂ツトム"
 ,"kousaka donten" : "高坂曇天"
 ,"kousaka haruka" : "高坂遥"
-,"kouji" : "孝至"
+,"kouji" : ["孝至", "こうじ"]
 ,"koujin kishi" : "光刃騎士"
 ,"kousuke" : "交介"
 ,"kouzenji kei" : "光善寺恵"
@@ -3540,7 +3516,6 @@ var artist_ejdic = {
 ,"koumi takao" : "小海隆夫"
 ,"koume keito" : "小梅けいと"
 ,"koume satsuki" : "小梅さつき"
-,"kouri" : "コウリ"
 ,"kourui" : "紅涙"
 ,"koeda mameko" : "小枝まめ子"
 ,"gorgeous takarada" : ["ゴージャス宝田", "巨砲キャノン"]
@@ -3560,6 +3535,8 @@ var artist_ejdic = {
 ,"koga chiharu" : "古蛾千春"
 ,"koga tsubame" : "古賀燕"
 ,"koganei musashi" : "小金井武蔵"
+,"koga nozomu" : "古賀望"
+,"kogame futsu" : "小亀ふつ"
 ,"koga ryouichi" : "古賀亮一"
 ,"kogawa masayoshi" : "こがわまさよし"
 ,"ogawa renji" : ["小河レンジ", "小河恋時"]
@@ -3635,6 +3612,7 @@ var artist_ejdic = {
 ,"coupe" : "こっぺ"
 ,"koppe" : "こっぺ"
 ,"koppori nama beer" : "こっぽり生ビール"
+,"gody" : "Gody"
 ,"kodeida" : "こでぃだ"
 ,"goten" : "ごてん"
 ,"kotengu" : "コテング"
@@ -3653,6 +3631,7 @@ var artist_ejdic = {
 ,"kotogi raura" : "ことぎ蘭浦"
 ,"kotoko" : "古都子"
 ,"cotoji" : "琴慈"
+,"kotojima motoki" : "琴島もとき"
 ,"kotono wakako" : "琴の若子"
 ,"kotoba ai" : "コトバアイ"
 ,"kotobuki" : "ことぶき"
@@ -3683,7 +3662,6 @@ var artist_ejdic = {
 ,"konoshige" : "コノシゲ"
 ,"conodonts" : "このどんと"
 ,"konohana" : "此花"
-,"konoma kazuho" : "孤ノ間和歩"
 ,"konoma waho" : "このま和歩"
 ,"konomi" : ["konomi", "きのこのみ"]
 ,"gomenne konomichi" : "此路あゆみ"
@@ -3730,7 +3708,6 @@ var artist_ejdic = {
 ,"komagome" : "駒込"
 ,"goma gorilla" : "ごまゴリラ"
 ,"goma satoshi" : "ごまさとし"
-,"gomatamago" : "ゴマタマゴ"
 ,"komatsu" : "こまつ"
 ,"komatsubara kumamochi" : "小松原くまもち"
 ,"komano mako" : "狛野まこ"
@@ -3739,6 +3716,7 @@ var artist_ejdic = {
 ,"kome" : "コミー"
 ,"comizuk" : "こみずく"
 ,"komi zumiko" : "コミズミコ"
+,"comichi pota" : "こみちぽた"
 ,"comiching" : "こみちん"
 ,"komine tsubasa" : ["小峯つばさ", "五割引中"]
 ,"komiya yuuta" : ["小宮裕太", "御堂明日香"]
@@ -3766,6 +3744,7 @@ var artist_ejdic = {
 ,"koyama harutarou" : "コヤマハルタロウ"
 ,"koyuki" : ["KOYUKI", "小雪"]
 ,"collagen" : "コラーゲン"
+,"gorani" : "Gorani"
 ,"corundum" : "こらんだむ"
 ,"koriinio" : "コリーニオ"
 ,"korie riko" : "梱枝りこ"
@@ -3812,7 +3791,6 @@ var artist_ejdic = {
 ,"konmori" : "こんもり"
 ,"sir loin" : "サー・ロイン"
 ,"saaga miono" : "サーガ・ミオノ"
-,"13.dreizehn" : "13.DREIZEHN"
 ,"the amanoja9" : ["The Amanoja9", "Amanoja9"]
 ,"saiou ga ushi" : ["塞翁が牛", "牛蟹合戦"]
 ,"saiogauma" : "さいおがうま"
@@ -3822,6 +3800,7 @@ var artist_ejdic = {
 ,"saiga ryuu" : "さいがりゅう"
 ,"saikawa yusa" : "さいかわゆさ"
 ,"saiki eisei" : "彩樹衛生"
+,"psyche key" : "斉木景"
 ,"saiki keita" : "サイキケイタ"
 ,"saiki makiko" : "斉木マキコ"
 ,"saikyou soujirou" : "斎京宗司郎"
@@ -3939,6 +3918,7 @@ var artist_ejdic = {
 ,"sakura alta" : "桜あるた"
 ,"sakurai energy" : "櫻井エネルギー"
 ,"sakurai aya" : "桜井綾"
+,"yamaguchi kyo" : ["櫻井亜矢子", "山口杏"]
 ,"sakurai-kun" : "桜井くん"
 ,"sakurai shizuku" : "桜井雫"
 ,"sakurai chada" : "桜井チャダ"
@@ -3951,7 +3931,6 @@ var artist_ejdic = {
 ,"sakurai yuki" : "櫻井ゆき"
 ,"sakura eri" : "さくら恵理"
 ,"sakura gai" : ["さくらがい", "さくら・がい"]
-,"sakura kanawo" : "佐倉かなを"
 ,"sakuragawa raama" : "桜川ラアマ"
 ,"sakuragi ayan" : "桜木あやん"
 ,"sakuragi mizuho" : "桜木みづほ"
@@ -3967,7 +3946,6 @@ var artist_ejdic = {
 ,"sakurazawa izumi" : "桜沢いずみ"
 ,"giriken" : "佐倉シイナ"
 ,"sakura syoji" : "咲良将司"
-,"sakura siro" : "桜シロウ"
 ,"sakura souichi" : "砂倉そーいち"
 ,"sakurada" : "桜田"
 ,"sakurada kyoko" : "桜田キョーコ"
@@ -4168,7 +4146,6 @@ var artist_ejdic = {
 ,"samura hiroaki" : "沙村広明"
 ,"same" : "さめ"
 ,"sameda koban" : "さめだ小判"
-,"sameba ikuya" : "鮫葉いくや"
 ,"same manma" : "さめまんま"
 ,"samerupa" : "さめるぱ"
 ,"samozumo tooru" : "さもずも融"
@@ -4324,7 +4301,6 @@ var artist_ejdic = {
 ,"shiga retsuto" : "志賀烈人"
 ,"shiki" : "支葵"
 ,"shikiouzi" : "シキオウジ"
-,"shikiouji" : "シキオウジ"
 ,"shikigami azuma" : "しきがみあずま"
 ,"shikigami kuroko" : "式神くろ子"
 ,"shikishima shoutarou" : "敷島昭太郎"
@@ -4375,6 +4351,7 @@ var artist_ejdic = {
 ,"shizuki shuya" : ["紫月秋也", "紫月秋夜"]
 ,"sisei tokei" : "市井時計"
 ,"shida" : "シダ"
+,"shidaidaka" : "次第高"
 ,"shidaka akikuni" : "しだかあきくに"
 ,"shitappa" : "下っ端"
 ,"shida midori" : "しだ翠"
@@ -4394,6 +4371,7 @@ var artist_ejdic = {
 ,"shiden hiro" : "四電ヒロ"
 ,"sid alice" : "獅童ありす"
 ,"shido mayuru" : "志堂マユル"
+,"sid daisuke" : ["士土大介", "士土美紗子"]
 ,"shinagawa ham" : "品川ハム"
 ,"shinagawa mikuzu" : "品川ミクズ"
 ,"shinade kuro" : "科手黒"
@@ -4402,12 +4380,12 @@ var artist_ejdic = {
 ,"shinama" : "しなま"
 ,"cinnamon" : "しなもん"
 ,"shinigami kenji" : "死神健二"
-,"haguki" : "歯肉はぐき"
 ,"shiniku haguki" : "歯肉はぐき"
 ,"shinima" : "しにま"
 ,"shinentai a" : "思念体A"
 ,"shino" : ["シノ", "獅乃", "しの", "SHINO"]
 ,"shinooka homare" : "篠岡ほまれ"
+,"shinokawa arumi" : "篠川あるみ"
 ,"sinogi asa" : "しのぎあさ"
 ,"shinogi a-suke" : "しのぎ鋭介"
 ,"shinogi kei" : ["しのぎけい", "篠木圭"]
@@ -4416,6 +4394,7 @@ var artist_ejdic = {
 ,"shinoda kazuhiro" : "篠田一宏"
 ,"shinoda kouta" : "篠田甲太"
 ,"shinoda sanjuurou" : "篠田参重郎"
+,"shinozuka" : "篠塚"
 ,"shinozuka atsuto" : "しのづかあつと"
 ,"shinozuka george" : "篠塚醸二"
 ,"shinozuka yuuji" : "篠塚裕志"
@@ -4434,6 +4413,7 @@ var artist_ejdic = {
 ,"shinobu tanei" : "志乃武丹英"
 ,"shinobe" : "しのべ"
 ,"sinori" : "しのり"
+,"shiba aya" : "柴あや"
 ,"siseki hirame" : "芝石ひらめ"
 ,"shibaura yuu" : "柴浦佑侑"
 ,"shibaken goro" : "柴犬五郎"
@@ -4520,6 +4500,8 @@ var artist_ejdic = {
 ,"jakou nezumi" : "じゃこうねずみ"
 ,"shako punch" : "シャコぱんち。"
 ,"shasha inu" : "しゃしゃ犬"
+,"shachou" : "社長"
+,"jacky" : "Jacky"
 ,"jackie kameyama" : "ジャッキー亀山"
 ,"jacky knee-san" : "ジャッキーニーさん"
 ,"jack" : ["ジャック", "JACK"]
@@ -4543,9 +4525,11 @@ var artist_ejdic = {
 ,"jyuuji" : "拾次"
 ,"juuji" : "拾次"
 ,"juunigatsu shoujo" : "十二月少女"
+,"rong hui" : "絨灰"
 ,"juubaori mashumaro" : "十羽織ましゅまろ"
 ,"shuuhen kouichi" : "周辺コウイチ"
 ,"shuumatsu" : "週末"
+,"toyasu aina" : "十安愛七"
 ,"jewel" : "Jewel"
 ,"sugar milk" : "シュガーミルク"
 ,"syukurin" : "シュクリーン"
@@ -4575,6 +4559,7 @@ var artist_ejdic = {
 ,"shou akira" : "憧明良"
 ,"syoukaki" : "消火器"
 ,"shougeki no hirayama" : "衝撃の平山"
+,"jouge riro" : "上下りろ"
 ,"shousan bouzu" : "しょうさん坊主"
 ,"syouji" : "庄司"
 ,"shouji bc" : ["庄司☆BC", "庄司・BC"]
@@ -4599,6 +4584,7 @@ var artist_ejdic = {
 ,"joe" : "JOE"
 ,"george hirune" : "ジョージひるね"
 ,"syosonn" : "ショーソン"
+,"joe dandis" : "JOE DANDIS"
 ,"kuroda shohei" : ["しょーへい", "黒田しょーへい", "阿賀まりの"]
 ,"shooya akira" : "ショーヤアキラ"
 ,"sho-yan" : "しょーやん"
@@ -4616,6 +4602,7 @@ var artist_ejdic = {
 ,"shomu" : "しょむ"
 ,"jorori" : "じょろり"
 ,"jon" : "じょん"
+,"john.t.h." : "JOHN.T.H"
 ,"john k. pe-ta" : "ジョン・K・ペー太"
 ,"john sitch-oh" : "ジョン湿地王"
 ,"johnson tsutomu" : "ジョンソン勉"
@@ -4650,6 +4637,7 @@ var artist_ejdic = {
 ,"shirahama masayoshi" : "白浜将義"
 ,"shirabe shiki" : "調四季"
 ,"shiramizu mizuchi" : "白瑞みずち"
+,"shirayama lin" : "白山凛"
 ,"shiran takashi" : ["しらんたかし", "shiran"]
 ,"silly" : "しりー"
 ,"shirisensha" : "尻戦車"
@@ -4681,7 +4669,6 @@ var artist_ejdic = {
 ,"sirokuro" : "シロクロ"
 ,"shiro kuro" : "シロクロ"
 ,"shirokouji shio" : "白麹シヲ"
-,"siroi sio" : "白麹シヲ"
 ,"shirogoma rai" : "白駒らい"
 ,"sirosaki aroe" : "白崎アロエ"
 ,"shirosuzu" : "しろすず"
@@ -4772,7 +4759,6 @@ var artist_ejdic = {
 ,"suishin tenra" : "水心天羅"
 ,"suisui" : "すいすい"
 ,"suitekiya yuumin" : "水滴屋悠民"
-,"suiden moon" : ["水田ムーン", "すいでんげつ"]
 ,"suihi" : "すいひ"
 ,"suihei sen" : "水平線"
 ,"suimya" : "すいみゃ"
@@ -4797,7 +4783,6 @@ var artist_ejdic = {
 ,"suga hideo" : "スガヒデオ"
 ,"sugara" : "スガラ"
 ,"scarabaeus" : "すからべーと"
-,"kakuzato yun" : ["すがる春", "角砂糖"]
 ,"sugaleon" : "スガレオン"
 ,"sugiura sen" : "杉浦線"
 ,"sugioka hiroyuki" : "杉岡ヒロユキ"
@@ -4893,6 +4878,7 @@ var artist_ejdic = {
 ,"sudo yumi" : "須藤佑実"
 ,"sudou ruku" : "須藤るく"
 ,"sudoo kaoru" : "すどおかおる"
+,"sutora" : "すとら"
 ,"suna" : "砂"
 ,"sunaga kaoru" : "須永かおる"
 ,"sunagawa tara" : "砂川多良"
@@ -4913,11 +4899,13 @@ var artist_ejdic = {
 ,"spanking samurai" : "スパンキング侍"
 ,"supika" : "すぴ夏"
 ,"spiritus tarou" : "スピリタス太郎"
+,"supiritastarou" : "スピリタス太郎"
 ,"supurai" : "すぷらい"
 ,"subesube manjuu gani" : "滑々饅頭蟹"
 ,"subesube manjuu gani hogushimi" : "滑々饅頭蟹ほぐしみ"
 ,"suma yoshihiro" : "須磨ヨシヒロ"
 ,"sumi" : "すみ"
+,"zummy" : "Zummy"
 ,"sumisuzu" : "すみすず"
 ,"sumiso no hito" : "酢味噌の人"
 ,"sumita kazuasa" : "隅田かずあさ"
@@ -4931,6 +4919,7 @@ var artist_ejdic = {
 ,"sumiyoshi" : "すみよし"
 ,"sumiregawa enikusu" : "菫川エニクス"
 ,"smilodon" : "スミロドン"
+,"sume" : "すめ"
 ,"sumeragi kohaku" : "すめらぎ琥珀"
 ,"sumeragi seisuke" : "皇征介"
 ,"smells like" : "すめるすらいく"
@@ -4971,7 +4960,7 @@ var artist_ejdic = {
 ,"sekiguchi hiroki" : "セキグチヒロキ"
 ,"sekiken" : "セキケン"
 ,"seki suzume" : "セキスズメ"
-,"sekitsui" : "セキツイ"
+,"sekitsui" : ["せきつい", "セキツイ"]
 ,"sekine hajime" : "咳寝はじめ"
 ,"sekiba suguru" : "関場すぐる"
 ,"sekihara" : "せきはら"
@@ -4988,6 +4977,7 @@ var artist_ejdic = {
 ,"zekkyosyu" : ["ぜっきょ", "絶巨主"]
 ,"sekkei" : "雪景"
 ,"zettai yarumoni" : "絶対やるもに"
+,"z-ton" : "Zトン"
 ,"setsuna" : "刹奈"
 ,"setsunai" : "せつない"
 ,"setsunai porori" : "切内ぽろり"
@@ -5136,7 +5126,6 @@ var artist_ejdic = {
 ,"tiger" : "タイガー"
 ,"tiger shark" : ["TIGER SHARK", "太牙射悪"]
 ,"taiga rei" : "太賀零"
-,"daiginjou poehe" : "大吟醸ぽえへ"
 ,"taikuu jikan" : "滞空時間"
 ,"daigo" : "DAIGO"
 ,"taikou" : "タイコウ"
@@ -5286,7 +5275,6 @@ var artist_ejdic = {
 ,"takarai minamo" : "たからいみなも"
 ,"takara kosuke" : "宝耕介"
 ,"takara mao" : "高良間男"
-,"takarama otoko" : "高良間男"
 ,"taki keisuke" : "滝恵介"
 ,"takizawa kaname" : "滝沢要"
 ,"takizawa naia" : "滝沢ナイア"
@@ -5346,6 +5334,7 @@ var artist_ejdic = {
 ,"takemasa takeshi" : "武将武"
 ,"takemura sesshu" : "竹村雪秀"
 ,"takemori shintarou" : "竹森真太郎"
+,"takeya masami" : "たけやまさみ"
 ,"takeyuu" : "タケユウ"
 ,"takeru" : "武流"
 ,"takewakamaru" : ["武若丸", "ののるみあ"]
@@ -5370,11 +5359,12 @@ var artist_ejdic = {
 ,"tatakita" : "たたきた"
 ,"tadano akira" : "只野あきら"
 ,"tadano kagekichi" : "唯野影吉"
+,"tadano garakuta" : "只野ガラク太"
 ,"tadano myoushi" : "忠之みょうし"
 ,"tadano mezashi" : "只野めざし"
 ,"tatami sanjou" : "畳三畳"
+,"tatanpo" : "たたんぽ"
 ,"tachi iyashi" : "館いやし"
-,"kan iyashi" : "館いやし"
 ,"tachikaze shuusui" : "太刀風秋水"
 ,"tachikawa negoro" : "立川ねごろ"
 ,"tachikawa ritsuka" : "立川立夏"
@@ -5406,6 +5396,7 @@ var artist_ejdic = {
 ,"nagareboshi" : ["たつか", "ながれぼし"]
 ,"tatsukawa shin" : "龍河しん"
 ,"tatsuki ruu" : "樹るう"
+,"takku" : "たっく"
 ,"dakkoku jiro" : "脱穀次郎"
 ,"dajji fukai" : "ダッジ深井"
 ,"dasshifunnyuu" : "脱脂粉乳"
@@ -5433,6 +5424,7 @@ var artist_ejdic = {
 ,"date ren" : "伊達レン"
 ,"tana" : "TANA"
 ,"tanaka aji" : "田中あじ"
+,"tanaka ichimi" : "たなかイチミ"
 ,"tanaka-ex" : "田中エキス"
 ,"tanaka ginji" : "田中銀二"
 ,"tanaka kouji" : "タナカ☆コージ"
@@ -5534,6 +5526,7 @@ var artist_ejdic = {
 ,"tamiya akito" : "田宮秋人"
 ,"dam" : "だむ"
 ,"tam-u" : "Tam-U"
+,"damda" : "DAMDA"
 ,"tamura asami" : "田村あさみ"
 ,"tamura junpei" : "田村純兵"
 ,"damekama" : "だめかま"
@@ -5549,6 +5542,7 @@ var artist_ejdic = {
 ,"darabuchi" : "だらぶち"
 ,"tarisukawa" : "足履須川"
 ,"taryl." : "たりる。"
+,"daroon5" : "DaRoon5"
 ,"dulce-q" : "ダルシー研Q所"
 ,"darunekohanten" : "だる猫飯店"
 ,"tarumoto hajime" : "樽本一"
@@ -5632,7 +5626,7 @@ var artist_ejdic = {
 ,"chihana kiha" : "千花キハ"
 ,"chibigon" : "チビゴン"
 ,"chibinon" : "チビのん☆"
-,"chihiro" : "ちひろ"
+,"chihiro" : ["ちひろ", "chihiro"]
 ,"chifuyu" : "ちふゆ"
 ,"chifuyu appleton" : "千冬アップルトン"
 ,"chipokan" : ["CHIPOKAN", "CHIPOKN", "チポカン"]
@@ -5661,6 +5655,7 @@ var artist_ejdic = {
 ,"chataro" : "ちゃたろー"
 ,"chachaki noriyuki" : "茶々木紀之"
 ,"chacharan" : "茶々らん"
+,"chatsune" : "ちゃつね"
 ,"chano mina" : "茶野みな"
 ,"chaba" : "茶葉"
 ,"chabashira" : "茶柱"
@@ -5811,6 +5806,7 @@ var artist_ejdic = {
 ,"tsubasa" : "TSUBASA"
 ,"naoto tsuburaya" : ["円谷直人", "円谷なおと", "つぶらやなおと"]
 ,"tsumanitaniokaru" : "妻三谷丘流"
+,"tsumiki" : "ツミキ"
 ,"tsumugi kyuuta" : "紬きゅうた"
 ,"tsumetoro" : "つめとろ"
 ,"tsumori azr minato" : "津森(AZR)みなと"
@@ -5930,6 +5926,7 @@ var artist_ejdic = {
 ,"terano haruma" : "寺野遥真"
 ,"teramoto kaoru" : "寺本薫"
 ,"teri terio" : "てりてりお"
+,"teruwi" : "てるうぃ"
 ,"teruki kuma" : "てるき熊"
 ,"delta-m" : ["DELTA・M", "DELTA･M"]
 ,"delta chimaki" : ["△ちまき", "▲ちまき"]
@@ -5967,9 +5964,11 @@ var artist_ejdic = {
 ,"tennouji kitsune" : ["天王寺きつね", "天王寺動物園"]
 ,"tennouji suizokukan" : "天王寺水族館"
 ,"denpa yukkuri" : "でんぱゆっくり"
+,"tenpiboshi" : "てんぴぼし"
 ,"tenpuu mitsunari" : "天風光成"
 ,"denbu momo" : "でんぶ腿"
 ,"tenpura" : "てんぷら"
+,"tenpura komoro" : "てんぷらこもろ"
 ,"tempura dozaemon" : "天ぷら土左衛門"
 ,"tempo gensui" : "天蓬元帥"
 ,"tenmaso" : "てんまそ"
@@ -6076,10 +6075,8 @@ var artist_ejdic = {
 ,"dr. ten" : "Dr.天"
 ,"dr. pyon r" : "Dr.ぴょんR"
 ,"dr.raisuke" : "Dr.ライスケ"
-,"dr. raisuke" : "Dr.ライスケ"
 ,"tokuda shinnosuke" : ["徳田しんのすけ", "徳田信ノ助", "早乙女もんどのすけ"]
 ,"toguchifuru" : "とぐち古"
-,"toguchi furu" : "とぐち古"
 ,"toguchi masaya" : "トグチマサヤ"
 ,"doku denpa" : "毒でんぱ"
 ,"tokunaga kujaku" : "徳永孔雀"
@@ -6130,7 +6127,6 @@ var artist_ejdic = {
 ,"donan" : "どなん"
 ,"tony taka" : "トニー"
 ,"tonikaku" : "兎二角"
-,"done" : "どね"
 ,"tonezato honu" : "豊音里ホヌ"
 ,"dobato" : "ドバト"
 ,"tobatoinu" : "とばといぬ"
@@ -6254,7 +6250,6 @@ var artist_ejdic = {
 ,"twilight" : ["TWILIGHT", "問合来人"]
 ,"towai raito" : ["TWILIGHT", "問合来人"]
 ,"dowarukofu" : "どわるこふ"
-,"twogie" : "トヲギー"
 ,"don" : ["ドン", "どん"]
 ,"donkey" : "Donkey"
 ,"donguri" : "ドングリ"
@@ -6268,12 +6263,14 @@ var artist_ejdic = {
 ,"tonbo" : "とんぼ"
 ,"naamo" : "なあも"
 ,"naisho" : "内緒"
+,"knight" : "ナイト"
 ,"naitou kirara" : "内藤キララ"
 ,"naitou gura" : "内東ぐら"
 ,"naitou satoshi" : "乃藤悟志"
 ,"naitou haruto" : "内藤春人"
 ,"naito loveca" : "内藤らぶか"
 ,"naipeta" : "ないぺた"
+,"nylon" : "ナイロン"
 ,"naenae" : "なえなえ"
 ,"nao" : ["なお", "Nao", "NAO（なお）"]
 ,"nao system" : "NAOシステム"
@@ -6373,6 +6370,7 @@ var artist_ejdic = {
 ,"nakamura mizumo" : "中村みずも"
 ,"nakamura regura" : "仲村レグラ"
 ,"nakamura rohane" : "中村六翅"
+,"nakamoto hyori" : "中本ひょうり"
 ,"nakamori ai" : ["中森愛", "中森あい"]
 ,"nakayama katsumi" : "中山克美"
 ,"nakayama tarou" : "中山たろう"
@@ -6400,6 +6398,7 @@ var artist_ejdic = {
 ,"nagumo haruka" : ["南雲遥", "ガナクラほむ"]
 ,"nagumo ryuichi" : "南雲龍一"
 ,"naglfar" : "なぐるふぁる"
+,"nagen yankotsu" : "なげんやんこつ"
 ,"nako" : "奈子"
 ,"nako sir" : "なこ汁"
 ,"wano umi" : "和野うみ"
@@ -6418,6 +6417,7 @@ var artist_ejdic = {
 ,"nazen shikana" : "菜然しかな"
 ,"nada akurou" : "なだあくろう"
 ,"nadaka harutsugu" : "南高春告"
+,"nadare" : "NADARE"
 ,"nachi" : "なち"
 ,"nachisuke" : "なちすけ"
 ,"natsu" : "夏"
@@ -6584,6 +6584,7 @@ var artist_ejdic = {
 ,"naruse hirofumi" : "鳴瀬ひろふみ"
 ,"naruse mamoru" : "成瀬守"
 ,"naruse michi" : "成瀬みち"
+,"naruse miyabi" : "成瀬みやび"
 ,"nalzo" : "なるぞう"
 ,"narutaki shin" : "鳴滝しん"
 ,"naruhodo" : "なるほど"
@@ -6615,6 +6616,7 @@ var artist_ejdic = {
 ,"nanpuu" : "なんぷぅ"
 ,"namboku" : "南北"
 ,"nanri kouichirou" : ["南里孝一郎", "成島ゴドー"]
+,"niche" : "ニーチェ"
 ,"niizuma potepu" : "新妻ぽてぷ"
 ,"neet" : "にぃと"
 ,"niimaru yuu" : "ニイマルユウ"
@@ -6634,6 +6636,7 @@ var artist_ejdic = {
 ,"nikutama" : "にくたま"
 ,"nikudanmaru" : "肉弾丸"
 ,"niku to gohan" : "にくとごはん"
+,"nikunin simasima" : "ニクニンシマシマ"
 ,"nikubou maranoshin" : "肉棒魔羅ノ進"
 ,"nikumansho" : "にくまん処"
 ,"nikumen" : "肉メン"
@@ -6695,18 +6698,17 @@ var artist_ejdic = {
 ,"nise kurosaki" : "偽くろさき"
 ,"nisepakuman-san" : "偽パクマンさん"
 ,"nisemura kei" : "偽村圭"
+,"nichijou" : "日常"
 ,"nittakumi" : "新匠"
 ,"nitta jun" : ["にったじゅん", "新田じゅん"]
-,"niche" : "ニッチ"
 ,"nicchi sangyou" : "にっちさんぎょう"
 ,"nippa takahide" : "新羽隆秀"
 ,"nippori" : "にっぽり"
-,"nitou neet" : "弐籐にと"
+,"nitou nito" : "弐籐にと"
 ,"nitouhen" : "二等辺"
 ,"nitoh yuhsa" : "仁藤勇砂"
 ,"nina" : "仁奈"
 ,"ninoko" : "にの子"
-,"ninomiya ginta" : ["二ノ宮ギンタ", "うさ銀太郎", "大沢美月"]
 ,"ninomiya hikaru" : "二宮ひかる"
 ,"ninomiya ryouzou" : "二宮亮三"
 ,"nibiirokaden" : "鈍色家電"
@@ -6719,6 +6721,7 @@ var artist_ejdic = {
 ,"nyakkuru" : "ニャックル"
 ,"nyamal" : "にゃまる"
 ,"nyamota" : "にゃもた"
+,"nyan" : ["NYAN", "祥寺はるか"]
 ,"nyanko" : "にゃんこ"
 ,"nyanko 400" : "にゃんこ400"
 ,"nyanko mic" : "にゃんこMIC"
@@ -6726,6 +6729,7 @@ var artist_ejdic = {
 ,"nyuu" : "にゅう"
 ,"nyuuhin" : "にゅーひん"
 ,"nyx" : "にゅくす"
+,"nyuntarou" : "にゅん太郎"
 ,"nyorari kurari" : ["如羅罹くらり", "にょらりくらり"]
 ,"nyorali kurali" : ["如羅罹くらり", "にょらりくらり"]
 ,"nyorutarou" : "にょる太郎"
@@ -6795,13 +6799,13 @@ var artist_ejdic = {
 ,"nekota nigra" : "猫多にぐら"
 ,"nekota hajime" : "猫田始愛"
 ,"nekotamas" : "Nekotamas"
-,"nekodanshaku" : "猫男爵"
 ,"nekotewi" : "ねこてゐ"
 ,"neko tenshin" : "猫点心"
 ,"neko denryoku" : "ねこ電力"
 ,"nekoniku shake" : "猫肉しゃけ"
 ,"nekonyan" : "ねこにゃん"
 ,"nekonin" : "猫忍"
+,"nekonume" : "ネコぬめ"
 ,"nekono shiro" : "ねこのしろ"
 ,"nekonose hajime" : "猫ノ瀬はじめ"
 ,"neko no te" : "猫の手"
@@ -6835,6 +6839,7 @@ var artist_ejdic = {
 ,"nejiro" : "ねじろ"
 ,"nezu mickey" : "ねずみっき"
 ,"nezumin" : "ネズミン"
+,"netarou" : "ねたろぅ"
 ,"nekko" : "ねっこ"
 ,"nessie tomato" : "ネッシートマト"
 ,"nedokoro mitsuki" : "ねどころみつき"
@@ -6859,11 +6864,12 @@ var artist_ejdic = {
 ,"neromashin" : "ねろましん"
 ,"nenchi" : "ねんち"
 ,"nendo." : "ねんど。"
-,"noa" : "NOA"
+,"noa" : ["NOA", "ノア"]
 ,"noq" : ["のうきゅう", "NOQ", "下月重吾"]
 ,"noumiso" : "脳みそ"
 ,"noumiso kaimentai" : "脳みそ海綿隊"
 ,"noel" : "のえる"
+,"no.gomes" : "NO.ゴメス"
 ,"novice tori" : "のーびす鳥"
 ,"no limit" : "ノーリミット"
 ,"nogami kei" : "野上けい"
@@ -6888,6 +6894,7 @@ var artist_ejdic = {
 ,"noda yuuji" : "野田ゆうじ"
 ,"nochita sin" : ["のちたしん", "のちた紳"]
 ,"nozuka kiji" : "野塚キジ"
+,"nodame" : ["nod飴", "天野どん"]
 ,"nonaka tama" : "のなかたま"
 ,"nonakano hito" : "乃中乃一"
 ,"nonohachi" : "ノノはち"
@@ -6899,6 +6906,7 @@ var artist_ejdic = {
 ,"novak" : "のばく(Novak)"
 ,"nohara hiromi" : "野原ひろみ"
 ,"nobuki chihiro" : "のぶきちひろ"
+,"nobu-chin" : "Nobu-Chin"
 ,"nobuhiro" : "のぶひろ"
 ,"nobuyuki" : "のぶゆき"
 ,"nobeji kazuwo" : "ノベジカズオ"
@@ -6945,6 +6953,7 @@ var artist_ejdic = {
 ,"violetshit" : "バイオレットシット"
 ,"haikawa hemlen" : "灰川ヘムレン"
 ,"haikome" : "灰米"
+,"hyji" : "灰司"
 ,"haison" : "ハイソン"
 ,"haitokukan" : "背徳漢"
 ,"haitoku sensei" : "はいとく先生"
@@ -6954,6 +6963,7 @@ var artist_ejdic = {
 ,"pirates cat" : "パイレーツキャット"
 ,"highlow" : "廃狼"
 ,"painpa" : "パインパ"
+,"howdy" : "はうでぃ"
 ,"bau bau" : "ばうばう"
 ,"pao" : "パオ"
 ,"haoto luna" : "羽音るな"
@@ -7010,6 +7020,7 @@ var artist_ejdic = {
 ,"hashiba noriko" : "羽柴紀子"
 ,"hashiba maiko" : "羽柴舞子"
 ,"hashibiro kou" : "橋広こう"
+,"pacific" : "PACIFIC"
 ,"hashimura aoki" : "橋村青樹"
 ,"ichita karu" : "一太かる"
 ,"hashimoto" : "橋本"
@@ -7034,6 +7045,8 @@ var artist_ejdic = {
 ,"hasebe souutsu" : ["ACはせべ", "はせべso鬱"]
 ,"hasebe mitsuhiro" : "長谷部臣丈"
 ,"hasemi ryo" : "長谷見亮"
+,"hase yuu" : "はせ☆裕"
+,"hase hiroshi" : "はせ☆裕"
 ,"hata" : "波多"
 ,"nariharu seiji" : "肌着少女"
 ,"hatakeyama tohya" : ["畠山桃哉", "綾川久氏"]
@@ -7064,6 +7077,7 @@ var artist_ejdic = {
 ,"hazuki yuto" : "羽月ユウト"
 ,"hakkyou daioujou" : "発狂大往生。"
 ,"hadukinton" : "はづきんとん"
+,"8000" : ["はっせん", "8000"]
 ,"batta" : "Batta"
 ,"hatch" : "ハッチ"
 ,"hatte miina" : "八手美以菜"
@@ -7119,6 +7133,7 @@ var artist_ejdic = {
 ,"hanayashiki botan" : "花屋敷ぼたん"
 ,"hanawa maroru" : "花輪マロル"
 ,"honey" : "はにぃ"
+,"hani" : "はにぃ"
 ,"honey-usako" : "はにいうさこ"
 ,"bunny urasawa" : "ばにー浦沢"
 ,"hanikura un" : "羽仁倉雲"
@@ -7145,6 +7160,7 @@ var artist_ejdic = {
 ,"hamao" : "Hamao"
 ,"hamaguchi mitama" : "濱口味たま"
 ,"hamaguri kinome" : "蛤木の芽"
+,"hamaken." : "はまけん。"
 ,"hamashima shigeo" : "はましま薫夫"
 ,"hamada kinnosuke" : "はまだ金之介"
 ,"hamada yutaka" : "ハマダユタカ"
@@ -7194,11 +7210,11 @@ var artist_ejdic = {
 ,"harakucchi" : "原くっち"
 ,"harasaki" : "原崎"
 ,"harazaki takuma" : "はらざきたくま"
-,"harasaki takuma" : "はらざきたくま"
 ,"hara sakeru" : "はらさける"
 ,"hara shigeyuki" : "原茂之"
-,"harada shigemitsu" : "原田重光"
+,"paradise d" : ["PARADISE“D”", "PARADISE\"D\""]
 ,"harada shoutarou" : "原田将太郎"
+,"hara tsumoi" : "原つもい"
 ,"harapeko kakko-nemumari" : ["はらぺこ（眠）", "はらぺこ(眠)"]
 ,"hara" : "はらへら"
 ,"parabola" : "ぱらボら"
@@ -7240,7 +7256,6 @@ var artist_ejdic = {
 ,"partner" : "ぱるとねる"
 ,"haruna mao" : "榛名まお"
 ,"harunire ichiru" : "春楡いちる"
-,"haruharu haruto" : "春々春兎"
 ,"harubaru haruto" : "春々春兎"
 ,"harufumi" : "ハルフミ"
 ,"haruhonya" : "はるほんや"
@@ -7268,24 +7283,25 @@ var artist_ejdic = {
 ,"ayuya" : ["万国あゆや", "あゆや"]
 ,"hanzaki jirou" : "はんざきじろう"
 ,"panta" : "ぱん太"
-,"panda" : "パンダ"
+,"panda" : ["パンダエキス", "パンダ"]
 ,"pandain" : "パンダィン"
 ,"pandacorya" : ["ぱんだこりゃ", "半田ヤリ子"]
 ,"panda shizuku" : "パンダシズク"
 ,"panchira steak" : "ぱんちらステーキ"
 ,"pantsu kaburou" : "パンツカブロウ"
+,"hanput" : "ハンプt"
 ,"hanpera" : "はんぺら"
 ,"hanpen" : "はんぺん"
 ,"panyakawa" : "ぱんやかわ"
 ,"bang-you" : "BANG-YOU"
 ,"henrybird" : "半里バード"
 ,"pia pia" : "ぴあぴあ"
+,"viali" : "びあり"
 ,"b.tarou" : "B.たろう"
 ,"hiiaru" : "ひいある"
 ,"bkyu" : "B級"
 ,"b-ginga" : "B-銀河"
 ,"hiiko" : "日衣子"
-,"peach ku" : "桃区"
 ,"p-chiku" : "桃区"
 ,"beat" : ["Beat©", "Beat"]
 ,"benantoka" : "Beなんとか"
@@ -7317,11 +7333,11 @@ var artist_ejdic = {
 ,"higashi" : "ひがし"
 ,"higashide irodori" : "東出イロドリ"
 ,"higashitotsuka raisuta" : "東戸塚らいすた"
-,"higashitotsuka rai suta" : "東戸塚らいすた"
 ,"higashino gojuri" : "東野ごじゅり"
 ,"higashino mikan" : "東野みかん"
 ,"higashimidou hisagi" : "東御堂ひさぎ"
 ,"higashiyama show" : "東山翔"
+,"pikazo" : "Pikazo"
 ,"higata" : "HIGATA"
 ,"higata akatsuki" : "ヒガタアカツキ"
 ,"pikachi" : "ぴかち"
@@ -7329,6 +7345,7 @@ var artist_ejdic = {
 ,"hikarino daichi" : "光野大地"
 ,"hikaru" : "日袈流"
 ,"hikawa hekiru" : "氷川へきる"
+,"hikawa yuuki" : "斐川悠希"
 ,"hikigaeru" : "－gaL"
 ,"hikitogu" : "ひきとぐ"
 ,"higuchi aya" : "樋口あや"
@@ -7457,6 +7474,7 @@ var artist_ejdic = {
 ,"hibiki seiya" : "響星哉"
 ,"hibiki mio" : "ひびき澪"
 ,"hibiki rika" : ["日比木リカ", "日々木リカ"]
+,"hiviki.n" : ["Hiviki N", "HivikiN", "時丸佳久"]
 ,"hibino sho" : "日比野翔"
 ,"bifidus" : "ビフィダス"
 ,"pipo" : "ピポ"
@@ -7488,6 +7506,7 @@ var artist_ejdic = {
 ,"hime hajime" : "姫はじめ"
 ,"himehachi" : "ひめはち"
 ,"jtveemo" : ["ビモ", "JT_Veemo"]
+,"hiya" : "Hiya"
 ,"100yen locker" : "100円ロッカー"
 ,"hyaku takeshi" : "百武士"
 ,"byakudan" : "ビャクダン"
@@ -7500,6 +7519,7 @@ var artist_ejdic = {
 ,"hyougaki" : "氷河期"
 ,"hyouju issei" : "氷樹一世"
 ,"hyoujun mai" : "氷純舞"
+,"hyouta" : "俵太"
 ,"hyou takayuki" : ["豹高ユキ", "豹高之"]
 ,"hyouri" : "表裏"
 ,"hiyoko" : "hiyocco"
@@ -7574,6 +7594,7 @@ var artist_ejdic = {
 ,"hirono azuma" : "広乃あずま"
 ,"hirob816" : "ひろびー"
 ,"hiro hiroki" : "ひろひろき"
+,"hiro hirono" : "ヒロ広野"
 ,"biro-budou" : "びろぶどう"
 ,"birobon" : "ビロボン"
 ,"piro mayu" : "ぴろまゆ"
@@ -7585,12 +7606,14 @@ var artist_ejdic = {
 ,"pirontan" : ["ピロンタン", "ピクピクン"]
 ,"biwa" : "枇杷"
 ,"biwamaro" : "琵琶麻呂"
+,"piwawa" : "ピワワ"
 ,"binkan argento" : "びんかんargento"
 ,"pink taro" : "ピンク太郎"
 ,"binsen" : "びんせん"
 ,"hindenburg" : "ひんでんブルグ"
 ,"binto" : "瓶人"
 ,"hinnnya" : "ひんにゃー"
+,"pin vice" : "PIN・VICE"
 ,"binbi" : "びん美"
 ,"faith" : ["Faith", "faith"]
 ,"factory43" : ["FACTORY43", "FAC-43"]
@@ -7607,6 +7630,7 @@ var artist_ejdic = {
 ,"fishinloli" : "フィッシンローリ"
 ,"bui bui" : "舞井武依"
 ,"5th luna" : "5thルナ"
+,"philly" : "Philly"
 ,"fuu" : "Fuu"
 ,"pooh" : "POOH"
 ,"puuakachan" : "プーアカちゃん"
@@ -7640,6 +7664,7 @@ var artist_ejdic = {
 ,"iv" : "IV"
 ,"fox-" : "ふぉっくスー"
 ,"forester" : "ふぉれすた"
+,"forest" : "フォレスト"
 ,"follet" : "ふぉれっと"
 ,"fontin" : "ふぉんてぃん"
 ,"fukagawa emu" : "不可川えむ"
@@ -7677,6 +7702,7 @@ var artist_ejdic = {
 ,"fujii yuhka" : "ふじいゆうか"
 ,"fujioka tamae" : ["藤岡タマヱ", "藤岡たまえ"]
 ,"fujioka toki" : "藤岡とき"
+,"huji kakeru" : "藤翔"
 ,"fuji katsupiko" : "ふじかつぴこ"
 ,"fujikawa satoshi" : "不二河聡"
 ,"fujikawa yuka" : "藤川祐華"
@@ -7707,6 +7733,7 @@ var artist_ejdic = {
 ,"fujinaga eri" : "Fujinaga Eri"
 ,"huzinami kaoru" : "藤波薫"
 ,"fujinomiya yuu" : "藤ノ宮悠"
+,"fuji norihiro" : "藤のりひろ"
 ,"hujinon" : "ふじのん"
 ,"fujibayashi haru" : "フジバヤシ春"
 ,"fuji-han" : "ふじはん"
@@ -7798,6 +7825,7 @@ var artist_ejdic = {
 ,"fumiwaki shunji" : "ふみわきしゅんじ"
 ,"fumm tarou" : "ふむたろう"
 ,"fuyakero" : "ふやケロ"
+,"fuyu" : "fuyu_"
 ,"fuyuichi monme" : "冬壱もんめ"
 ,"fuyukaze tsubasa" : "冬風つばさ"
 ,"fuyuka ren" : "冬香れん"
@@ -7817,6 +7845,7 @@ var artist_ejdic = {
 ,"puyon" : "ぷよん"
 ,"fly" : "フライ"
 ,"friday" : "フライデイ"
+,"prime" : "Prime"
 ,"buraindogatei" : "武羅淫怒我帝"
 ,"furau" : "ふらう"
 ,"plug" : "ぷらぐ"
@@ -7827,7 +7856,10 @@ var artist_ejdic = {
 ,"black olive" : "ブラックオリーブ"
 ,"black heart" : "BLACK HEART"
 ,"blackheart" : "BLACK HEART"
+,"flasher" : "ふらっしゃー"
 ,"purapa" : "ぷらぱ"
+,"purapechinu" : "ぷらぺちぬ"
+,"plum" : "ぷらむ"
 ,"furari" : "フラリ"
 ,"flowerchild" : ["Flowerchild", "FLOWER CHILD"]
 ,"franken n" : "フランケンN"
@@ -7838,7 +7870,6 @@ var artist_ejdic = {
 ,"freedom nakai" : "フリーダム中井"
 ,"fried" : "ふりいど"
 ,"dt hone" : "フリーハンド魂"
-,"freehand tamashii" : "フリーハンド魂"
 ,"furisuku" : "ふりすく"
 ,"puritei" : "ぷりてゐ"
 ,"buriteri" : ["鰤てり", "鰤照焼"]
@@ -7866,6 +7897,7 @@ var artist_ejdic = {
 ,"fred kelly" : ["フレッド・ケリー", "フレッドケリー", "FRED KELLY"]
 ,"protohotel" : "プロトホテル"
 ,"protonsaurus" : "プロトンザウルス"
+,"proper" : "PROPER"
 ,"prophecy" : "ぷろへしぃ"
 ,"furomochi" : "フロモチ"
 ,"fuwa satoru" : "不破悟"
@@ -7889,6 +7921,7 @@ var artist_ejdic = {
 ,"heizo" : "HEIZO"
 ,"beidan" : "米男"
 ,"heirou" : "へいろー"
+,"paint robo" : "ペイントロボ"
 ,"deadflow" : "Б"
 ,"peter mitsuru" : "ペーター・ミツル"
 ,"pegasus" : "ぺがさす"
@@ -7924,6 +7957,7 @@ var artist_ejdic = {
 ,"bebebe" : "ベベベ"
 ,"pepo" : "ぺぽ"
 ,"herada mitsuru" : "ヘラダミツル"
+,"hellap" : "hellaP"
 ,"perry uraga" : "ペリー浦賀"
 ,"helios" : "へりおす"
 ,"heriyama" : "縁山"
@@ -7939,10 +7973,13 @@ var artist_ejdic = {
 ,"berose" : "べろせ"
 ,"herohero tom" : "へろへろTom"
 ,"hen" : "HEN"
+,"penguindou" : ["PEN吟堂", "筆吟堂"]
 ,"henkuma" : "変熊"
 ,"benjamin" : "ベンジャミン"
 ,"benzou" : "ベンゾウ"
 ,"penname wa nai" : "ペンネームは無い"
+,"nathaniel pennel" : "Pennel"
+,"pennel" : "Pennel"
 ,"henreader" : "へんりいだ"
 ,"hoyhoy colo" : "ホイホイこーろ"
 ,"poin" : "ぽいん"
@@ -7975,6 +8012,7 @@ var artist_ejdic = {
 ,"pokachu" : "ぽかちゅ"
 ,"hokama mitsuri" : "ほかまみつり"
 ,"boku" : "ぼく"
+,"bokujou nushi k" : "牧場主K"
 ,"bokuto kimiha" : "僕刀君刃"
 ,"hokuna rin" : "北那りん"
 ,"bokuboku" : "僕々"
@@ -7991,7 +8029,6 @@ var artist_ejdic = {
 ,"hoshizaki leo" : "星崎レオ"
 ,"hosizora mikoto" : "星空ミコト"
 ,"hoshi takeru" : "ほしたける"
-,"hoshitsuki neon" : ["星憑ネオン。", "さきうらら"]
 ,"hoshiduki melon" : "星月めろん"
 ,"hoshitoyuri" : "ほしとゆり"
 ,"hoshi to lucky" : "ほしとラッキー"
@@ -8048,6 +8085,7 @@ var artist_ejdic = {
 ,"pononozo" : "ぽののぞ"
 ,"popijiro" : "ぽぴじろ～"
 ,"bob r" : ["暴武(R)", "暴武R"]
+,"popenisuta" : "ぽぺにすた"
 ,"bobobo" : "ボボボ"
 ,"homare" : "誉"
 ,"pomita" : "ぽみ太"
@@ -8120,6 +8158,7 @@ var artist_ejdic = {
 ,"bonnou obaa-chan" : "煩悩おばあちゃん"
 ,"bonnouji yura" : "煩悩寺ゆら"
 ,"ponfaz" : "ぽんふぁーず"
+,"ponpon" : "PONPON"
 ,"ponpon itai" : "ぽんぽんイタイ"
 ,"honma shuuichi" : "本間秀一"
 ,"honmachi keisuke" : ["本町圭祐", "本町K介"]
@@ -8129,6 +8168,7 @@ var artist_ejdic = {
 ,"ma-kurou" : "まー九郎"
 ,"maakou" : "雅亜公"
 ,"ma-sa" : "MA-SA"
+,"marcy dog" : "MARCYどっぐ"
 ,"mercy rabbit" : "マーシーラビット"
 ,"martan" : "まあたん"
 ,"maatsu" : "ま～つ"
@@ -8148,6 +8188,7 @@ var artist_ejdic = {
 ,"maihime" : "舞姫"
 ,"maimu-maimu" : "舞六まいむ"
 ,"maumen" : "まうめん"
+,"mae" : ["mae", "前"]
 ,"maekawa koubou" : ["前川★工房", "前川☆工房", "前川かずお"]
 ,"maekawa hayato" : "前川ハヤト"
 ,"maeshima ryou" : "前島龍"
@@ -8233,6 +8274,7 @@ var artist_ejdic = {
 ,"majirou" : "まじろー"
 ,"mashiro shirako" : "真白しらこ"
 ,"mashiro shiroiro" : "真白しろいろ"
+,"mg joe" : ["MGジョー", "マシンガンジョー"]
 ,"masu" : "ます"
 ,"masuo panda" : "ますおぱんだ"
 ,"maskwolf" : "MaskWolf"
@@ -8383,6 +8425,7 @@ var artist_ejdic = {
 ,"mamito" : "真美人"
 ,"mamiya komashi" : ["まみやこまし", "西川秀明"]
 ,"mamiya seiji" : ["間宮聖士", "間宮青児"]
+,"mamiyahara hitoshige" : "真宮原ヒトシゲ"
 ,"mamiya poko" : "まみやぽこ"
 ,"mamu" : "魔夢"
 ,"mame" : "豆"
@@ -8454,10 +8497,10 @@ var artist_ejdic = {
 ,"maro" : "MARO"
 ,"maro azuma" : "MARO東"
 ,"koto" : ["まろん☆まろん", "こと"]
+,"mawata" : "真綿"
 ,"man" : "まん"
 ,"mankai kaika" : "満開開花"
 ,"mangetsu pon" : "満月ポン"
-,"manjusyage" : "曼珠沙華"
 ,"manjushage" : "曼珠沙華"
 ,"mance" : "まんす"
 ,"manzou" : ["まんぞう", "萬蔵"]
@@ -8522,7 +8565,6 @@ var artist_ejdic = {
 ,"miginohito mitsuru" : "右の人みつる"
 ,"migihaji" : "右端"
 ,"mikihime" : "みき姫"
-,"miki hime" : "みき姫"
 ,"miki meguri" : "美樹めぐり"
 ,"migiwa kouji" : "みぎわこうじ"
 ,"mikushiro" : "ミクシロ"
@@ -8630,6 +8672,7 @@ var artist_ejdic = {
 ,"mizuhara masaki" : "水原マサキ"
 ,"mizuhara mei" : "水原明"
 ,"mizuhara yuu" : "水原優"
+,"miss black" : "MISS BLACK"
 ,"mizumizuni" : "見ず水煮"
 ,"misumi tsubaki" : "三澄ツバキ"
 ,"mizumura kaoru" : "水村かおる"
@@ -8726,6 +8769,7 @@ var artist_ejdic = {
 ,"minakami rinka" : "水上凛香"
 ,"minagi umihito" : "深凪ウミヒト"
 ,"minagi koh" : "海凪コウ"
+,"minagi masatake" : "水薙誠威"
 ,"minagiri" : "ミナギリ"
 ,"minakuchi takashi" : ["みなくちたかし", "水口鷹志"]
 ,"minako nami" : "みなこなみ"
@@ -8752,7 +8796,9 @@ var artist_ejdic = {
 ,"minazuki futago" : "みなつきふたご"
 ,"minazuki mikka" : "水無月三日"
 ,"minazuki yuzu" : "みなづきゆず"
+,"minato akira" : "湊晶"
 ,"minato itoya" : "ミナトイトヤ"
+,"minato ojitan" : "みなとおじたん"
 ,"minatoku" : "みなとく"
 ,"minato fumi" : "三巷文"
 ,"minatoya shunsaku" : "湊谷俊作"
@@ -8825,7 +8871,6 @@ var artist_ejdic = {
 ,"miyake hikaru" : "三宅光"
 ,"miyaken" : "みやけん"
 ,"miyakoshi wasoh" : "宮越和草"
-,"keishi surota" : "京師すろた"
 ,"miyako surota" : "京師すろた"
 ,"miyako no gohan" : "京のごはん"
 ,"miyako harumi" : "都晴海"
@@ -8903,6 +8948,7 @@ var artist_ejdic = {
 ,"min" : "眠"
 ,"minku" : "ミンク"
 ,"minguri." : "みんぐり。"
+,"minda" : "眠田"
 ,"minchi" : "みんち"
 ,"mint green" : "みんとぐりん"
 ,"mintice" : ["ミントアイス", "みんとあいす"]
@@ -8945,6 +8991,7 @@ var artist_ejdic = {
 ,"mushoku santaro" : "無色三太郎"
 ,"musouduki" : "夢双月"
 ,"muta" : "むた"
+,"muta no yoi oniku" : "mutaの良いお肉"
 ,"muchiou" : "むちおう"
 ,"muchipan" : "むちぱん"
 ,"muchimuchi chiaki" : "むちむちちあき"
@@ -9009,7 +9056,6 @@ var artist_ejdic = {
 ,"murata kouji" : "ムラタコウジ"
 ,"murata taichi" : "むらたたいち"
 ,"murata denji" : "村田電磁"
-,"murata renji" : "村田蓮爾"
 ,"murata range" : "村田蓮爾"
 ,"murano tami" : ["むらの・たみ", "むらのたみ"]
 ,"murabito c" : "村人C"
@@ -9043,6 +9089,7 @@ var artist_ejdic = {
 ,"megane inu" : "眼鏡狗"
 ,"megi" : "めぎ"
 ,"meki ruriwo" : "目木ルリヲ"
+,"mgmee" : "MGMEE"
 ,"megrim haruyo" : "メグリム・ハルヨ"
 ,"megurogawa una" : "目黒川うな"
 ,"meguro sankichi" : "目黒三吉"
@@ -9062,13 +9109,13 @@ var artist_ejdic = {
 ,"meme50" : "メメ50"
 ,"memeniku shinzou" : "めめにくしんぞう"
 ,"memeyu" : "めめゆ"
+,"kasabuta" : "memory"
 ,"meramera jealousy" : "メラメラジェラシー"
 ,"meria" : "メリア"
 ,"meriibe" : "めりーべ"
 ,"mary-san" : "メリサン"
 ,"merkonig" : "メルコニグ"
 ,"merubo run" : ["めるぼ・るん", "めるぼるん"]
-,"melonleaf" : "メロソリーフ"
 ,"mentai" : "めんたい"
 ,"menteiyakuna" : "めんていやくな"
 ,"menbou" : "めんぼー"
@@ -9085,6 +9132,7 @@ var artist_ejdic = {
 ,"moejin" : "萌尽"
 ,"moeno yukiji" : "萌乃雪路"
 ,"moehime nenene" : "萌姫ねねね"
+,"moepu." : "もえぷ。"
 ,"momo" : "MO・MO"
 ,"mon" : "も～ん"
 ,"moka" : "モカ"
@@ -9125,6 +9173,7 @@ var artist_ejdic = {
 ,"mochizuki nana" : "望月奈々"
 ,"mochizuki nozomu" : "望月望"
 ,"mochizuki hall" : ["望月ハル", "鉢月モル"]
+,"mochini" : "餅煮"
 ,"mochimako" : "モチマコ"
 ,"mochimochi yusaku" : "餅望ゆさく"
 ,"motsu" : "もつ"
@@ -9138,7 +9187,6 @@ var artist_ejdic = {
 ,"motozaki akira" : "素崎彰"
 ,"motozaki tsukiko" : "本崎月子"
 ,"motoni modoru" : "本仁戻"
-,"motomiya hiroshi" : "本宮ひろ志"
 ,"motomiya mitsuki" : "もとみやみつき"
 ,"monaka" : ["藻仲", "もなか"]
 ,"monikano" : "モニカノ"
@@ -9148,6 +9196,7 @@ var artist_ejdic = {
 ,"monono ex" : "もののEX"
 ,"monorino" : "モノリノ"
 ,"mohu2factory" : "モフ2製作所"
+,"mofukoke" : "もふこけ"
 ,"mofuriru" : "もふりる"
 ,"momio" : "もみお"
 ,"momico" : "もみ子"
@@ -9192,6 +9241,7 @@ var artist_ejdic = {
 ,"momopon" : "モモぽん"
 ,"momosui piromi" : "桃水ぴろみ"
 ,"momomitsu kinako" : "桃蜜きなこ"
+,"momomo" : ["momomo", "ももも合衆国"]
 ,"momomo gasshuukoku" : "ももも合衆国"
 ,"momoya show-neko" : "桃屋しょう猫"
 ,"momoyama jirou" : "桃山ジロウ"
@@ -9269,6 +9319,7 @@ var artist_ejdic = {
 ,"monden akiko" : "もんでんあきこ"
 ,"mon-petit" : "もんぷち"
 ,"monpechi" : "もんぺち"
+,"mon-mon" : "MON-MON"
 ,"monmon" : ["MONMON", "悶悶"]
 ,"yaiba kyousuke" : "刃狂介"
 ,"yaegashi nan" : "八重樫南"
@@ -9282,7 +9333,6 @@ var artist_ejdic = {
 ,"yagami ken" : ["八神健", "八神けん"]
 ,"yagami sai" : "夜神紗衣"
 ,"yagami shiino" : "矢神しいの"
-,"yagami shuuichi" : "八神秋一"
 ,"yagami shuichi" : "八神秋一"
 ,"yagami dai" : ["八神大", "やがみだい"]
 ,"yagami haruroku" : "矢神春六"
@@ -9294,8 +9344,6 @@ var artist_ejdic = {
 ,"yakisobapantarou" : "ヤキソバぱん太郎"
 ,"yakitomato" : ["焼きトマト", "八木戸マト"]
 ,"yakiniku king" : "焼肉キング"
-,"yakiniku teisyoku" : "焼肉定食"
-,"yakinikuteishoku" : "焼肉定食"
 ,"yakiniku teishoku" : "焼肉定食"
 ,"yagyuu ryuu" : "柳生柳"
 ,"yakushimaru hiroshi" : "薬師丸ひろし"
@@ -9310,7 +9358,6 @@ var artist_ejdic = {
 ,"yakob" : "やこぶ"
 ,"yasakani an" : "ヤサカニ・アン"
 ,"yasaki" : "夜咲"
-,"yazaki kou" : "矢崎恍"
 ,"yazaki hikaru" : "矢崎恍"
 ,"yazaki tooru" : "矢崎透"
 ,"yashiki" : "Yaski"
@@ -9338,7 +9385,6 @@ var artist_ejdic = {
 ,"yatanukikey" : "やたぬき圭"
 ,"yachan" : "やちゃん"
 ,"yatsuashi matomo" : "ヤツアシマトモ"
-,"yatsuashimatomo" : "ヤツアシマトモ"
 ,"yatsuki akehisa" : "八月明久"
 ,"wolfeed" : "夜月ノ孤狼"
 ,"yatsuki hiyori" : "八樹ひより"
@@ -9372,7 +9418,6 @@ var artist_ejdic = {
 ,"yamai" : ["山井", "やまい", "ヤマイ"]
 ,"yamai sakatarou" : ["山井逆太郎", "山井坂太郎"]
 ,"yamaishi juhachi" : "山石18"
-,"yamaishi" : "山石18"
 ,"yamaiso" : "やまいそ"
 ,"yamaimo torotoro" : "山いもとろとろ"
 ,"yamaimo tororo" : ["山芋トロロ", "山芋とろろ"]
@@ -9485,6 +9530,7 @@ var artist_ejdic = {
 ,"yamamoto yammy" : "山本やみー"
 ,"yamamoto yoshifumi" : ["山本よし文", "山本善文"]
 ,"yamamoto johanne" : ["山本夜羽", "山本夜羽音", "玄田生"]
+,"yamamoto ryuusuke" : "山本竜助"
 ,"yamaya oowemon" : "山家大右衛門"
 ,"yaman" : "yaman**"
 ,"yamizawa" : "ヤミザワ"
@@ -9546,6 +9592,7 @@ var artist_ejdic = {
 ,"yuugo" : "ユーゴ"
 ,"yuzaki" : "ユウザキ"
 ,"yuuji" : "ゆうじ"
+,"yu-ji" : "ゆうじ"
 ,"yuji" : "悠路"
 ,"yuushi tessen" : ["柚子鉄線", "柚子まち"]
 ,"u-jin" : "遊人"
@@ -9558,6 +9605,7 @@ var artist_ejdic = {
 ,"yuunagi sesina" : "夕凪セシナ"
 ,"yuunagi seshina" : "夕凪セシナ"
 ,"yuunyan" : "ゆうにゃん"
+,"yuune" : "ゆーね"
 ,"eunos" : "ゆ～のす"
 ,"yuuhi homare" : "ゆうひほまれ"
 ,"yuuma" : "佑真"
@@ -9591,7 +9639,6 @@ var artist_ejdic = {
 ,"yukiusagi." : "ゆきうさぎ。"
 ,"yukie" : "ゆき恵"
 ,"yukion" : "ゆきおん"
-,"yukiguni" : "雪國"
 ,"yukikuni" : "雪國"
 ,"yukiguni omaru" : "雪國おまる"
 ,"yukiko" : "YUKIKO"
@@ -9613,9 +9660,11 @@ var artist_ejdic = {
 ,"yukimaru." : "雪丸。"
 ,"yukimaro yukky" : "ゆきまろゆっきー"
 ,"yukimi" : "ゆきみ"
+,"yukimi iris" : "雪味あいりす"
 ,"yukimino yukio" : "雪見野ユキオ"
 ,"yukimi papino." : "雪見ぱぴの．"
 ,"yukimura" : "ユキムラ"
+,"yukimura usagi" : "雪村うさぎ"
 ,"yukimura kanae" : "幸村佳苗"
 ,"yukimura sei" : "雪村聖"
 ,"yukimura hajime" : "雪村一"
@@ -9721,14 +9770,13 @@ var artist_ejdic = {
 ,"youhei kozou" : "傭兵小僧"
 ,"youma kachie" : "夜馬勝絵"
 ,"yo-ka" : "YO-KA"
-,"yo-jin" : "YO-JIN"
+,"yo-jin" : ["今河ようじん", "YO-JIN"]
 ,"yosuke" : "ヨースケ"
 ,"yoongonji" : "YOONGONJI"
 ,"yoki" : "ヨキ"
 ,"yoki kana" : "斧カナ"
 ,"shiranai hitoshi" : ["よくないひとし", "しらないひとし"]
 ,"yokoi rego" : "横井レゴ"
-,"yokosima" : ["横縞", "縦縞キタ"]
 ,"yokoshima koishi" : "よこしま小石"
 ,"yokoshima takemaru" : "邪武丸"
 ,"yokoshima tadashi" : "横嶋ただし"
@@ -9808,6 +9856,7 @@ var artist_ejdic = {
 ,"carpsukidayo" : "吉本"
 ,"yoshimoto kinji" : "よしもときんじ"
 ,"yosiya" : "吉家"
+,"yoshi yoshiyuki" : "芳よしゆき"
 ,"yoshiragi" : "ヨシラギ"
 ,"yoshiron" : "よしろん"
 ,"yoshiwo" : "よし☆ヲ"
@@ -9858,6 +9907,7 @@ var artist_ejdic = {
 ,"yorozu ichi" : "よろず壱"
 ,"yorozu" : "よろづ"
 ,"yoroduya hyakuhachi" : "万屋百八"
+,"yonketa" : "よんけた"
 ,"yontarou" : "よんたろう"
 ,"yonbangai" : "4番街"
 ,"yonyon" : "よんよん"
@@ -9875,6 +9925,7 @@ var artist_ejdic = {
 ,"library" : "らいぶらり"
 ,"lime" : "Lime"
 ,"lime mint" : "らいむみんと"
+,"raoko" : ["らぉ子", "ますらお氏"]
 ,"lao long" : "ラオロン"
 ,"rakia" : "rakiA"
 ,"ragii" : "裸戯慰"
@@ -9893,6 +9944,7 @@ var artist_ejdic = {
 ,"rusty soul" : "Rusty Soul"
 ,"lasto" : "らすとー"
 ,"rustle" : ["らする", "Rustle"]
+,"rasen kyofu kaku" : "ラセン恐怖閣"
 ,"radiohead" : "ラヂヲヘッド"
 ,"rakkaa" : "らっかあ"
 ,"luxsumildo" : "LUXsumildo"
@@ -9923,6 +9975,7 @@ var artist_ejdic = {
 ,"lunch" : "らんち"
 ,"rando" : "乱道"
 ,"land sale" : "蘭戸せる"
+,"ranhatu" : "乱発"
 ,"ran masumi" : "乱真澄"
 ,"ranma nekokichi" : "乱魔猫吉"
 ,"ranmaru" : "乱丸"
@@ -9943,6 +9996,7 @@ var artist_ejdic = {
 ,"riki" : "RIKI"
 ,"rikudou koushi" : "六道神士"
 ,"rikudou maki" : "六堂真稀"
+,"rig-pa" : "りくぱ"
 ,"rikumoto yoshiyuki" : "陸本美幸"
 ,"rico" : "Rico"
 ,"riko" : "利行"
@@ -9963,6 +10017,7 @@ var artist_ejdic = {
 ,"richard bahman" : "リヒャルト・バフマン"
 ,"ribu" : "りぷ"
 ,"rebutsu" : "りぶつ"
+,"ribyuhki" : ["Rib:y[uhki]", "リブユウキ"]
 ,"rifuru" : "りふる"
 ,"libre" : "Libre"
 ,"rim" : "りむ"
@@ -9996,6 +10051,7 @@ var artist_ejdic = {
 ,"ryokurin" : "りょくりん"
 ,"lilithlauda" : "リリスラウダ"
 ,"riro" : "りろ"
+,"rinki" : "RINKi"
 ,"ring haka" : "リング墓"
 ,"ringo club" : "りんごくらぶ"
 ,"ringo sui" : "りんご水"
@@ -10010,6 +10066,7 @@ var artist_ejdic = {
 ,"rinno arara" : "りんのあらら"
 ,"rinbo" : "リンボ"
 ,"rinri kazuki" : "倫理一輝"
+,"rinri kan" : "リンリ缶"
 ,"louis and visee" : "Louis＆Visee"
 ,"lewis mclaren" : "るいす・まくられん"
 ,"ruuku" : "るーく"
@@ -10064,6 +10121,7 @@ var artist_ejdic = {
 ,"retsuoh" : "烈王"
 ,"redking" : "れっどきんぐ"
 ,"redlight" : "REDLIGHT"
+,"retsuriko oomori" : "れつりこ大盛り"
 ,"lefthand" : "レフトハンド"
 ,"remu" : "れむ"
 ,"lem" : "LEM"
@@ -10074,6 +10132,7 @@ var artist_ejdic = {
 ,"renji" : "練慈"
 ,"renn sport" : "れん・しゅぽると"
 ,"renren" : "れんれん"
+,"roagun" : "ろあぐん"
 ,"rouka" : "ろうか"
 ,"rougetu" : "朧月"
 ,"roshuu takehiro" : "浪州建博"
@@ -10152,6 +10211,7 @@ var artist_ejdic = {
 ,"washimi yu-ko" : "わしみゆーこ"
 ,"wasu" : "ワス"
 ,"wada erika" : "和田エリカ"
+,"watagashi yui" : "わたがしゆい"
 ,"watashiki" : "わたしき"
 ,"watashiya kaworu" : "私屋カヲル"
 ,"wadachi kururu" : "わだちくるる"
@@ -10201,6 +10261,7 @@ var artist_ejdic = {
 ,"wanyanaguda" : "完顔阿骨打"
 ,"wokasiya" : "ヲカシヤ"
 ,"wosushi" : "をすし"
+,"wodae" : "ヲダエ"
 ,"wonawo" : "ヲナヲ"
 ,"n" : "ん"
 ,"nbo" : "んぼ"
@@ -10227,6 +10288,7 @@ var group_ejdic = {
 ,"2b" : "2B"
 ,"2cv.ss" : "2CV.SS"
 ,"2h" : "2H"
+,"2jimusubi" : "二次結び"
 ,"2nd life" : "2nd Life"
 ,"2stroke" : "2STROKE"
 ,"3rdeye" : "3rdEye"
@@ -10244,6 +10306,7 @@ var group_ejdic = {
 ,"70 nenshiki yuukyuu kikan" : "70年式悠久機関"
 ,"88 gou" : "88号"
 ,"a" : "A"
+,"a c" : "(A)C"
 ,"a color summoner" : "アカラサマナ"
 ,"a dash" : "A'"
 ,"a gokuburi" : "A極振り"
@@ -10351,7 +10414,6 @@ var group_ejdic = {
 ,"akanenone" : "AKANENONE"
 ,"akapenguin" : "アカペンギン"
 ,"akari blast" : "Akari Blast!"
-,"akari note" : "アカリノオト。"
 ,"akashiba honpo" : "赤柴本舗"
 ,"akatama" : "アカタマ"
 ,"akatonbo" : "あかとんぼ"
@@ -10406,6 +10468,7 @@ var group_ejdic = {
 ,"amaama-tei" : "甘々亭"
 ,"amadeus no isan" : "アマデウスの遺産"
 ,"amagami dou" : "あまがみ堂"
+,"amaichigo" : "あまいちご"
 ,"amakuchi syoujo" : "AMAKUCHI SYOUJO"
 ,"amanoha" : "天ノ葉"
 ,"amato bu" : "あまとー部"
@@ -10420,6 +10483,7 @@ var group_ejdic = {
 ,"amefuri canvas" : "雨ふりキャンバス"
 ,"american kenpou" : "アメリカン拳法"
 ,"ameshoo" : "あめしょー"
+,"amethyst darkness" : "あめじすとダークネス"
 ,"ameya." : "飴屋。"
 ,"amisawa kenkyuujo" : "網澤研究所"
 ,"ammolite" : "アンモライト"
@@ -10480,12 +10544,14 @@ var group_ejdic = {
 ,"aomizuan" : "青水庵"
 ,"aozora biscuit" : "青空ビスケット"
 ,"apadash" : "アパダッシュ"
+,"apart de matteru" : "apartで待ってる"
 ,"aphrodite" : "あふろでぃ～て"
 ,"apocrine." : "あぽくりん。"
 ,"appe-" : "アパダッシュ"
 ,"appetite" : "Appetite"
 ,"apple pie" : "Apple Pie"
 ,"apple pie en" : "Apple Pie えん"
+,"apple water" : "Apple Water"
 ,"applecat" : "あっぷるきゃっと"
 ,"applemint" : "あっぷるみんと"
 ,"applemint black" : "あっぷるみんとBLACK"
@@ -10511,6 +10577,7 @@ var group_ejdic = {
 ,"archives" : "アーカイブ"
 ,"arctic pan" : ["北極鍋", "ARCTIC-PAN"]
 ,"are." : "あれ。"
+,"area14" : "エリア14"
 ,"arekusa thunder" : "アレクササンダー"
 ,"arestica" : "ARESTICA"
 ,"areya" : "あれ屋"
@@ -10547,6 +10614,7 @@ var group_ejdic = {
 ,"asagayatei" : "Asagayatei"
 ,"asaka sangyou" : "朝霞産業"
 ,"asakatsu" : "あさかつ"
+,"asakaze no shizuku" : "朝風の雫"
 ,"asanoya" : ["浅野屋", "浅廼屋"]
 ,"asatsuki dou" : "朝月堂"
 ,"asatsukimint" : "アサツキミント"
@@ -10575,6 +10643,7 @@ var group_ejdic = {
 ,"astronauts spica" : "アストロノーツ・スピカ"
 ,"astronomy" : "ASTRONOMY"
 ,"asuka shinozaki" : "飛鳥しのざき"
+,"at e.com" : "@e.com"
 ,"atelier bord" : "Atelier Bord"
 ,"atelier d" : "アトリエD"
 ,"atelier gh" : "Atelier GH"
@@ -10659,6 +10728,7 @@ var group_ejdic = {
 ,"bakeda daigaku" : "バケダ大学"
 ,"bakugeki monkeys" : "爆撃モンキーズ"
 ,"bakuhatsu brs." : "ばくはつBRS"
+,"bakuhatsu market" : "爆発まーけっと"
 ,"bakunyu fullnerson" : "爆乳フルネルソン"
 ,"bakuretsu fusen" : "爆裂風船"
 ,"bakusou special" : "爆走スペシャル"
@@ -10669,6 +10739,7 @@ var group_ejdic = {
 ,"banana sakana" : "バナナサカナ"
 ,"banana saruen" : ["ばななサル園", "BANANA MONKY PARK"]
 ,"banana shu-shu" : "BANANA Shu-Shu"
+,"banana style" : "ばななすたいる"
 ,"bananajam" : "BANANA JAM"
 ,"bandit" : "BANDIT"
 ,"bannoutumayoujiire" : "万能つまようじ入れ"
@@ -10684,6 +10755,7 @@ var group_ejdic = {
 ,"batten kariba" : "×仮歯"
 ,"batterken" : "BatterKen"
 ,"battle fighters oretachi" : "バトルファイターズ俺たち！"
+,"bavarois-bass" : "ババロアバス"
 ,"b-baba-s" : "B-BABA-S"
 ,"bbb-extra" : "BBBえくすとら"
 ,"bbg" : "BBG"
@@ -10694,6 +10766,7 @@ var group_ejdic = {
 ,"beat-pop" : "BEAT POP"
 ,"bebe" : "BEBE"
 ,"bect" : "Bect"
+,"beeeee nest" : "蜂巣【ハチノス】"
 ,"beelzebub" : "ベルゼブブ"
 ,"beenyan" : "び～にゃん"
 ,"beep-beep" : "BEEP-BEEP!"
@@ -10709,6 +10782,7 @@ var group_ejdic = {
 ,"berkana" : "ベルカナ"
 ,"berries" : "ベリーズ"
 ,"berry lollipop" : "Berry Lollipop"
+,"berry sweet pallet" : "べりーすいーとぱれっと"
 ,"bible" : "BIBLE"
 ,"bicolor" : "Bicolor"
 ,"big boss" : "BIG BOSS"
@@ -10721,6 +10795,7 @@ var group_ejdic = {
 ,"bis" : "Bis"
 ,"bishojojisan" : "美少女おじさん"
 ,"bishop" : "BISHOP"
+,"bitch bokujou" : "Bitch牧場"
 ,"biwa gakudan" : "琵琶楽団"
 ,"bizensiki roroppu" : "備前式ロロップ"
 ,"bks studio" : "BKS STUDIO"
@@ -10787,6 +10862,7 @@ var group_ejdic = {
 ,"booblian" : "Booblian"
 ,"bootup" : "bootUP!"
 ,"boru kikaku" : "ぼる企画"
+,"botibotiikoka" : "ぼちぼちいこか"
 ,"bottomress pit" : "BOTTOMRESS PIT"
 ,"botugo" : "没後"
 ,"bouken koubou" : "冒険工房"
@@ -10839,6 +10915,7 @@ var group_ejdic = {
 ,"c drive" : "C：Drive"
 ,"c.a.t" : "CAT Creative Art Team"
 ,"c.bjim" : "C.Bjim"
+,"c.c koubou" : "C.C工房"
 ,"c.c. clockup" : "C.C. CLOCKUP"
 ,"c.r.c" : "C.R.C"
 ,"c.rs nest" : "C.R's NEST"
@@ -10878,6 +10955,7 @@ var group_ejdic = {
 ,"carriere" : "Carriere"
 ,"cartagra" : "骨牌倉"
 ,"c-arts" : "C-ARTS"
+,"casis-kabosu" : "カシスかぼす"
 ,"casket" : "Casket"
 ,"casmania" : "CASMANIA"
 ,"cat expert" : "きゃっといいえっくす"
@@ -10950,6 +11028,7 @@ var group_ejdic = {
 ,"chirimen naoyuki" : "ちりめんなおゆき"
 ,"chisakiss" : "チサキッス"
 ,"chise" : "千世"
+,"chiukorone" : "ちうころね"
 ,"chiyori koubou" : "ちより工房"
 ,"chocolate banana ou lait" : "Chocolate Banana Ou lait"
 ,"chocolate kinema" : "Chocolate Kinema"
@@ -10961,8 +11040,10 @@ var group_ejdic = {
 ,"choki no kamisama" : "ちょきの神さま"
 ,"chokore topafe" : "チョコレートパフェ"
 ,"chokudoukan" : "直道館"
+,"chotto b-sen" : "ちょっとB専"
 ,"chotto dake aruyo." : "チョットだけアルヨ。"
 ,"chou-cream-sunday" : "しゅーくりーむさんでー"
+,"chouhei sanchi no segare" : "徴兵さんちの倅"
 ,"choujikuu yousai kachuusha" : "超時空要塞カチューシャ"
 ,"chouzankai" : "超斬開"
 ,"chronicle" : "くろにくる"
@@ -10972,6 +11053,7 @@ var group_ejdic = {
 ,"chuugoku 12man" : "中国12万"
 ,"chuuka mantou" : "中華饅頭"
 ,"chuuni" : "ちゅうに"
+,"chuusei mafuman" : "中性まふまん"
 ,"cico" : "Cico"
 ,"ciel" : "CIEL"
 ,"cinematograph" : "CINEMATOGRAPH"
@@ -11000,12 +11082,14 @@ var group_ejdic = {
 ,"citron soft" : "しとろんソフト"
 ,"citrus" : "Citrus"
 ,"citrus air" : "Citrus Air"
+,"citrus junos" : "Citrus junos"
 ,"cla cla clala" : "Cla Cla Clala"
 ,"clam chowder" : "くらむちゃうだー"
 ,"clammbon" : "クラムボン"
 ,"clapworks" : "CLAPWORKS"
 ,"class of love girls" : "ふともも組"
 ,"clear" : "Clear"
+,"clear doll" : "Clear Doll"
 ,"cleari tei" : "くれり亭"
 ,"clearmana" : "クリアマナ"
 ,"clesta" : "クレスタ"
@@ -11016,6 +11100,7 @@ var group_ejdic = {
 ,"clockup kikaku" : "クロックアップ企画"
 ,"clockup team anise" : "CLOCKUP team.ANISE"
 ,"closet child" : "CLOSET CHILD"
+,"cloudair" : "CLOUDAIR"
 ,"clover" : "CLOVER"
 ,"clover kai" : "くろーヴァー会"
 ,"club bacteria" : "くらぶ ばくてりあ"
@@ -11119,7 +11204,6 @@ var group_ejdic = {
 ,"da hootch" : "DA HOOTCH"
 ,"dadacha" : "だだちゃ！"
 ,"dagashiya" : "駄菓子屋"
-,"dai 14 dokritsu butai" : "第14独立部隊"
 ,"dai 14 dokuritsu butai" : "第14独立部隊"
 ,"dai 46 kishidan" : "第46騎士団"
 ,"dai 6 kichi" : "第６基地"
@@ -11209,6 +11293,7 @@ var group_ejdic = {
 ,"digital wife project" : ["デジタルワイフProject", "熟女神の黒穴"]
 ,"digitalian cafe" : "Digitalian Cafe"
 ,"digix" : "digiX"
+,"dinosaur house" : "だいなそ～ハウス"
 ,"diogenes club" : "ディオゲネスクラブ"
 ,"disabel" : "DisAbel"
 ,"discovery" : "DISCOVERY"
@@ -11232,6 +11317,7 @@ var group_ejdic = {
 ,"dojinchi" : "どじんち"
 ,"dojiro books" : "どじろーブックス"
 ,"dokkoi soft" : "どっ恋ソフト"
+,"doku marimo" : "毒マリモ"
 ,"doku pepper" : ["doku-pepper", "毒胡椒"]
 ,"dokudenpa kenkyuusho" : "毒電波研究所"
 ,"dokumushi shokeitai" : "毒虫処刑隊"
@@ -11307,6 +11393,7 @@ var group_ejdic = {
 ,"ego" : "イージーオー"
 ,"egoistic honey" : "Egoistic Honey"
 ,"egonokatamari" : "エゴノカタマリ"
+,"egyptsobaya" : "エジプトそば屋"
 ,"eight beat" : "エイトビート"
 ,"eighth note" : "eighthnote"
 ,"einsatz gruppe" : "EINSATZ GRUPPE"
@@ -11322,6 +11409,7 @@ var group_ejdic = {
 ,"elle-murakami" : "elle-叢神"
 ,"elysion" : "Elysion"
 ,"emuo koubou" : "えむお工房"
+,"enarizushi" : "えなりずし"
 ,"ende der welt" : "Ende der Welt"
 ,"engawa doumei" : "えんがわ同盟"
 ,"engetsuten" : "遠月点"
@@ -11398,6 +11486,7 @@ var group_ejdic = {
 ,"fairytale" : "フェアリーテール"
 ,"fairytale hardcover" : "フェアリーテールHARDCOVER"
 ,"fairytale red-zone" : "フェアリーテールRED-ZONE"
+,"fake an" : "FAKE庵"
 ,"fakestar" : "FAKE STAR"
 ,"family affair" : "Family Affair"
 ,"fangs" : "FANGS"
@@ -11407,6 +11496,7 @@ var group_ejdic = {
 ,"farm kumanoki" : "ファームくまのき"
 ,"fastest lap" : "FASTEST LAP"
 ,"favorite" : "FAVORITE"
+,"favoritetrick" : "FavoriteTrick!"
 ,"felicia" : "Felicia"
 ,"felt-kobo" : "ふぇると工房"
 ,"fenrir" : "ふぇんりる"
@@ -11435,6 +11525,7 @@ var group_ejdic = {
 ,"flomox" : "FLOMOX"
 ,"flower crown" : "Flower Crown"
 ,"fluorite" : "Fluorite"
+,"fly dish" : "ふらいでぃっしゅ"
 ,"flying panjandrum" : "ふらいんぐパンジャンドラム"
 ,"flyingshine" : "FlyingShine"
 ,"flyingshine black" : "FlyingShine黒"
@@ -11446,6 +11537,7 @@ var group_ejdic = {
 ,"fools works" : "FOOLS WORKS"
 ,"forbidden city" : "Forbidden City"
 ,"foresight" : "フォーサイト"
+,"forest caravan" : "フォレスト・キャラバン"
 ,"fortune" : "ふぉ～ちゅん♪"
 ,"foster" : "FOSTER"
 ,"foundation" : "FOUNDATION"
@@ -11511,6 +11603,7 @@ var group_ejdic = {
 ,"fuusen club kuroshiki" : "風船クラブ 黒式！"
 ,"fuyuchuu natsukusa" : "冬中夏草"
 ,"fuyunatsu" : "ふゆなつ"
+,"fuyuudou" : "浮有堂"
 ,"fuzoku kugayama kindergarden" : "附属久我山キンダーガーデン"
 ,"fuzukikai" : "文月会"
 ,"fuzume" : "ふずめ"
@@ -11533,8 +11626,6 @@ var group_ejdic = {
 ,"galley" : "画嶺"
 ,"gambler club" : "ギャンブラー倶楽部"
 ,"game dome" : "GAME DOME"
-,"game dome ariake" : "GAME DOME 有明店"
-,"game dome hamamatsuchouten" : "GAME DOME 浜松町店"
 ,"gamushara" : "がむしゃら"
 ,"ganmenki joe" : "厳面鬼JOE"
 ,"-ganso- shioya honpo" : "元祖塩屋本舗"
@@ -11558,6 +11649,7 @@ var group_ejdic = {
 ,"geboku shuppan" : "下僕出版"
 ,"gebokudou" : "下僕堂"
 ,"gedou shoukai" : "外道商会"
+,"gegera standard" : "GEGERA STANDARD"
 ,"geiwamiwosukuu" : "芸は身を救う！！"
 ,"gekidan gengorouza" : "劇団げんごろう座"
 ,"gekidan kinmirai" : "劇團近未来"
@@ -11621,6 +11713,7 @@ var group_ejdic = {
 ,"glow lamp" : "ぐろーらんぷ"
 ,"go go heaven" : "Go! Go! Heaven!!"
 ,"goberazzo" : "ごべらっつぉ"
+,"god ryokutya" : "GOD緑茶"
 ,"gokudou daigensui" : "極道大元帥"
 ,"gokufero" : "極フェロ"
 ,"goku-raku" : "GOKU-RAKU"
@@ -11707,6 +11800,7 @@ var group_ejdic = {
 ,"hacchakesou" : "はっちゃけ荘"
 ,"hacchoubori" : "八丁堀"
 ,"hachigo" : "ハチゴ"
+,"hachihachihachi" : "蜂蜂蜂"
 ,"hachimitsu kumasan" : "はちみつくまさん"
 ,"hachimitsu soft" : "はちみつそふと"
 ,"hachimitsu syoujo" : "蜂蜜少女"
@@ -11759,6 +11853,7 @@ var group_ejdic = {
 ,"haoh" : "覇王"
 ,"hapoi-dokoro" : "はぽい処"
 ,"happies" : "ハピエス"
+,"happiness milk" : "はぴねすみるく"
 ,"happo ryuu" : "HAPPO流"
 ,"happy birthday" : "Happy Birthday"
 ,"happy color festival" : "HAPPY COLOR FESTIVAL!"
@@ -11774,6 +11869,7 @@ var group_ejdic = {
 ,"hard" : "HARD"
 ,"hard flogs" : "Hard Flogs"
 ,"hard taco" : "HARD TACO"
+,"harigane shinshi doumei" : "針金紳士同盟"
 ,"harimaya" : "播磨屋"
 ,"harmonia" : "Harmonia"
 ,"harmorise" : "Harmorise"
@@ -11792,6 +11888,7 @@ var group_ejdic = {
 ,"hatena-box" : "HATENA-BOX"
 ,"hato no sushiki seisakusho" : "はとのす式製作所"
 ,"hatogoya" : "鳩小屋"
+,"hawk bit" : "ホークビット"
 ,"hayashigumi" : "林組"
 ,"hayo-cinema" : "はよしねま"
 ,"hayonipo" : "はよにぽ"
@@ -11813,6 +11910,7 @@ var group_ejdic = {
 ,"hechima koubou" : "へちま工房"
 ,"hegurimurayakuba" : "へぐり村役場"
 ,"heisei chachamaru dou" : "平成茶々丸堂"
+,"hekatoncheir" : "HEKATONCHEIR"
 ,"hekoheko paradise" : "へこへこぱらだいす"
 ,"heliodor" : "Heliodor"
 ,"hellabunna" : ["HELLABUNNA", "へらぶな"]
@@ -11852,6 +11950,7 @@ var group_ejdic = {
 ,"higuma-ya" : "ひぐま屋"
 ,"hiiro no kenkyuushitsu" : "灯色の研究室"
 ,"hijouguchi" : "ひじょうぐち"
+,"hikagemon" : "ひかげもん"
 ,"hikakuteki simple na panty" : "比較的シンプルなパンティ"
 ,"hikari no shinden" : "光の神殿"
 ,"hikarito mahou koubou" : "光と魔法工房"
@@ -11868,6 +11967,7 @@ var group_ejdic = {
 ,"himeya" : "姫屋"
 ,"himeya soft" : "姫屋ソフト"
 ,"himitsu kessha love hunter" : "秘密結社愛狩人"
+,"himitsukessya usagi" : "秘密結社うさぎ"
 ,"himura nyuugyou" : "比村乳業"
 ,"hinakan" : "ヒナ缶"
 ,"hinaprin" : "Hina-prin"
@@ -11877,6 +11977,7 @@ var group_ejdic = {
 ,"hi-per pinch" : ["ハイパーピンチ", "Hi-per PINCH"]
 ,"hirojuu renshuuchou" : "広十練習帖"
 ,"hirokaworld" : "ヒロカワールド"
+,"hirono-ke" : "ヒロノ家"
 ,"hirusuta" : "ヒルスタ"
 ,"hisagoya" : "ヒサゴヤ"
 ,"hispano-suiza" : "Hispano-Suiza"
@@ -11930,6 +12031,7 @@ var group_ejdic = {
 ,"honyarara pink" : "ほにゃららPink"
 ,"honyo no uchi" : "ほにょのうち"
 ,"hook" : ["HOOK", "HOOKSOFT"]
+,"hooliganism" : "集団暴力"
 ,"horizontal world" : "Horizontal World"
 ,"horonaminz" : "ホロナミンZ"
 ,"horsetail" : "ほーすている"
@@ -11954,6 +12056,7 @@ var group_ejdic = {
 ,"hungrrrry" : "HUNGRRRRY"
 ,"huzinami koubou" : "藤波工房"
 ,"hyakumanben alien" : "百万遍エイリアン"
+,"hyakumangoku bankoku hakurankai" : ["百万石万国博覧会", "ますらおX"]
 ,"hy-dou" : "灰同"
 ,"hyoco road" : "ひょこ道"
 ,"hyoui lover" : ["憑依ラヴァー", "憑依好きの人"]
@@ -11984,6 +12087,7 @@ var group_ejdic = {
 ,"ichiokumangenjaya" : "一億万軒茶屋"
 ,"ico-ba" : "Ico-ba"
 ,"idenshi no fune" : "遺伝子の舟"
+,"idomizuya" : "井戸水屋"
 ,"ifdef" : "#ifdef"
 ,"ignition" : "イグニッション"
 ,"igyouha club" : "異形波倶楽部"
@@ -12008,8 +12112,10 @@ var group_ejdic = {
 ,"imakaya" : "いまか屋"
 ,"imitation genome" : "イミテーションゲノム"
 ,"imitation moon" : "Imitation Moon"
+,"imokenpi kinenbi" : "いもけんぴ記念日"
 ,"imomuya honpo" : "いもむや本舗"
 ,"imonoan" : "芋ノ庵"
+,"imoru suisou" : "いもる水槽"
 ,"in the sky" : "In The Sky"
 ,"inbou no teikoku" : "陰謀の帝国"
 ,"incarose" : "インカローズ"
@@ -12024,6 +12130,7 @@ var group_ejdic = {
 ,"inharmonicity" : "Inharmonicity"
 ,"inishie no nushi" : "いにしえのぬし"
 ,"initiative" : "イニシアティ部"
+,"ink complex" : "Ink Complex"
 ,"inkpot" : "INKPOT"
 ,"innk" : "InnK"
 ,"innocence" : "Innocence"
@@ -12047,6 +12154,7 @@ var group_ejdic = {
 ,"inuya" : "INUYA"
 ,"invoice" : "インヴォイス"
 ,"io lite" : "Io lite"
+,"iota works" : "イオタワークス"
 ,"ippan seijin" : "一般星人"
 ,"i-raf-you" : "I-Raf-you"
 ,"irodori" : "彩～IRODORI～"
@@ -12061,6 +12169,7 @@ var group_ejdic = {
 ,"island belle" : "Island Belle"
 ,"isotonix" : "アイソトニクス"
 ,"itaba tatamiten" : "板場畳店"
+,"italian nanakusa" : "イタリアン七草"
 ,"itohanana" : "イトハナナ"
 ,"itou life" : "伊東ライフ"
 ,"itsukidou" : "itsukidoh"
@@ -12121,6 +12230,7 @@ var group_ejdic = {
 ,"jitsuyou tosho fukyuukai r" : ["実用図書普及会", "実用図書普及会R"]
 ,"jiyou-kyousou" : "滋養狂騒"
 ,"jiyuugaoka shoutengai" : "自由が丘商店会"
+,"jk-pasta" : "JKぱすた"
 ,"j-m-box" : "J-M-BOX"
 ,"joji panchu uriba" : "女児ぱんちゅ売場"
 ,"joker type" : "JOKER TYPE"
@@ -12190,6 +12300,7 @@ var group_ejdic = {
 ,"kajura" : "かじゅら"
 ,"kaki no boo" : "柿ノ房"
 ,"kaki no tane" : "夏季のタネ"
+,"kakinotanehitotsubu" : "柿の種一粒"
 ,"kakohimenoutuwa" : "KAKOHIMENOUTUWA"
 ,"kakumei seifu kouhoushitsu" : "革命政府広報室"
 ,"kakurenbo" : "かく恋慕"
@@ -12210,6 +12321,7 @@ var group_ejdic = {
 ,"kamukamu" : "かむかむっ！"
 ,"kaname" : "要"
 ,"kanamedan" : "要団"
+,"kanamiya" : "かなミ屋"
 ,"kanan koubou" : "かなん工房"
 ,"kanchuumimai" : ["寒中見舞", "あかいくつ倶楽部"]
 ,"kaneko" : "KANEKO"
@@ -12233,6 +12345,7 @@ var group_ejdic = {
 ,"karajishi" : "唐獅子"
 ,"karakishi youhei-dan" : "からきし傭兵団"
 ,"karashi mentaiko" : "からしめんたいこ"
+,"karazishibotan" : "からじしぼたん"
 ,"karen soft" : "可憐ソフト"
 ,"kare-na lyric" : "Kare-na Lyric"
 ,"karintou" : "かりん党"
@@ -12277,6 +12390,7 @@ var group_ejdic = {
 ,"kenrou koubo" : "けんろー工房"
 ,"kensei haou shoukai" : "剣聖覇皇商会"
 ,"kensoh ogawa" : "ケンソウオガワ"
+,"kereno teikoku" : "けれの帝国"
 ,"keroq" : "ケロQ"
 ,"kesson shoujo" : "欠損少女"
 ,"ketsukaseya" : "けつかせ屋"
@@ -12298,6 +12412,7 @@ var group_ejdic = {
 ,"kikkaya" : "橘花屋"
 ,"kikouken" : "機甲犬"
 ,"kikurage-ya" : "きくらげ屋"
+,"kikuya" : "姫玖屋"
 ,"kikyakudou" : ["鬼脚堂", "KIKYAKUDOU"]
 ,"killer pierce" : "Killer Pierce"
 ,"kimarinet" : "KIMARINET"
@@ -12358,7 +12473,6 @@ var group_ejdic = {
 ,"koinu kantai" : "子犬艦隊"
 ,"koisiya" : "恋紙屋"
 ,"koito sousakusho" : "小糸創作所"
-,"koitosousakusyo" : "小糸創作所"
 ,"kojimashiki" : "コジマシキ"
 ,"kokesimuken" : "こけしム軒"
 ,"kokikko" : "KOKIKKO"
@@ -12391,6 +12505,7 @@ var group_ejdic = {
 ,"kopikura" : "こぴくら"
 ,"korisuya" : "こりすや"
 ,"korokoro koronp" : "ころころころんぴ"
+,"korokoro saikoro" : "ころころダイス"
 ,"korupon tantei dan" : "こるぽん探偵団！"
 ,"kosakunin retsuden" : "小作人列伝"
 ,"kotatsuya" : "こたつ屋"
@@ -12416,7 +12531,9 @@ var group_ejdic = {
 ,"koyuki-ya" : "KOYUKI屋"
 ,"krutta fan" : "Krutta Fan"
 ,"ks project" : "K's Project"
+,"kudamono monogatari" : "果物物語"
 ,"kudoki dancer" : "くどきダンサー"
+,"kuhen republic" : "くへんリパブリック"
 ,"kujira club" : "くじら倶楽部"
 ,"kujira logic" : "くぢらろじっく"
 ,"kujuukuri nyajuu kai" : "九十九里ニャ獣会"
@@ -12464,6 +12581,7 @@ var group_ejdic = {
 ,"kuuchuu caricature" : "空中カリカチュア"
 ,"kuuronziyou" : "九龍城"
 ,"kuusou monochrome" : "空想モノクローム"
+,"kuusou shoujo" : "空想少女"
 ,"kuwon no tobari" : "くおんの帳"
 ,"kuzuryuu" : "九頭龍"
 ,"kyockchokyock" : "きょくちょ局"
@@ -12512,6 +12630,7 @@ var group_ejdic = {
 ,"leafgun" : "LEAFGUN"
 ,"leaz koubou" : "りーず工房"
 ,"left side" : "Left Side"
+,"lemon drop" : "れもんどろっぷ"
 ,"lemonmaiden" : "Lemon Maiden"
 ,"leo-circle" : "LEO-CIRCLE"
 ,"leonat koubou" : "レオナト工房"
@@ -12545,6 +12664,7 @@ var group_ejdic = {
 ,"limecat" : "LimeCat"
 ,"limit breakers" : "LIMIT BREAKERS"
 ,"limit cycle" : "LIMIT CYCLE"
+,"line out" : "ラインアウト"
 ,"lipstar" : "LIPSTAR"
 ,"liquid" : "Liquid"
 ,"liquid-shine" : "Liquid-Shine"
@@ -12558,9 +12678,11 @@ var group_ejdic = {
 ,"lively boys" : "LIVELY BOYS"
 ,"liz" : "Liz"
 ,"l-letter" : "L-letter"
+,"location outside" : "Location Outside"
 ,"log house" : "Log House"
 ,"lolitachannel" : "LolitaChannel"
 ,"lonely church" : "Lonely Church"
+,"lonelyplum." : "LonelyPlum。"
 ,"longhorntrain" : "LongHornTrain"
 ,"lost garden" : "Lost Garden"
 ,"lost heart" : "Lost Heart"
@@ -12622,6 +12744,7 @@ var group_ejdic = {
 ,"machednia" : "まけどに屋"
 ,"machwing" : "マッハウイング"
 ,"macv-sog" : "MACV-SOG"
+,"mad capsule" : "MAD CAPSULE"
 ,"mado soft" : "まどそふと"
 ,"madoromi andon" : "まどろみ行灯"
 ,"madraid" : "マッドレイド"
@@ -12654,6 +12777,7 @@ var group_ejdic = {
 ,"majimeya" : "真面目屋"
 ,"maka-rakko" : "MAKA-RAKKO"
 ,"makaron soft" : "まかろんソフト"
+,"makino eki" : "牧野駅"
 ,"makino jimusho" : "マキノ事務所"
 ,"makotonet" : "MAKOTONET"
 ,"makura" : ["枕", "けろ枕"]
@@ -12681,6 +12805,7 @@ var group_ejdic = {
 ,"mannen dokodoko dondodoko" : "まんねんドコドコドンドドコ"
 ,"manoou noguchi eigyou nika" : "魔の王野口営業二課"
 ,"mapler" : "MAPLER"
+,"mappa namatta" : "トランポリンプリン"
 ,"maraparte" : "Maraparte"
 ,"marble candy soft" : "マーブルCandySoft"
 ,"marble candysoft" : "マーブルCandySoft"
@@ -12691,12 +12816,14 @@ var group_ejdic = {
 ,"marcys" : "MARCY'S"
 ,"marialite" : "Marialite"
 ,"mari-chan fc" : "まりちゃんFC"
+,"marimo-ya" : "まりも屋"
 ,"marine" : "マリン"
 ,"marine heart" : "マリンハート"
 ,"maritozzo" : "Maritozzo"
 ,"marked-two" : "Marked-two"
 ,"marmalade" : "ま～まれぇど"
 ,"maron maron" : "まろん☆まろん"
+,"maron shugi" : "マロン主義"
 ,"marron" : "Marron"
 ,"marry bell" : "Marry Bell"
 ,"marshmallow balloon" : "マシュマロ風船"
@@ -12708,6 +12835,7 @@ var group_ejdic = {
 ,"maruta-dojo" : "丸田道場"
 ,"mary" : "MARY"
 ,"maskdo" : "ますく堂"
+,"masochist high" : "マゾヒスト・ハイ"
 ,"mastermind" : "MasterMind"
 ,"masulao maximum" : "MASULAO MAXIMUM"
 ,"masys" : "Masys"
@@ -12768,6 +12896,7 @@ var group_ejdic = {
 ,"melty koubou" : "メルティ工房"
 ,"memeya" : "メメ屋"
 ,"memoria" : "Memoria"
+,"menbou renpou" : "めんぼーれんぽー"
 ,"mendako suizokukan" : "めんだこ水族館"
 ,"mengerekun" : "めんげれくん"
 ,"mens equal k" : "MEN'S=K"
@@ -12791,6 +12920,7 @@ var group_ejdic = {
 ,"metal bunshitsu" : "METAL分室"
 ,"metal corpse" : "Metal Corpse"
 ,"metal delicious" : "メタルデリシャス"
+,"metamor" : "めたもる"
 ,"metamorphose" : "Metamorphose"
 ,"meteor" : "Meteor"
 ,"metsuki warui kyoudan" : "目つき悪い教団"
@@ -12799,6 +12929,7 @@ var group_ejdic = {
 ,"micro page" : "みくろぺえじ"
 ,"microbit" : "Microbit"
 ,"midareageha" : "乱蝶姫"
+,"midareuchi" : "乱れ撃ち"
 ,"middly" : "MIDDLY"
 ,"midoriiro cut in" : "緑色カットin"
 ,"midorineko" : "碧猫"
@@ -12837,6 +12968,7 @@ var group_ejdic = {
 ,"mimizuki mimizuku." : "ミミ好きミミ尽ク。"
 ,"mimoneland" : "ミモネランド"
 ,"minamihamaya" : "南浜屋"
+,"minamo zuki" : "水面月"
 ,"minatekishugi" : "御奈的主義"
 ,"minato carnival" : "みなとカーニバル"
 ,"minato-soft" : "みなとそふと"
@@ -12857,6 +12989,7 @@ var group_ejdic = {
 ,"miracleburn" : "みらくるバーン"
 ,"mirage-soft" : "みらーじゅそふと"
 ,"mirai seiki maruhi club" : "未来世紀マル秘倶楽部"
+,"miraiha kireini" : "ミライハキレイニ"
 ,"miraiya" : "MIRAIYA"
 ,"mirin" : "ミリン"
 ,"mirukomi" : "Mirukomi"
@@ -12900,6 +13033,7 @@ var group_ejdic = {
 ,"mizumo club" : "みずも倶楽部"
 ,"mizunekotei" : "水猫亭"
 ,"mizutama shouboudan" : "みずたま消防団"
+,"mizutamari" : "みずたまり"
 ,"mizutaniya" : "水谷屋"
 ,"mizutataki" : "みずたたき"
 ,"mjgg" : "もりじおぎゅうぎゅう"
@@ -12909,6 +13043,7 @@ var group_ejdic = {
 ,"mocchimochiya" : "もっちもち屋"
 ,"mochi mochi bomb" : "もちもち爆弾"
 ,"mochinchi" : "もちんち"
+,"mochini house" : "モチニハウス"
 ,"mochi-ya" : ["餅屋", "もち屋"]
 ,"modae shine" : "悶え死ね！！！"
 ,"modae tei" : "悶亭"
@@ -12921,6 +13056,7 @@ var group_ejdic = {
 ,"moehina kagaku" : "萌雛化学"
 ,"mofumanjuu" : "もふまんじゅう"
 ,"mofumofuen" : "もふもふ苑"
+,"mofurentei" : "もふれん亭"
 ,"mokumokudo" : "もくもく堂"
 ,"mokusei zaijuu" : "木星在住"
 ,"mokushiroku" : "黙示録"
@@ -13019,7 +13155,9 @@ var group_ejdic = {
 ,"mukuton kyouju to soratobu potato." : "むくトン教授と空飛ぶポテト。"
 ,"mukyou no utopia" : "夢境ノUtopia"
 ,"multi-link" : "MULTI-LINK"
+,"multi-type" : "Multi-Type"
 ,"munchengraph" : "MunchenGraph"
+,"munimuni uninigiri" : "むにむにうににぎり"
 ,"munomeritei" : "むめのり亭"
 ,"murakami suigun no yakata" : "村上水軍の館"
 ,"murapara" : "むらパラ！"
@@ -13057,6 +13195,7 @@ var group_ejdic = {
 ,"nagomi-chaya" : "なごみ茶屋"
 ,"nagumo curry-bu" : "なぐもカレー部"
 ,"nagumoya" : "なぐも屋"
+,"nahabaru" : "ナハバル"
 ,"nail" : "Nail"
 ,"nail sharp" : "Nail Sharp"
 ,"naitou2" : "NAITOU2"
@@ -13100,6 +13239,7 @@ var group_ejdic = {
 ,"nas-on-ch" : "NAS-ON-CH"
 ,"nataku no omise" : "なたくのお店"
 ,"natsukon" : "なつこん"
+,"natto cola" : "納豆コーラ"
 ,"nattou mania" : ["納豆☆マニア", "mania☆nattou"]
 ,"navel" : "Navel"
 ,"navy blue" : "NavyBlue"
@@ -13139,6 +13279,7 @@ var group_ejdic = {
 ,"neko masshigura" : "ねこまっしぐら"
 ,"neko neko soft" : "ねこねこソフト"
 ,"neko no maccha parfait" : "猫の抹茶パフェ"
+,"neko no mimi" : "ねこのみみ"
 ,"neko no paraiso" : "猫のパライソ"
 ,"neko pantsu" : "ねこぱんつ"
 ,"neko saffron" : "ネコサフラン"
@@ -13159,6 +13300,8 @@ var group_ejdic = {
 ,"nekomiya" : "猫見屋"
 ,"nekonin-so" : "猫忍荘"
 ,"nekonokone" : "ねこのこね"
+,"nekonote shobou" : "ねこのてしょぼう"
+,"nekonumedou" : "ネコぬめ堂"
 ,"nekoranbu" : "猫乱舞"
 ,"nekosenyou milk" : "猫専用牛乳"
 ,"nekotank" : "ねこタンク"
@@ -13177,7 +13320,6 @@ var group_ejdic = {
 ,"netorare no tami" : "ネトラレの民"
 ,"nettaigyo club" : "熱帯魚倶楽部"
 ,"neu" : "NEU"
-,"neuromancer" : "NEUROMANCER"
 ,"neuromancer." : "NEUROMANCER."
 ,"new koubou" : "NEW工房"
 ,"news" : "NEWS"
@@ -13203,6 +13345,7 @@ var group_ejdic = {
 ,"nikka" : "NIKKA"
 ,"niko" : "NIKO"
 ,"nikomark" : "にこまあく"
+,"nikomic ramen" : "NikomiC Ramen"
 ,"nikonikomachi" : "にこにこ街"
 ,"nikopondo" : "NIKOPONDO"
 ,"niku ringo" : "肉りんご"
@@ -13213,6 +13356,7 @@ var group_ejdic = {
 ,"nina" : "NINA"
 ,"nine tail" : "NINE TAIL"
 ,"ninelives" : "NINELIVES"
+,"ningen miman" : "人間未満"
 ,"ningyou gishou" : "人形技廠"
 ,"ninokoya" : "にのこや"
 ,"nipopo crisis" : "ニポポクライシス"
@@ -13233,6 +13377,7 @@ var group_ejdic = {
 ,"nnz dan" : "NNZ団"
 ,"no brand" : "NO_BRAND"
 ,"noa" : "NOA"
+,"noa no hakobune" : "ノアの方舟"
 ,"nobita jimetsu system" : "のび太自滅システム"
 ,"nocturnum" : "Nocturnum"
 ,"nodoame" : "のど雨"
@@ -13277,9 +13422,11 @@ var group_ejdic = {
 ,"nt confess" : "NTconfess"
 ,"nukowata" : "ぬこわた"
 ,"nuku nuku dou" : "ヌクヌク堂"
+,"nukunuku nijouhan" : "二畳半"
 ,"nul neverland" : "ヌルネバーランド"
 ,"null mayu" : "NULLまゆ"
 ,"number2" : "Number2"
+,"nuno no ie" : "布の家"
 ,"nv3offline" : "NV3OFFLINE"
 ,"nyagos" : "にゃごズ"
 ,"nyan nyan" : "娘娘"
@@ -13287,6 +13434,7 @@ var group_ejdic = {
 ,"nyandaber" : "にゃんだばー"
 ,"nyanko batake" : "NYANKO BATAKE"
 ,"nyankone" : "にゃんこね"
+,"nyanko-tei" : "猫娘亭"
 ,"nyannyan club" : "娘々倶楽部"
 ,"nyan-nyan-hanten" : "NYAN-NYAN-HANTEN"
 ,"nyantomo" : "にゃんとも"
@@ -13362,6 +13510,7 @@ var group_ejdic = {
 ,"onikibitou" : "鬼きび党"
 ,"onikushop" : "OnikuShop"
 ,"onizukachris" : "鬼塚クリス"
+,"onna kishi no shiro" : "女騎士の城"
 ,"onnanoko himitsu seisan koujou" : "女の子秘密生産工場"
 ,"onomatope" : "onomatope＊"
 ,"onomatopoeia" : "Onomatopoeia"
@@ -13427,6 +13576,7 @@ var group_ejdic = {
 ,"overdrive" : "OVERDRIVE"
 ,"overflow" : "Overflow"
 ,"oving" : "Oving"
+,"owakari itadaketa darou ka" : "お解りいただけただろうか"
 ,"oyt shuppan" : "OYT出版"
 ,"ozon dance" : "OZONE DANCE"
 ,"p kikaku" : "P企画"
@@ -13471,7 +13621,6 @@ var group_ejdic = {
 ,"parapluie" : ["parapluie", "パラプリュイ"]
 ,"paraselene" : "Paraselene"
 ,"parasol" : "Parasol"
-,"parasute" : "みずのウロ"
 ,"parfum soft" : "ぱるふぁんそふと"
 ,"part k" : "Part K"
 ,"parthenon" : "Parthenon"
@@ -13510,7 +13659,9 @@ var group_ejdic = {
 ,"peppy cherry" : "ペピーチェ"
 ,"perceptron" : "ぱーせぷとろん"
 ,"perfect crime" : "PERFECT CRIME"
+,"permission" : "ぱ～みっしょん"
 ,"personal color" : "PERSONAL COLOR"
+,"petapan" : "ぺたパン"
 ,"petica" : "ペチカ"
 ,"petit" : "ぷち"
 ,"petit bunny" : "PETIT BUNNY"
@@ -13597,6 +13748,7 @@ var group_ejdic = {
 ,"points" : "Points"
 ,"poison" : "POISON"
 ,"poison gray" : "Poison Gray"
+,"pokapoka biyori" : "ぽかぽかびより"
 ,"pokopen-honpo" : "ぽこぺん本舗"
 ,"pokopii" : "ぽこぴー"
 ,"polorinken" : "ポロリン軒"
@@ -13675,8 +13827,10 @@ var group_ejdic = {
 ,"puni-douraku" : "ぷに道楽"
 ,"puniket junbikai" : "ぷにケット準備会"
 ,"puniman do" : "ぷにまん堂"
+,"punipuni no hoppe" : "ぷにぷにのほっぺ"
 ,"puppe house" : "puppe＊house"
 ,"puppukupu" : "ぷっぷくぷー"
+,"purapechi frappe" : "ぷらぺちふらっぺ"
 ,"pure milk" : "Pure☆Milk"
 ,"pure platinum" : "Pure Platinum"
 ,"pure-liquid" : "Pure-Liquid"
@@ -13689,6 +13843,7 @@ var group_ejdic = {
 ,"purple software" : "Purple software"
 ,"purple software delight" : "Purple software delight"
 ,"purplish" : "PURPLISH"
+,"purumetal" : "ぷるめたる"
 ,"pururun estate" : "プルルンエステ"
 ,"pururun esthe" : "プルルンエステ"
 ,"pussy cat" : "Pussy-CAT"
@@ -13722,6 +13877,7 @@ var group_ejdic = {
 ,"q-x" : "Q-X"
 ,"r.a.n.software" : "R.A.N Software"
 ,"r.o.c" : "R.O.C"
+,"r.s.i." : "R.S.I.日本支部"
 ,"r1" : "r;1"
 ,"r10035" : "R10035"
 ,"r2" : "R2"
@@ -13747,6 +13903,7 @@ var group_ejdic = {
 ,"ram" : "RaM"
 ,"ramen rice" : ["らーめんらいす", "RAMENrice"]
 ,"ran no sono" : "蘭の園"
+,"ranoudou" : "卵黄堂"
 ,"ranshi to kimi to." : "乱視と君と。"
 ,"rapapuru" : "らぱぷる"
 ,"raqdes" : "RAQDES"
@@ -13837,6 +13994,7 @@ var group_ejdic = {
 ,"rockydou" : "ロッキー堂"
 ,"rodiura." : "ろぢうら。"
 ,"rokisonin koubou" : "ろきそにん工房"
+,"rokugo sha" : "ろくご社"
 ,"rokumen roppi" : "ろくめん★ろっぴ"
 ,"rokumonsen" : "ろくもんせんアスタリスク"
 ,"roll" : "ロール"
@@ -13962,6 +14120,7 @@ var group_ejdic = {
 ,"santonana" : "サントナナ"
 ,"saomako" : "さおまこ"
 ,"sarang" : "SARANG"
+,"sarasara chazuke" : "さらさらちゃづけ"
 ,"sarpaccio" : "サルパッチョ"
 ,"sarurururu" : "サルルルル"
 ,"sasaduka" : "砂々塚"
@@ -13976,6 +14135,7 @@ var group_ejdic = {
 ,"sawayaka tokunou milk" : "爽やか特濃みるく"
 ,"saz" : "SAZ"
 ,"sazameki dori" : "さざめき通り"
+,"scarlet maple" : "スカーレットメープル"
 ,"schwester" : "しゅべすた"
 ,"scoop" : "ScooP"
 ,"score" : "SCORE"
@@ -14028,6 +14188,8 @@ var group_ejdic = {
 ,"setoran" : "せとらん"
 ,"setsugetsuhuuka" : "雪月楓花"
 ,"setsunasamidare" : "せつなさみだれ"
+,"seven days holiday" : "セブンデイズホリデイ"
+,"seven deadly sins" : "Seven Deadly Sins"
 ,"seven wonder" : "SEVEN WONDER"
 ,"seventh door" : "Seventh Door"
 ,"seventh garden" : "SEVENTH GARDEN"
@@ -14049,6 +14211,7 @@ var group_ejdic = {
 ,"shiawase kanmiryou" : "しあわせ甘味料"
 ,"shiawase kyouwakoku" : "幸せ共和国"
 ,"shiawase manjuu" : "しあわせまんじゅう"
+,"shiba no shippo" : "しばのしっぽ"
 ,"shibarism" : "SIBARISM"
 ,"shibasoft" : "しばそふと"
 ,"shichiten battou" : "シチテンバットウ"
@@ -14087,10 +14250,12 @@ var group_ejdic = {
 ,"shinnihon pepsitou" : "新日本ペプシ党"
 ,"shinobi no yakata" : "忍ノ館"
 ,"shinohara heavy industry" : ["篠原重工", "SHINOHARA HEAVY INDUSTRY"]
+,"shinoya" : "篠屋"
 ,"shinpakusu teika" : "Shinpacsu Teika"
 ,"shinrin ryokuju" : "森林緑樹"
 ,"shinsei lolishota" : "新生ロリショタ"
 ,"shiokonbu project" : "塩こんぶプロジェクト"
+,"shiosai" : "潮騒"
 ,"shioya" : "塩屋"
 ,"shioyamachicurry" : "塩屋町curry"
 ,"shirando" : ["SHIRANDO", "熾鸞堂"]
@@ -14104,6 +14269,7 @@ var group_ejdic = {
 ,"shironyan" : "しろにゃん"
 ,"shirukke no ooi zakuro" : "汁っけの多い柘榴"
 ,"shiruzaru" : "汁・ザル"
+,"shis" : "SHIS"
 ,"shis laboratory" : "SHi's Laboratory"
 ,"shishamo house" : "ししゃもハウス"
 ,"shishunki" : "思春棄"
@@ -14124,6 +14290,7 @@ var group_ejdic = {
 ,"shoujo hyouhon" : "少女標本"
 ,"shoujo kishidan" : "少女騎士団"
 ,"shoujo kousaku" : "少女交錯"
+,"shoujo zukin" : "少女頭巾"
 ,"shounen byoukan" : "少年病監"
 ,"shounen x shoujo" : ["Syounen×Syoujo", "少年×少女"]
 ,"shounen yuuichirou" : "少年ゆういちろう"
@@ -14185,6 +14352,7 @@ var group_ejdic = {
 ,"slime kikaku" : "スライム企画"
 ,"slump life" : "すらんぷらいふ"
 ,"slw" : "SLW"
+,"small marron" : "Small Marron"
 ,"smash box" : "smash BOX"
 ,"smee" : "SMEE"
 ,"smile" : "スミレ"
@@ -14201,6 +14369,7 @@ var group_ejdic = {
 ,"softhouse-seal grandee" : "softhouse-seal GRANDEE"
 ,"software circle mercure" : "Software circle Mercure"
 ,"sogna" : "SOGNA"
+,"solar milk soft" : "そらみるソフト"
 ,"soldier frog" : "SOLDIER FROG"
 ,"soleil" : "Soleil"
 ,"solex" : "SOLEX"
@@ -14343,6 +14512,7 @@ var group_ejdic = {
 ,"studio neo black" : "studio NEO BLACK"
 ,"studio nikuman" : "スタジオにくまん"
 ,"studio nishi tokyo" : "studio西東京"
+,"studio nuco tower" : "Studioぬこたわ"
 ,"studio oguma" : "すたじおおぐま"
 ,"studio orca" : "studioオルカ"
 ,"studio pakira" : "Studio PAKIRA"
@@ -14365,6 +14535,7 @@ var group_ejdic = {
 ,"studio shilph" : "STUDIO SHILPH"
 ,"studio sitomi" : "STUDIO-SITOMI"
 ,"studio skb" : "STUDIO SKB"
+,"studio sushi kui-ne" : "すたじお寿司くいねぇ"
 ,"studio t.r.c." : "STUDIO T.R.C."
 ,"studio tagata" : "Studio TAGATA"
 ,"studio tapa tapa" : "すたじお☆たぱたぱ"
@@ -14417,6 +14588,7 @@ var group_ejdic = {
 ,"sumisumi dou" : "スミスミ堂"
 ,"sumomo" : "すもも"
 ,"sumomo dou" : "すもも堂"
+,"sunagimo shortcake" : "砂肝ショートケーキ"
 ,"sune girochin" : "すねぎろちん"
 ,"sunkist orange" : "サンキスト・オレンジ"
 ,"sunset dreamer" : "Sunset Dreamer"
@@ -14516,6 +14688,7 @@ var group_ejdic = {
 ,"takoyaki-batake" : "たこ焼き畑"
 ,"takumi na muchi" : ["たくみなむち", "たくみな無知"]
 ,"takumiya" : "TAKUMIYA"
+,"takurowodou" : "タクロヲ堂"
 ,"takurowo-dou" : "タクロヲ堂"
 ,"talisman" : "Talisman"
 ,"tama center" : "たまセンター"
@@ -14674,6 +14847,7 @@ var group_ejdic = {
 ,"topgun" : "TOP GUN"
 ,"tora machine" : "虎マシーン"
 ,"toraisix" : "とらいしっくす"
+,"torano ori" : "寅乃檻"
 ,"toraya" : "トラ屋"
 ,"tori no ya" : "鳥の屋"
 ,"toriaezu kari" : "とりあえず(仮)"
@@ -14699,11 +14873,13 @@ var group_ejdic = {
 ,"toumei tsuushin" : "透明通信"
 ,"tounantou" : "東＊南＊東"
 ,"tourendou" : "灯恋堂"
+,"tousen soudou" : "冬扇草堂"
 ,"toushitu catapult" : "糖質過多ぱると"
 ,"tousoushin" : "TOUSOUSHIN"
 ,"touyoko surfrider" : "東横サーフライダー"
 ,"touzainanboku" : "とうざいなんぼく"
 ,"touzoku tachi no rakuda no mure" : "盗賊達の駱駝の群"
+,"toyasuaina" : "トヤスアイナ"
 ,"toyatei" : "とやてい"
 ,"toybox" : "といぼっくす"
 ,"tozan bu" : "TOZAN・BU"
@@ -14725,6 +14901,7 @@ var group_ejdic = {
 ,"triple joker" : "トリプルジョーカー"
 ,"triple n" : "TriPLE“n”"
 ,"trumple" : "TRUMPLE"
+,"try and hougen futari shakai" : "TRY＆方言二人社会"
 ,"tryset" : "TRYSET"
 ,"tryset break" : "TRYSET Break"
 ,"tryset mad" : "TRYSET MAD"
@@ -14759,6 +14936,7 @@ var group_ejdic = {
 ,"turtle.fish.paint" : ["龜魚派", "Turtle.Fish.Paint", "T.F.P"]
 ,"tuyudakukei nijigumi" : "汁ダク系 虹組"
 ,"tuyuiri kakinotane" : "梅雨入り柿の種"
+,"tuzi laoda" : "兔子老大"
 ,"tweak" : "Tweak"
 ,"twilight dusk" : "TWILIGHT DUSK"
 ,"twilight moon" : "Twilight Moon"
@@ -14785,6 +14963,7 @@ var group_ejdic = {
 ,"uchinon" : "うちのん"
 ,"uchuu ringo" : "宇宙りんご"
 ,"uchuu ryokou kyoukai" : "宇宙旅行協会"
+,"uchuusen shoujigou" : "宇宙船庄司号"
 ,"ucky labo" : "ウッキーラボ"
 ,"ucom" : "ユーコム"
 ,"ucyunekogundan" : "宇宙猫軍団"
@@ -14819,6 +14998,7 @@ var group_ejdic = {
 ,"undead" : "UNDEAD"
 ,"undead world" : "UNDEAD WORLD"
 ,"undel" : "あんでる"
+,"under the honey shine" : "Under The Honey Shine"
 ,"under77" : "UNDER77"
 ,"underlip" : "アンダーリップ"
 ,"undermoon" : "アンダームーン"
@@ -14844,6 +15024,7 @@ var group_ejdic = {
 ,"upagoya" : "うぱ小屋"
 ,"ura" : ["URA", "游有英"]
 ,"ura fmo" : "裏FMO"
+,"urahara doll" : "うらはらドール"
 ,"urahyakkiyakou" : "裏百鬼夜行"
 ,"ura-innosq" : "URA-innosq"
 ,"urainutei" : "裏イヌ亭"
@@ -14952,6 +15133,7 @@ var group_ejdic = {
 ,"white cyc" : "WHITE CYC"
 ,"white drop" : "ホワイトドロップ"
 ,"white elephant" : "WHITE ELEPHANT"
+,"white lolita" : "White Lolita"
 ,"white out" : "WHITE OUT"
 ,"white strawberry paper" : "白いちご新聞"
 ,"whitemoor" : "WhiteMoor"
@@ -15014,6 +15196,7 @@ var group_ejdic = {
 ,"yakiniku tabetai" : "焼肉食べたい"
 ,"yakiniku teikoku" : "焼肉帝国"
 ,"yakitate jamaica" : "焼きたてジャマイカA"
+,"yakitori umihal" : "やきとり海春"
 ,"yakiyama line" : "YAKIYAMA LINE"
 ,"yakoutei" : "夜光亭"
 ,"yakouyousei" : "夜光幼性"
@@ -15045,12 +15228,14 @@ var group_ejdic = {
 ,"yellow tag" : "YELLOW TAG"
 ,"yggdrasil" : ["yGGDRASIL", "イグドラシル"]
 ,"ylang-ylang" : ["YLANG-YLANG", "イランイラン"]
+,"yohsyuan" : "陽州庵"
 ,"yojouhan" : "四畳半"
 ,"yokohama lemonade" : "横濱レモネード"
 ,"yokoshimanchi." : "横島んち。"
 ,"yokoshimaya" : "邪屋。"
 ,"yomosue doukoukai" : "ヨモスエ同好会"
 ,"yomothuhirasaka" : "黄泉比良坂"
+,"yoneya" : "よねや"
 ,"yori manga seisakusho" : "より漫画制作所"
 ,"yorimichi" : "よりみち"
 ,"yorokobi no kuni" : "ヨロコビの国"
@@ -15071,9 +15256,10 @@ var group_ejdic = {
 ,"youtoujirushi" : "洋燈印"
 ,"yowatoro" : "よわトロ"
 ,"yu gp03" : "YU GP03"
+,"yudepopo" : "茹でぽぽ"
 ,"yudokuya" : "友毒屋"
 ,"yuganda oukoku" : "YUGANDA OUKOKU"
-,"yui channel" : "yuichannel"
+,"yui channel" : "ゆいちゃんねる"
 ,"yuiumiya" : "結海屋"
 ,"yuka house" : "YUKA HOUSE!!"
 ,"yukai mangasha" : "ゆかいまんが社"
@@ -15109,6 +15295,7 @@ var group_ejdic = {
 ,"yuugure koubou" : "夕暮向房"
 ,"yuuhimari" : "ゆうひまり"
 ,"yuuhodou" : ["遊歩堂(てくてく)", "遊甫堂(telemark)"]
+,"yuujikouji" : "ゆうじこうじ"
 ,"yuukari soft" : "ゆ～かりそふと"
 ,"yuunabe shinkouchuu" : "夕鍋進行中"
 ,"yuunagi gaibutai" : "夕凪の戦力外部隊"
@@ -15608,6 +15795,7 @@ var series_ejdic = {
 ,"borderlands" : "ボーダーランズ"
 ,"boruto" : "BORUTO-ボルト-"
 ,"bosco adventure" : "ボスコアドベンチャー"
+,"boukyaku battery" : "忘却バッテリー"
 ,"bra-ban" : "ぶらばん! -The bonds of melody-"
 ,"brain powerd" : "ブレンパワード"
 ,"brandish" : "Brandish"
@@ -15640,6 +15828,7 @@ var series_ejdic = {
 ,"btooom" : "BTOOOM!"
 ,"bubblegum crisis" : "バブルガムクライシス"
 ,"bucchigire" : "ブッチギレ!"
+,"buchigire reijou wa houfuku o chikaimashita." : "ブチ切れ令嬢は報復を誓いました。 ～魔導書の力で祖国を叩き潰します～"
 ,"buddy complex" : "バディ・コンプレックス"
 ,"buddy mission bond" : "バディミッション BOND"
 ,"bug fables" : "バグ・フェイブルズ"
@@ -16165,6 +16354,7 @@ var series_ejdic = {
 ,"fire emblem awakening" : "ファイアーエムブレム 覚醒"
 ,"fire emblem engage" : "ファイアーエムブレム エンゲージ"
 ,"fire emblem fates" : "ファイアーエムブレムif"
+,"fire emblem fortunes weave" : "ファイアーエムブレム 万紫千紅"
 ,"fire emblem gaiden" : "ファイアーエムブレム外伝"
 ,"fire emblem genealogy of the holy war" : "ファイアーエムブレム 聖戦の系譜"
 ,"fire emblem heroes" : "ファイアーエムブレム ヒーローズ"
@@ -16235,6 +16425,7 @@ var series_ejdic = {
 ,"future gpx cyber formula" : "新世紀GPXサイバーフォーミュラ"
 ,"fuurai no shiren" : "風来のシレン"
 ,"fuuun ishin dai shogun" : "風雲維新ダイ☆ショーグン"
+,"fx senshi kurumi-chan" : "FX戦士くるみちゃん"
 ,"f-zero" : "F-ZERO"
 ,"g gundam" : "機動武闘伝Gガンダム"
 ,"g senjou no maou" : "G線上の魔王"
@@ -16311,6 +16502,7 @@ var series_ejdic = {
 ,"gigant" : "GIGANT"
 ,"ginga e kickoff" : "銀河へキックオフ!!"
 ,"ginga sengoku gun yuuden rai" : "銀河戦国群雄伝ライ"
+,"ginga tokkyuu milky subway" : "銀河特急 ミルキー☆サブウェイ"
 ,"gingitsune" : "ぎんぎつね"
 ,"gintama" : "銀魂"
 ,"girl friend beta" : "ガールフレンド（仮）"
@@ -16322,6 +16514,7 @@ var series_ejdic = {
 ,"girls high" : "女子高生"
 ,"girls und panzer" : "ガールズ＆パンツァー"
 ,"girumasu" : "ギルドの受付嬢ですが、残業は嫌なのでボスをソロ討伐しようと思います"
+,"given" : "ギヴン"
 ,"gj-bu" : "GJ部"
 ,"glass mask" : "ガラスの仮面"
 ,"gleipnir" : "グレイプニル"
@@ -16428,6 +16621,7 @@ var series_ejdic = {
 ,"hades" : "HADES"
 ,"hades project zeorymer" : "冥王計画ゼオライマー"
 ,"hai to gensou no grimgar" : "灰と幻想のグリムガル"
+,"haibara-kun no tsuyokute seishun new game" : "灰原くんの強くて青春ニューゲーム"
 ,"haikyuu" : "ハイキュー！！"
 ,"haite kudasai takamine-san" : "履いてください、鷹峰さん"
 ,"haiyore nyaruko-san" : "這いよれ! ニャル子さん"
@@ -16449,6 +16643,7 @@ var series_ejdic = {
 ,"hana awase" : "華あわせ"
 ,"hana no ko lunlun" : "花の子ルンルン"
 ,"hanamaru youchien" : "はなまる幼稚園"
+,"hanaori-san wa tensei shite mo kenka ga shitai" : "花織さんは転生しても喧嘩がしたい"
 ,"hanasaku iroha" : "花咲くいろは"
 ,"hanaukyo maid tai" : "花右京メイド隊"
 ,"hanayamata" : "ハナヤマタ"
@@ -16498,6 +16693,7 @@ var series_ejdic = {
 ,"heike monogatari" : "平家物語"
 ,"heion sedai no idaten-tachi" : "平穏世代の韋駄天達"
 ,"helios rising heroes" : "エリオスライジングヒーローズ"
+,"hell mode yarikomizuki no gamer wa hai settei no isekai de musou suru" : "ヘルモード 〜やり込み好きのゲーマーは廃設定の異世界で無双する〜"
 ,"hell teacher nube" : "地獄先生ぬーべー"
 ,"helldivers" : "HELLDIVERS"
 ,"hello kitty" : "ハローキティ"
@@ -16512,6 +16708,7 @@ var series_ejdic = {
 ,"hercules" : "ハーキュリーズ"
 ,"hero bank" : "ヒーローバンク"
 ,"heroic age" : "ヒロイック・エイジ"
+,"heroine seijo iie all works maid desu hokori" : "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！"
 ,"heroman" : "HEROMAN"
 ,"heybot" : "ヘボット！"
 ,"hi hi puffy amiyumi" : "ハイ!ハイ! パフィー・アミユミ"
@@ -16538,6 +16735,7 @@ var series_ejdic = {
 ,"hikounin sentai akibaranger" : "非公認戦隊アキバレンジャー"
 ,"hilda" : "ヒルダの冒険"
 ,"hima-ten" : "ひまてん！"
+,"himawari wa yoru ni saku" : "向日葵ハ夜ニ咲ク"
 ,"hime chen otogi chikku idol lilpri" : "ひめチェン！おとぎちっくアイドル リルぷりっ"
 ,"hime kishi lilia" : "姫騎士リリア"
 ,"hime to boin" : "姫とボイン"
@@ -16678,6 +16876,7 @@ var series_ejdic = {
 ,"isekai no seikishi monogatari" : "異世界の聖機師物語"
 ,"isekai nonbiri nouka" : "異世界のんびり農家"
 ,"isekai ojisan" : "異世界おじさん"
+,"isekai one turn kill nee-san ane douhan no isekai seikatsu hajimemashita" : "異世界ワンターンキル姉さん ～姉同伴の異世界生活はじめました～"
 ,"isekai shokudou" : "異世界食堂"
 ,"isekai wa smartphone to tomo ni." : "異世界はスマートフォンとともに。"
 ,"ishuzoku reviewers" : "異種族レビュアーズ"
@@ -16841,6 +17040,7 @@ var series_ejdic = {
 ,"kanon" : "KANON"
 ,"kanpani girls" : "かんぱに☆ガールズ"
 ,"kantai collection" : "艦隊これくしょん"
+,"kao ni denai kashiwada-san to kao ni deru oota-kun" : "顔に出ない柏田さんと顔に出る太田君"
 ,"kaoru hana wa rin to saku" : "薫る花は凛と咲く"
 ,"kara no kyoukai" : "空の境界"
 ,"kara no naka no kotori" : "殻の中の小鳥"
@@ -16980,6 +17180,7 @@ var series_ejdic = {
 ,"kono subarashii sekai ni syukufuku o" : "この素晴らしい世界に祝福を！"
 ,"kono yo no hate de koi wo utau shoujo yu-no" : "この世の果てで恋を唄う少女YU-NO"
 ,"konohana kitan" : "このはな綺譚"
+,"konyaku haki sareta reijou wo hirotta ore ga ikenai koto wo oshiekomu" : "婚約破棄された令嬢を拾った俺が、イケナイことを教え込む"
 ,"koori zokusei danshi to cool na douryou joshi" : "氷属性男子とクールな同僚女子"
 ,"kore wa zombie desu ka" : "これはゾンビですか?"
 ,"koshotengai no hashihime" : "古書店街の橋姫"
@@ -17068,6 +17269,7 @@ var series_ejdic = {
 ,"legend clover" : "れじぇくろ！ ～レジェンド・クローバー～"
 ,"legend of lemnear" : "極黒の翼バルキサス"
 ,"legend of lyon flare" : "リヨン伝説フレア"
+,"legend of mortal" : "活俠傳 (Legend of Mortal)"
 ,"legend of queen opala" : "Legend Of Queen Opala"
 ,"legend of the galactic heroes" : "銀河英雄伝説"
 ,"legendz" : "レジェンズ"
@@ -17082,6 +17284,7 @@ var series_ejdic = {
 ,"lilo and stitch" : "リロ・アンド・スティッチ"
 ,"limbus company" : "Limbus Company"
 ,"limelight lemonade jam" : "ライムライト・レモネードジャム"
+,"ling long incarnation" : "霊籠:INCARNATION"
 ,"little busters" : "リトルバスターズ!"
 ,"little memole" : "とんがり帽子のメモル"
 ,"little monica monogatari" : "リトルモニカ物語"
@@ -17176,6 +17379,7 @@ var series_ejdic = {
 ,"magical taruruuto-kun" : "まじかる☆タルるートくん"
 ,"magicalo magical" : "マジカロマジカル"
 ,"magicami" : "マジカミ"
+,"magic-kyun renaissance" : "マジきゅんっ！ルネッサンス"
 ,"magna carta" : "マグナカルタ"
 ,"magne robo ga-keen" : "マグネロボ ガ・キーン"
 ,"mahjong fight girl" : "麻雀ファイトガール"
@@ -17214,6 +17418,7 @@ var series_ejdic = {
 ,"mahoutsukai no yome" : "魔法使いの嫁"
 ,"mahoutsukai reimeiki" : "魔法使い黎明期"
 ,"mai-hime" : "舞-HiME"
+,"mainichi kiss shite lolita" : "毎日キスしてロリータ"
 ,"mai-otome" : "舞-乙HiME"
 ,"mairimashita iruma-kun" : "魔入りました!入間くん"
 ,"maison ikkoku" : "めぞん一刻"
@@ -17224,6 +17429,7 @@ var series_ejdic = {
 ,"majin tantei nougami neuro" : "魔人探偵脳噛ネウロ"
 ,"majo no tabitabi" : "魔女の旅々"
 ,"majo to hyakkihei" : "魔女と百騎兵"
+,"majo wa fukushuu no yoru ni" : "魔女は復讐の夜に"
 ,"majokko a la mode" : "魔女っ娘ア・ラ・モード"
 ,"majokko megu-chan" : "魔女っ子メグちゃん"
 ,"major" : "MAJOR"
@@ -17278,11 +17484,13 @@ var series_ejdic = {
 ,"masou gakuen hxh" : "魔装学園H×H"
 ,"mass effect" : "Mass Effect"
 ,"master of epic" : ["Master of Epic", "Master of Epic -The ResonanceAge Universe-"]
+,"mata korosarete shimatta no desu ne tantei-sama" : "また殺されてしまったのですね、探偵様"
 ,"matai toshi" : "魔胎都市"
 ,"matantei loki ragnarok" : "魔探偵ロキ"
 ,"mato seihei no slave" : "魔都精兵のスレイブ"
 ,"matou kitan zankan" : "魔討綺譚 ZANKAN！"
 ,"mattaku saikin no tantei tokitara" : "まったく最近の探偵ときたら"
+,"matte sailor fuku knight" : "舞って!セーラー服騎士"
 ,"mawaru penguindrum" : "輪るピングドラム"
 ,"maximum ride" : "マキシマム・ライド"
 ,"mayo chiki" : "まよチキ!"
@@ -17291,6 +17499,7 @@ var series_ejdic = {
 ,"mazinger z" : "マジンガーZ"
 ,"mecha mote" : "極上！！めちゃモテ委員長"
 ,"medabots" : "メダロット"
+,"medabots girls mission" : "メダロット ガールズミッション"
 ,"medaka box" : "めだかボックス"
 ,"medalist" : "メダリスト"
 ,"mega man legends" : "ロックマンDASH 鋼の冒険心"
@@ -17326,6 +17535,7 @@ var series_ejdic = {
 ,"metaphor refantazio" : "メタファー:リファンタジオ"
 ,"metroid" : "メトロイド"
 ,"mewkledreamy" : "ミュークルドリーミー"
+,"mezametara saikyou soubi to uchuusenmochi" : "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
 ,"mezzo forte" : "MEZZO FORTE"
 ,"michiko to hatchin" : "ミチコとハッチン"
 ,"microman" : "ミクロマン"
@@ -17337,6 +17547,7 @@ var series_ejdic = {
 ,"mieruko-chan" : "見える子ちゃん"
 ,"mika ni harassment" : "みかにハラスメント"
 ,"mikakunin de shinkoukei" : "未確認で進行形"
+,"mikata ga yowasugite hojo mahou ni tesshiteita kyuutei mahoushi" : "味方が弱すぎて補助魔法に徹していた宮廷魔法師、追放されて最強を目指す"
 ,"milky season" : "Milky Season"
 ,"mimi wo sumaseba" : "耳をすませば"
 ,"minami-ke" : "みなみけ"
@@ -17413,6 +17624,7 @@ var series_ejdic = {
 ,"mugen senshi valis" : "夢幻戦士ヴァリス"
 ,"muhyo to rouji no mahouritsu soudan jimusho" : "ムヒョとロージーの魔法律相談事務所"
 ,"mujaki no rakuen" : "無邪気の楽園"
+,"mujik baeksu gye baek-sun" : "Mujik Baeksu Gye Baek-Sun"
 ,"muka muka paradise" : "ムカムカパラダイス"
 ,"mulan" : "ムーラン"
 ,"munou na nana" : "無能なナナ"
@@ -17489,6 +17701,7 @@ var series_ejdic = {
 ,"neverness to everness" : "NTE: Neverness to Everness"
 ,"new game" : "NEW GAME!"
 ,"new horizon" : "NEW HORIZON"
+,"new story of aura battler dunbine" : "New Story of Aura Battler DUNBINE"
 ,"ng knight lamune and 40" : "NG騎士ラムネ&40"
 ,"nichijou" : "日常"
 ,"nier" : "NieR"
@@ -17564,6 +17777,7 @@ var series_ejdic = {
 ,"oku-sama wa joshi kousei" : "おくさまは女子高生"
 ,"okusama wa mahou shoujo" : "奥さまは魔法少女"
 ,"okusan" : "おくさん"
+,"ol shinkaron" : "OL進化論"
 ,"ole tower" : "俺タワー"
 ,"omae gotoki ga maou ni kateru to omouna" : "「お前ごときが魔王に勝てると思うな」と勇者パーティを追放されたので、王都で気ままに暮らしたい"
 ,"omae umasou da na" : "おまえうまそうだな"
@@ -17633,6 +17847,7 @@ var series_ejdic = {
 ,"otogi-jushi akazukin" : "おとぎ銃士 赤ずきん"
 ,"otokonoko wa maid fuku ga osuki" : "オトコのコはメイド服がお好き！？"
 ,"otome game no hametsu flag shika nai akuyaku reijou ni tensei shiteshimatta..." : "乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった …"
+,"otome game no heroine de saikyou survival" : "乙女ゲームのヒロインで最強サバイバル"
 ,"otome game sekai wa mob ni kibishii sekai desu" : "乙女ゲー世界はモブに厳しい世界です"
 ,"otome wa boku ni koishiteru" : "処女はお姉さまに恋してる"
 ,"otome youkai zakuro" : "おとめ妖怪 ざくろ"
@@ -17730,6 +17945,7 @@ var series_ejdic = {
 ,"pokonyan" : "ポコニャン"
 ,"pole princess" : "ポールプリンセス!!"
 ,"pon no michi" : "ぽんのみち"
+,"ponkotsu fuuki iin to skirt-take ga futekisetsu na jk no hanashi" : "ポンコツ風紀委員とスカート丈が不適切なＪＫの話"
 ,"ponkotsu quest" : "ポンコツクエスト～魔王と派遣の魔物たち～"
 ,"ponyo" : "ぽにょ"
 ,"pop in q" : "ポッピンQ"
@@ -17749,6 +17965,7 @@ var series_ejdic = {
 ,"power stone" : "パワーストーン"
 ,"powerpuff girls z" : "出ましたっ!パワパフガールズZ"
 ,"pp -pianissimo- ayatsuri ningyou no rinbu" : "PP -ピアニッシモ- 操リ人形ノ輪舞"
+,"pragmata" : "プラグマタ"
 ,"predator" : "プレデター"
 ,"pretear" : "新白雪姫伝説プリーティア"
 ,"pretty cure" : "プリキュア"
@@ -17791,6 +18008,7 @@ var series_ejdic = {
 ,"puella magi madoka magica" : "魔法少女まどか マギカ"
 ,"puella magi madoka magica side story magia record" : "マギアレコード 魔法少女まどか マギカ外伝"
 ,"puella magi suzune magica" : "魔法少女すずね☆マギカ"
+,"pukey goddess shot trick" : "PUKEY GODDESS SHOT TRICK"
 ,"pu-li-ru-la" : "Pu・Li・Ru・La"
 ,"pumpkin scissors" : "パンプキン・シザーズ"
 ,"punch-out" : "パンチアウト!!"
@@ -17883,6 +18101,7 @@ var series_ejdic = {
 ,"robot girls z" : "ロボットガールズZ"
 ,"robot neoanthropinae polynian" : "ポリニアン リリー"
 ,"robotics notes" : "ROBOTICS;NOTES"
+,"roco kingdom" : "ロコキングダム"
 ,"rokka no yuusha" : "六花の勇者"
 ,"rokudenashi majutsu koushi to akashic records" : "ロクでなし魔術講師と禁忌教典"
 ,"rokujouma no shinryakusha" : "六畳間の侵略者！？"
@@ -17928,6 +18147,7 @@ var series_ejdic = {
 ,"saikano" : "最終兵器彼女"
 ,"saiki kusuo no psi nan" : "斉木楠雄のΨ難"
 ,"saikin yatotta maid ga ayashii" : "最近雇ったメイドが怪しい"
+,"saikyou degarashi ouji no anyaku teii arasoi" : "最強出涸らし皇子の暗躍帝位争い"
 ,"saikyou densetsu kurosawa" : "最強伝説 黒沢"
 ,"saikyou no shienshoku wajutsushi de aru ore wa sekai saikyou clan wo shitagaeru" : "最凶の支援職【話術士】である俺は世界最強クランを従える"
 ,"saikyou no shokugyou wa yuusha demo kenja demo naku kanteishi rashii desu yo" : "最強の職業は勇者でも賢者でもなく鑑定士（仮）らしいですよ？"
@@ -17998,6 +18218,7 @@ var series_ejdic = {
 ,"seal online" : "シールオンライン"
 ,"seer" : "Seer"
 ,"sei juushi bismark" : "星銃士ビスマルク"
+,"seihantai na kimi to boku" : "正反対な君と僕"
 ,"seijuu sentai gingaman" : "星獣戦隊ギンガマン"
 ,"seiken densetsu" : "聖剣伝説"
 ,"seiken densetsu 2" : "聖剣伝説2"
@@ -18076,6 +18297,7 @@ var series_ejdic = {
 ,"she-ra and the princesses of power" : "シーラとプリンセス戦士"
 ,"sherlock hound" : "名探偵ホームズ"
 ,"shiboritoranaide onna shounin-san" : "搾り取らないで、女商人さん!!"
+,"shibou yuugi de meshi wo kuu." : "死亡遊戯で飯を食う。"
 ,"shiei no sona-nyl -what a beautiful memories-" : "紫影のソナーニル -What a beautiful memories-"
 ,"shiin" : "死印"
 ,"shijou saikyou no daimaou murabito a ni tensei suru" : "史上最強の大魔王、村人Aに転生する"
@@ -18116,6 +18338,7 @@ var series_ejdic = {
 ,"shinkyoku soukai polyphonica" : "神曲奏界ポリフォニカ"
 ,"shinmai fukei kiruko-san" : "新米婦警キルコさん"
 ,"shinmai maou no testament" : "新米魔王の契約者"
+,"shinmai ossan boukensha saikyou party ni shinu hodo kitaerarete muteki ni naru" : "新米オッサン冒険者、最強パーティに死ぬほど鍛えられて無敵になる。"
 ,"shinmai renkinjutsushi no tenpo keiei" : "新米錬金術師の店舗経営"
 ,"shinrabansho" : "神羅万象"
 ,"shinryaku ika musume" : "侵略!イカ娘"
@@ -18272,6 +18495,7 @@ var series_ejdic = {
 ,"star-myu" : "スタミュ"
 ,"starry sky" : "Starry☆Sky"
 ,"starship girl yamamoto yohko" : "それゆけ!宇宙戦艦ヤマモト・ヨーコ"
+,"starward" : "星の翼"
 ,"starzinger" : "SF西遊記スタージンガー"
 ,"station memories" : "ステーションメモリーズ！ - 駅メモ！"
 ,"steam detectives" : "快傑蒸気探偵団"
@@ -18294,6 +18518,7 @@ var series_ejdic = {
 ,"strider" : "ストライダー飛竜"
 ,"strike the blood" : "ストライク・ザ・ブラッド"
 ,"strike witches" : "ストライクウィッチーズ"
+,"strikeout pitch" : "サンキューピッチ"
 ,"stringendo" : "ストリンジェンド"
 ,"subarashiki hibi" : "素晴らしき日々 ～不連続存在～"
 ,"subete no jinrui o hakai suru. sorera wa saisei dekinai." : "すべての人類を破壊する。それらは再生できない。"
@@ -18427,12 +18652,14 @@ var series_ejdic = {
 ,"tenjou tenge" : "天上天下"
 ,"tenka hyakken" : "天華百剣"
 ,"tenkai knights" : "テンカイナイト"
+,"tenkaichi nihon saikyou bugeisha ketteisen" : "テンカイチ 日本最強武芸者決定戦"
 ,"tenki no ko" : "天気の子"
 ,"tenkuu senki shurato" : "天空戦記シュラト"
 ,"tenmaku no jaadugar" : "天幕のジャードゥーガル"
 ,"tensai ouji no akaji kokka saisei jutsu" : "天才王子の赤字国家再生術"
 ,"tensei kizoku kantei skill de nariagaru" : "転生貴族、鑑定スキルで成り上がる"
 ,"tensei oujo to tensai reijou no mahou kakumei" : "転生王女と天才令嬢の魔法革命"
+,"tensei shita daiseijo wa seijo de aru koto wo hitakakusu" : "転生した大聖女は、聖女であることをひた隠す"
 ,"tensei shitara dainana ouji datta node kimama ni majutsu o kiwamemasu" : "転生したら第七王子だったので、気ままに魔術を極めます"
 ,"tensei shitara ken deshita" : "転生したら剣でした"
 ,"tensei shitara slime datta ken" : "転生したらスライムだった件"
@@ -18607,6 +18834,7 @@ var series_ejdic = {
 ,"touken ranbu" : "刀剣乱舞"
 ,"touki denshou angel eyes" : "闘姫伝承 ANGEL EYES"
 ,"toukiden" : "討鬼伝"
+,"toumei na yoru ni kakeru kimi to me ni mienai koi wo shita." : "透明な夜に駆ける君と、目に見えない恋をした。"
 ,"toushin toshi" : "闘神都市"
 ,"toushou daimos" : "闘将ダイモス"
 ,"toward the terra" : "地球へ…"
@@ -18661,6 +18889,7 @@ var series_ejdic = {
 ,"twinkle star sprites" : "ティンクルスタースプライツ"
 ,"uchi no hime-sama ga ichiban kawaii" : "ウチの姫さまがいちばんカワイイ"
 ,"uchi no kaisha no chiisai senpai no hanashi" : "うちの会社の小さい先輩の話"
+,"uchi no ko no tame naraba ore wa moshikashitara maou mo taoseru kamo shirenai" : "うちの娘の為ならば、俺はもしかしたら魔王も倒せるかもしれない。"
 ,"uchi no maid ga uzasugiru" : "うちのメイドがウザすぎる!"
 ,"uchi no musume ni te o dasuna" : "ウチのムスメに手を出すな！"
 ,"uchi no otouto maji de dekain dakedo mi ni konai" : "ウチの弟マジでデカイんだけど見にこない？"
@@ -18737,6 +18966,7 @@ var series_ejdic = {
 ,"veritas" : "Veritas"
 ,"victory gundam" : "機動戦士Vガンダム"
 ,"video girl ai" : "電影少女"
+,"villainous" : "ヴィラーノス (Villainous)"
 ,"vindictus" : "マビノギ英雄伝"
 ,"violated heroine" : "VHゲーム01"
 ,"violet evergarden" : "ヴァイオレット・エヴァーガーデン"
@@ -18793,6 +19023,7 @@ var series_ejdic = {
 ,"whistle" : "ホイッスル!"
 ,"white album" : "WHITE ALBUM"
 ,"who framed roger rabbit" : "ロジャー・ラビット"
+,"whos that girl" : "Who's That Girl"
 ,"wii fit" : "Wii Fit"
 ,"wild arms" : "ワイルドアームズ"
 ,"wild arms 2" : "ワイルドアームズ セカンドイグニッション"
@@ -18818,6 +19049,7 @@ var series_ejdic = {
 ,"wonder woman" : "ワンダーウーマン"
 ,"wonderful precure" : "わんだふるぷりきゅあ！"
 ,"wonderland wars" : "Wonderland Wars"
+,"wooser no sonohigurashi" : "うーさーのその日暮らし"
 ,"words worth" : "ワーズ・ワース"
 ,"working" : "WORKING!!!"
 ,"world dai star" : "ワールドダイスター"
@@ -18933,7 +19165,9 @@ var series_ejdic = {
 ,"yuusha party ni kawaii ko ga ita node kokuhaku shite mita." : "勇者パーティーにかわいい子がいたので、告白してみた。"
 ,"yuusha party o tsuihou sareta beast tamer saikyoushu no nekomimi shoujo to deau" : "勇者パーティーを追放されたビーストテイマー、最強種の猫耳少女と出会う"
 ,"yuusha party wo oidasareta kiyoubinbou" : "勇者パーティを追い出された器用貧乏 ～パーティ事情で付与術士をやっていた剣士、万能へと至る～"
+,"yuusha party wo tsuihou sareta shiromadoushi s-rank boukensha ni hirowareru" : "勇者パーティーを追放された白魔導師、Sランク冒険者に拾われる 〜この白魔導師が規格外すぎる〜"
 ,"yuusha raideen" : "勇者ライディーン"
+,"yuusha shirei dagwon" : "勇者指令ダグオン"
 ,"yuusha to maou no yojouhan" : "勇者と魔王の四畳半"
 ,"yuusha-kei ni shosu" : "勇者刑に処す"
 ,"yuyushiki" : "ゆゆ式"
@@ -18957,6 +19191,8 @@ var series_ejdic = {
 ,"zettai junpaku mahou shoujo" : "絶対純白魔法少女"
 ,"zettai karen children" : "絶対可憐チルドレン"
 ,"zettai muteki raijin-oh" : "絶対無敵ライジンオー"
+,"zettai zetsumei toshi 2" : "絶体絶命都市2"
+,"zettai zetsumei toshi 3" : "絶体絶命都市3"
 ,"ziga" : "ジガ-ZIGA-"
 ,"zoids" : "ZOIDS"
 ,"zoids field of rebellion" : "ZOIDS FIELD OF REBELLION"
@@ -18965,9 +19201,11 @@ var series_ejdic = {
 ,"zoids new century" : "ゾイド新世紀／ゼロ"
 ,"zoids wild" : "ゾイドワイルド"
 ,"zoids wild zero" : "ゾイドワイルド Zero"
+,"zoku satsuriku no jango" : "続・殺戮のジャンゴ -地獄の賞金首-"
 ,"zom 100 zombie ni naru made ni shitai 100 no koto" : "ゾン100 ～ゾンビになるまでにしたい100のこと"
 ,"zombie high school" : "ゾンビ高校"
 ,"zombie land saga" : "ゾンビランドサガ"
+,"zombie no afureta sekai de ore dake ga osowarenai" : "ゾンビのあふれた世界で俺だけが襲われない"
 ,"zombie revenge" : "ゾンビリベンジ"
 ,"zombiepowder." : "ZOMBIEPOWDER."
 ,"zone of the enders" : "ZONE OF THE ENDERS"
@@ -25108,7 +25346,7 @@ var chars_ejdic = {
 ,"abomasnow" : {v:"ユキノオー"}
 ,"abra" : {v:"ケーシィ"}
 ,"absol" : {v:"アブソル"}
-,"abukuma" : {v:"阿武隈(IJN Abukuma)", m:{"kantai collection" : "阿武隈"}}
+,"abukuma" : {v:"阿武隈", m:{"azur lane" : "阿武隈(IJN Abukuma)"}}
 ,"acerola" : {v:"アセロラ"}
 ,"acheron" : {v:"黄泉"}
 ,"achilles" : {v:"アキリーズ", m:{"azur lane" : "アキリーズ(HMS Achilles)"}}
@@ -25121,14 +25359,14 @@ var chars_ejdic = {
 ,"admiral hipper" : {v:"アドミラル・ヒッパー", m:{"azur lane" : "アドミラル・ヒッパー(KMS Admiral Hipper)"}}
 ,"aerith gainsborough" : {v:"エアリス・ゲインズブール"}
 ,"aether" : {v:"空"}
-,"agano" : {v:"阿賀野(IJN Agano)", m:{"kantai collection" : "阿賀野"}}
+,"agano" : {v:"阿賀野", m:{"azur lane" : "阿賀野(IJN Agano)"}}
 ,"aggron" : {v:"ボスゴドラ"}
 ,"aglaea" : {v:"アグライア"}
 ,"agrias oaks" : {v:"アグリアス・オークス"}
 ,"ahri" : {v:"アーリ"}
-,"ai" : {v:"アイ", m:{"aria" : "愛野アイ", "popotan" : "あい", "yu-gi-oh vrains" : "Ai"}}
+,"ai" : {v:"アイ", m:{"yu-gi-oh vrains" : "Ai", "aria" : "愛野アイ", "popotan" : "あい"}}
 ,"ai amatsu" : {v:"天津亜衣"}
-,"ai ebihara" : {v:"蛯原愛", m:{"persona 4" : "海老原あい"}}
+,"ai ebihara" : {v:"海老原あい", m:{"ai mai mi" : "蛯原愛"}}
 ,"ai haibara" : {v:"灰原哀"}
 ,"ai hayasaka" : {v:"早坂愛"}
 ,"ai hidaka" : {v:"日高愛"}
@@ -25143,18 +25381,18 @@ var chars_ejdic = {
 ,"aiko senoo" : {v:"妹尾あいこ"}
 ,"aiko takamori" : {v:"高森藍子"}
 ,"aina ardebit" : {v:"アイナ・アルデビット"}
-,"airi" : {v:"アイリ", m:{"arena of valor" : "愛里", "queens blade" : "冥土へ誘うものアイリ", "robotics notes" : "愛理"}}
+,"airi" : {v:"アイリ", m:{"queens blade" : "冥土へ誘うものアイリ", "arena of valor" : "愛里", "robotics notes" : "愛理"}}
 ,"airi kurimura" : {v:"栗村アイリ"}
 ,"airi totoki" : {v:"十時愛梨"}
-,"aisha" : {v:"アイシャ", m:{"koihime musou" : "愛紗(関羽 雲長)", "sennen sensou aigis" : "伏龍の軍師アイシャ"}}
+,"aisha" : {v:"アイシャ", m:{"sennen sensou aigis" : "伏龍の軍師アイシャ", "koihime musou" : "愛紗(関羽 雲長)"}}
 ,"ajax" : {v:"エイジャックス", m:{"azur lane" : "エイジャックス(HMS Ajax)"}}
-,"akagi" : {v:"赤城(IJN Akagi)", m:{"kantai collection" : "赤城", "warship girls" : "赤城"}}
+,"akagi" : {v:"赤城", m:{"azur lane" : "赤城(IJN Akagi)"}}
 ,"akali" : {v:"アカリ	"}
 ,"akane hino" : {v:"日野茜"}
 ,"akane kotonoha" : {v:"琴葉茜"}
 ,"akane murokasa" : {v:"室笠アカネ"}
 ,"akane nonohara" : {v:"野々原茜"}
-,"akane shinjou" : {v:"新城あかね", m:{"ssss.gridman" : "新条アカネ"}}
+,"akane shinjou" : {v:"新条アカネ", m:{"miracle giants dome-kun" : "新城あかね"}}
 ,"akane tendo" : {v:"天道あかね"}
 ,"akari" : {v:"アカリ", m:{"pokemon" : "ショウ"}}
 ,"akari kamigishi" : {v:"神岸あかり"}
@@ -25163,8 +25401,8 @@ var chars_ejdic = {
 ,"akari kizuna" : {v:"紲星あかり"}
 ,"akari tsujino" : {v:"辻野あかり"}
 ,"akari wanibuchi" : {v:"鰐渕アカリ"}
-,"akashi" : {v:"明石(IJN Akashi)", m:{"kantai collection" : "明石"}}
-,"akatsuki" : {v:"暁(IJN Akatsuki)", m:{"kantai collection" : "暁", "log horizon" : "アカツキ"}}
+,"akashi" : {v:"明石", m:{"azur lane" : "明石(IJN Akashi)"}}
+,"akatsuki" : {v:"暁", m:{"azur lane" : "暁(IJN Akatsuki)", "log horizon" : "アカツキ"}}
 ,"akebono" : {v:"曙"}
 ,"akemi kurihama" : {v:"栗浜アケミ"}
 ,"akeno himejima" : {v:"姫島朱乃"}
@@ -25199,7 +25437,7 @@ var chars_ejdic = {
 ,"alcremie" : {v:"マホイップ"}
 ,"alena" : {v:"アリーナ"}
 ,"alexa" : {v:"アレクサ", m:{"pokemon" : "パンジー"}}
-,"alexander" : {v:"アレクサンダー", m:{"bahamut lagoon" : "アレキサンダー", "fate grand order" : "アレキサンダー", "fullmetal alchemist" : "アレキサンダー", "kaitou tenshi twin angel" : "アレキサンダー", "yuukyuu no sharin" : "アレキサンダー"}}
+,"alexander" : {v:"アレクサンダー", m:{"fate grand order" : "アレキサンダー", "fullmetal alchemist" : "アレキサンダー", "kaitou tenshi twin angel" : "アレキサンダー", "yuukyuu no sharin" : "アレキサンダー", "bahamut lagoon" : "アレキサンダー"}}
 ,"alexandrina sebastiane" : {v:"アレクサンドリナ・セバスチャン"}
 ,"alexis rhodes" : {v:"天上院明日香"}
 ,"algerie" : {v:"アルジェリー", m:{"azur lane" : "アルジェリー(MNF Algérie)"}}
@@ -25213,11 +25451,11 @@ var chars_ejdic = {
 ,"alisa ilinichina amiella" : {v:"アリサ・イリーニチナ・アミエーラ"}
 ,"alisa reinford" : {v:"アリサ・ラインフォルト"}
 ,"aliza" : {v:"アリーザ", m:{"ragnarok online" : "エリザ", "undertale" : "アリザ"}}
-,"allister" : {v:"アリスター", m:{"genshin impact" : "主人公(炎)", "pokemon" : "オニオン"}}
+,"allister" : {v:"アリスター", m:{"pokemon" : "オニオン", "genshin impact" : "主人公(炎)"}}
 ,"alsace" : {v:"アルザス", m:{"azur lane" : "アルザス(FFNF Alsace)"}}
 ,"altina orion" : {v:"アルティナ・オライオン"}
 ,"alvitr" : {v:"アルヴィト(KMS Alvitr)"}
-,"amagi" : {v:"天城(IJN Amagi)", m:{"kantai collection" : "天城"}}
+,"amagi" : {v:"天城", m:{"azur lane" : "天城(IJN Amagi)"}}
 ,"amagiri" : {v:"天霧"}
 ,"amamiya kokoro" : {v:"天宮こころ"}
 ,"amana osaki" : {v:"大崎甘奈"}
@@ -25243,7 +25481,7 @@ var chars_ejdic = {
 ,"andira" : {v:"アンチラ"}
 ,"android 18" : {v:"18号"}
 ,"android 21" : {v:"21号"}
-,"angel" : {v:"エンジェル", m:{"actraiser" : "天使", "fairy tail" : "ソラノ・アグリア(エンジェル)", "king of fighters" : "アンヘル"}}
+,"angel" : {v:"エンジェル", m:{"king of fighters" : "アンヘル", "fairy tail" : "ソラノ・アグリア(エンジェル)", "actraiser" : "天使"}}
 ,"anira" : {v:"アニラ"}
 ,"anis" : {v:"アニス"}
 ,"ankha" : {v:"ナイル"}
@@ -25259,7 +25497,7 @@ var chars_ejdic = {
 ,"anya forger" : {v:"アーニャ・フォージャー"}
 ,"anzu futaba" : {v:"双葉杏"}
 ,"anzu kadotani" : {v:"角谷杏"}
-,"aoba" : {v:"青葉(IJN Aoba)", m:{"kantai collection" : "青葉"}}
+,"aoba" : {v:"青葉", m:{"azur lane" : "青葉(IJN Aoba)"}}
 ,"aoba suzukaze" : {v:"涼風青葉"}
 ,"aoi asahina" : {v:"朝日奈葵"}
 ,"aoi futaba" : {v:"双葉碧"}
@@ -25269,7 +25507,7 @@ var chars_ejdic = {
 ,"aoi shuto" : {v:"首藤葵"}
 ,"aoko aozaki" : {v:"蒼崎青子(フォーリナー)", m:{"mahou tsukai no yoru" : "蒼崎青子"}}
 ,"aqua" : {v:"アクア"}
-,"aquila" : {v:"アクィラ", m:{"azur lane" : "アクィラ(RN Aquila)", "kantai collection" : "Aquila(アクィラ)"}}
+,"aquila" : {v:"アクィラ", m:{"kantai collection" : "Aquila(アクィラ)", "azur lane" : "アクィラ(RN Aquila)"}}
 ,"arashi" : {v:"嵐"}
 ,"arashio" : {v:"荒潮(IJN Arashio)"}
 ,"arata" : {v:"アラタ"}
@@ -25278,7 +25516,7 @@ var chars_ejdic = {
 ,"arcanine" : {v:"ウインディ"}
 ,"arceus" : {v:"アルセウス"}
 ,"archen" : {v:"アーケン"}
-,"archer" : {v:"アーチャー", m:{"dragons crown" : "エルフ", "pokemon" : "アポロ"}}
+,"archer" : {v:"アーチャー", m:{"pokemon" : "アポロ", "dragons crown" : "エルフ"}}
 ,"archerfish" : {v:"アーチャーフィッシュ", m:{"azur lane" : "アーチャーフィッシュ(USS Archerfish)"}}
 ,"archie" : {v:"アーチー", m:{"pokemon" : "アオギリ"}}
 ,"arcueid brunestud" : {v:"アルクェイド・ブリュンスタッド"}
@@ -25288,15 +25526,14 @@ var chars_ejdic = {
 ,"argus" : {v:"アーガス"}
 ,"aria" : {v:"アリア"}
 ,"ariados" : {v:"アリアドス"}
-,"ariake" : {v:"有明(IJN Ariake)", m:{"kantai collection" : "有明"}}
+,"ariake" : {v:"有明", m:{"azur lane" : "有明(IJN Ariake)"}}
 ,"arisa ayase" : {v:"絢瀬亜里沙"}
 ,"arisa ichigaya" : {v:"市ヶ谷有咲"}
 ,"arisa matsuda" : {v:"松田亜利沙"}
 ,"arisa mochida" : {v:"持田亜里沙"}
 ,"arisu shimada" : {v:"島田愛里寿"}
 ,"arisu tachibana" : {v:"橘ありす"}
-,"arizona" : {v:"アリゾナ(USS Arizona)"}
-,"ark royal" : {v:"アーク・ロイヤル", m:{"azur lane" : "アーク・ロイヤル(HMS Ark Royal)", "kantai collection" : "Ark Royal(アークロイヤル)"}}
+,"ark royal" : {v:"アーク・ロイヤル", m:{"kantai collection" : "Ark Royal(アークロイヤル)", "azur lane" : "アーク・ロイヤル(HMS Ark Royal)"}}
 ,"arkhangelsk" : {v:"アルハンゲリスク(SN Arkhangelsk)"}
 ,"arle nadja" : {v:"アルル・ナジャ"}
 ,"arlecchino" : {v:"アルレッキーノ"}
@@ -25318,28 +25555,28 @@ var chars_ejdic = {
 ,"asami gondou" : {v:"権藤アサミ"}
 ,"asanagi" : {v:"朝凪(IJN Asanagi)"}
 ,"asashimo" : {v:"朝霜"}
-,"asashio" : {v:"朝潮(IJN Asashio)", m:{"kantai collection" : "朝潮"}}
+,"asashio" : {v:"朝潮", m:{"azur lane" : "朝潮(IJN Asashio)"}}
 ,"ash ketchum" : {v:"サトシ"}
 ,"ashelia bnargin dalmasca" : {v:"アーシェ・バナルガン・ダルマスカ"}
-,"ashigara" : {v:"足柄(IJN Ashigara)", m:{"kantai collection" : "足柄"}}
+,"ashigara" : {v:"足柄", m:{"azur lane" : "足柄(IJN Ashigara)"}}
 ,"ashley graham" : {v:"アシュリー・グラハム"}
-,"astaroth" : {v:"アスタロト", m:{"dragonaut" : "ディオドラ・アスタロト", "highschool dxd" : "ディオドラ・アスタロト", "shinrabansho" : "アスタロット", "soulcalibur" : "アスタロス"}}
+,"astaroth" : {v:"アスタロト", m:{"soulcalibur" : "アスタロス", "shinrabansho" : "アスタロット", "highschool dxd" : "ディオドラ・アスタロト", "dragonaut" : "ディオドラ・アスタロト"}}
 ,"astolfo" : {v:"アストルフォ"}
 ,"astoria" : {v:"アストリア", m:{"azur lane" : "アストリア(USS Astoria)"}}
 ,"astra yao" : {v:"アストラ・ヤオ"}
 ,"asuha chigusa" : {v:"千種明日葉"}
-,"asuka" : {v:"アスカ", m:{"dream c club" : "あすか", "magic knight rayearth" : "阿洲花", "senran kagura" : "飛鳥", "viper ctr" : "あすか"}}
+,"asuka" : {v:"アスカ", m:{"senran kagura" : "飛鳥", "magic knight rayearth" : "阿洲花", "dream c club" : "あすか", "viper ctr" : "あすか"}}
 ,"asuka kazama" : {v:"風間飛鳥"}
 ,"asuka langley soryu" : {v:"惣流・アスカ・ラングレー"}
 ,"asuka ninomiya" : {v:"二宮飛鳥"}
 ,"asuna ichinose" : {v:"一之瀬アスナ"}
 ,"asuna kagurazaka" : {v:"神楽坂明日菜"}
 ,"asuna yuuki" : {v:"結城明日奈"}
-,"atago" : {v:"愛宕(IJN Atago)", m:{"kantai collection" : "愛宕"}}
+,"atago" : {v:"愛宕", m:{"azur lane" : "愛宕(IJN Atago)"}}
 ,"ataru moroboshi" : {v:"諸星あたる"}
 ,"athena asamiya" : {v:"麻宮アテナ"}
 ,"athrun zala" : {v:"アスラン・ザラ"}
-,"atlanta" : {v:"アトランタ", m:{"azur lane" : "アトランタ(USS Atlanta)", "kantai collection" : "Atlanta(アトランタ)"}}
+,"atlanta" : {v:"アトランタ", m:{"kantai collection" : "Atlanta(アトランタ)", "azur lane" : "アトランタ(USS Atlanta)"}}
 ,"atsuko hakari" : {v:"秤アツコ"}
 ,"atsumi munakata" : {v:"棟方愛海"}
 ,"attilio regolo" : {v:"アッティリオ・レゴロ"}
@@ -25350,7 +25587,7 @@ var chars_ejdic = {
 ,"aurorus" : {v:"アマルルガ"}
 ,"avery" : {v:"セイボリー"}
 ,"avrora" : {v:"アヴローラ", m:{"azur lane" : "アヴローラ(SN Avrora)"}}
-,"aya" : {v:"アヤ", m:{"selector infected wixoss" : "あや", "the idolmaster" : "亜夜"}}
+,"aya" : {v:"亜夜", m:{"pokemon" : "アヤ", "selector infected wixoss" : "あや"}}
 ,"aya kirino" : {v:"桐野アヤ"}
 ,"aya maruyama" : {v:"丸山彩"}
 ,"aya shameimaru" : {v:"射命丸文"}
@@ -25361,7 +25598,7 @@ var chars_ejdic = {
 ,"ayaka yukihiro" : {v:"雪広あやか"}
 ,"ayame hamaguchi" : {v:"浜口あやめ"}
 ,"ayame yomogawa" : {v:"四方川菖蒲"}
-,"ayanami" : {v:"綾波(IJN Ayanami)", m:{"kantai collection" : "綾波"}}
+,"ayanami" : {v:"綾波", m:{"azur lane" : "綾波(IJN Ayanami)"}}
 ,"ayane" : {v:"綾音", m:{"nagasarete airantou" : "あやね"}}
 ,"ayane hojo" : {v:"北条綾音"}
 ,"ayane okusora" : {v:"奥空アヤネ"}
@@ -25397,9 +25634,9 @@ var chars_ejdic = {
 ,"bayleef" : {v:"ベイリーフ"}
 ,"bayonetta" : {v:"ベヨネッタ"}
 ,"bb" : {v:"BB"}
-,"bea" : {v:"ビー", m:{"animal crossing" : "ベーグル", "pokemon" : "サイトウ"}}
+,"bea" : {v:"ビー", m:{"pokemon" : "サイトウ", "animal crossing" : "ベーグル"}}
 ,"beagle" : {v:"ビーグル", m:{"azur lane" : "ビーグル(HMS Beagle)"}}
-,"beatrice" : {v:"ベアトリーチェ", m:{"diabolik lovers" : "ベアトリクス", "final fantasy ix" : "ベアトリクス", "granblue fantasy" : "ベアトリクス", "kage no jitsuryokusha ni naritakute" : "ベアトリクス", "mamoru-kun ni megami no shukufuku wo" : "鷹栖絢子(魔女ベアトリーチェ)", "princess principal" : "ベアトリス", "re zero kara hajimeru isekai seikatsu" : "ベアトリス", "rune factory" : "ベアトリス", "zero no tsukaima" : "ベアトリス・イヴォンヌ・フォン・クルデンホルフ"}}
+,"beatrice" : {v:"ベアトリーチェ", m:{"granblue fantasy" : "ベアトリクス", "re zero kara hajimeru isekai seikatsu" : "ベアトリス", "zero no tsukaima" : "ベアトリス・イヴォンヌ・フォン・クルデンホルフ", "kage no jitsuryokusha ni naritakute" : "ベアトリクス", "final fantasy ix" : "ベアトリクス", "rune factory" : "ベアトリス", "princess principal" : "ベアトリス", "diabolik lovers" : "ベアトリクス", "mamoru-kun ni megami no shukufuku wo" : "鷹栖絢子(魔女ベアトリーチェ)"}}
 ,"beatrix" : {v:"ベアトリクス"}
 ,"beatrix amerhauser" : {v:"ベアトリクス・アメルハウザー"}
 ,"beatrix brehme" : {v:"ベアトリクス・ブレーメ"}
@@ -25410,7 +25647,7 @@ var chars_ejdic = {
 ,"bell" : {v:"ベル", m:{"azur lane" : "ベル(USS Bell)"}}
 ,"bell cranel" : {v:"ベル・クラネル"}
 ,"belldandy" : {v:"ベルダンディー"}
-,"belle" : {v:"ベル", m:{"zenless zone zero" : "リン"}}
+,"belle" : {v:"リン", m:{"beauty and the beast" : "ベル"}}
 ,"bellibolt" : {v:"ハラバリー"}
 ,"bellona" : {v:"ベローナ", m:{"azur lane" : "ベローナ(HMS Bellona)"}}
 ,"bellossom" : {v:"キレイハナ"}
@@ -25418,14 +25655,14 @@ var chars_ejdic = {
 ,"ben bigger" : {v:"ベン・ビガー"}
 ,"benben tsukumo" : {v:"九十九弁々"}
 ,"bewear" : {v:"キテルグマ"}
-,"bianca" : {v:"ビアンカ", m:{"animal crossing" : "コユキ", "pokemon" : "ベル"}}
+,"bianca" : {v:"ビアンカ", m:{"pokemon" : "ベル", "animal crossing" : "コユキ"}}
 ,"bianca whitaker" : {v:"ビアンカ"}
 ,"big bad wolf" : {v:"悪いオオカミ"}
-,"bill" : {v:"ビル", m:{"animal crossing" : "ピータン", "pokemon" : "マサキ"}}
+,"bill" : {v:"ビル", m:{"pokemon" : "マサキ", "animal crossing" : "ピータン"}}
 ,"billy" : {v:"ビリー", m:{"pokemon" : "ヤライ"}}
 ,"billy the kid" : {v:"ビリー・ザ・キッド", m:{"zenless zone zero" : "ビリー・キッド"}}
 ,"bisharp" : {v:"キリキザン"}
-,"bismarck" : {v:"ビスマルク", m:{"azur lane" : "ビスマルク(KMS Bismarck)", "kantai collection" : "Bismarck(ビスマルク)"}}
+,"bismarck" : {v:"ビスマルク", m:{"kantai collection" : "Bismarck(ビスマルク)", "azur lane" : "ビスマルク(KMS Bismarck)"}}
 ,"black heart" : {v:"ブラックハート(ノワール)"}
 ,"black prince" : {v:"ブラック・プリンス", m:{"azur lane" : "ブラック・プリンス(HMS Black Prince)"}}
 ,"black swan" : {v:"ブラックスワン"}
@@ -25496,7 +25733,7 @@ var chars_ejdic = {
 ,"casey" : {v:"メディ"}
 ,"cassandra alexandra" : {v:"カサンドラ・アレクサンドル"}
 ,"cassin" : {v:"カッシン"}
-,"caster" : {v:"キャスター", m:{"fate apocrypha" : "アヴィケブロン、シェイクスピア(キャスター)", "fate extra" : "玉藻の前(キャスター)", "fate hollow ataraxia" : "メディア(キャスター)", "fate prototype" : "メディア(キャスター)", "fate stay night" : "メディア(キャスター)", "fate zero" : "ジル・ド・レェ(キャスター)"}}
+,"caster" : {v:"キャスター", m:{"fate stay night" : "メディア(キャスター)", "fate hollow ataraxia" : "メディア(キャスター)", "fate zero" : "ジル・ド・レェ(キャスター)", "fate extra" : "玉藻の前(キャスター)", "fate apocrypha" : "アヴィケブロン、シェイクスピア(キャスター)", "fate prototype" : "メディア(キャスター)"}}
 ,"castorice" : {v:"キャストリス"}
 ,"caterpie" : {v:"キャタピー"}
 ,"cathy graham" : {v:"キャシー・グラハム"}
@@ -25517,10 +25754,11 @@ var chars_ejdic = {
 ,"champagne" : {v:"シャンパーニュ", m:{"azur lane" : "シャンパーニュ(FFNF Champagne)"}}
 ,"chang chun" : {v:"長春", m:{"azur lane" : "長春(PRAN Chang Chun)"}}
 ,"chansey" : {v:"ラッキー"}
+,"chao ho" : {v:"肇和"}
 ,"chao lingshen" : {v:"超鈴音"}
 ,"chapayev" : {v:"チャパエフ", m:{"azur lane" : "チャパエフ(SN Chapayev)"}}
 ,"charizard" : {v:"リザードン"}
-,"charlotte" : {v:"シャルロット", m:{"fire emblem if" : "シャーロッテ", "granblue fantasy" : "シャルロッテ・フェニヤ", "kaiketsu zorori" : "シャーロット", "kangokutou mary skelter" : "シャーロット", "last origin" : "シャーロット", "puella magi madoka magica" : "シャルロッテ", "south park" : "シャーロット", "unlight" : "シャーロット"}}
+,"charlotte" : {v:"シャルロット", m:{"granblue fantasy" : "シャルロッテ・フェニヤ", "puella magi madoka magica" : "シャルロッテ", "last origin" : "シャーロット", "south park" : "シャーロット", "unlight" : "シャーロット", "kangokutou mary skelter" : "シャーロット", "kaiketsu zorori" : "シャーロット", "fire emblem if" : "シャーロッテ"}}
 ,"charlotte dizoard" : {v:"シャルロット・イゾアール"}
 ,"charlotte dunois" : {v:"シャルロット・デュノア"}
 ,"charlotte e. yeager" : {v:"シャーロット・E・イェーガー"}
@@ -25533,7 +25771,7 @@ var chars_ejdic = {
 ,"chen hui-chieh" : {v:"チェン"}
 ,"cheren" : {v:"チェレン"}
 ,"cherino renkawa" : {v:"連河チェリノ"}
-,"cherry" : {v:"チェリー", m:{"animal crossing" : "ハンナ", "urusei yatsura" : "錯乱坊"}}
+,"cherry" : {v:"チェリー", m:{"urusei yatsura" : "錯乱坊", "animal crossing" : "ハンナ"}}
 ,"cheryl" : {v:"シェリル", m:{"pokemon" : "モミ"}}
 ,"cheshire" : {v:"チェシャー", m:{"azur lane" : "チェシャー(HMS Cheshire)"}}
 ,"chesnaught" : {v:"ブリガロン"}
@@ -25545,7 +25783,6 @@ var chars_ejdic = {
 ,"chie sasaki" : {v:"佐々木千枝"}
 ,"chie satonaka" : {v:"里中千枝"}
 ,"chieko honda" : {v:"本田智恵子"}
-,"chien-pao" : {v:"パオジアン"}
 ,"chieri ogata" : {v:"緒方智絵里"}
 ,"chifuyu orimura" : {v:"織斑千冬"}
 ,"chiharu mihara" : {v:"三原千春"}
@@ -25563,7 +25800,7 @@ var chars_ejdic = {
 ,"chika yokoyama" : {v:"横山千佳"}
 ,"chikaru minamoto" : {v:"源千華留"}
 ,"chikorita" : {v:"チコリータ"}
-,"chikuma" : {v:"筑摩(IJN Chikuma)", m:{"kantai collection" : "筑摩"}}
+,"chikuma" : {v:"筑摩", m:{"azur lane" : "筑摩(IJN Chikuma)"}}
 ,"chili" : {v:"チリ", m:{"pokemon" : "ポッド"}}
 ,"chimata tenkyuu" : {v:"天弓千亦"}
 ,"chimchar" : {v:"ヒコザル"}
@@ -25578,7 +25815,7 @@ var chars_ejdic = {
 ,"chisato nishikigi" : {v:"錦木千束"}
 ,"chise waraku" : {v:"和楽チセ"}
 ,"chitoge kirisaki" : {v:"桐崎千棘"}
-,"chitose" : {v:"千歳(IJN Chitose)", m:{"kantai collection" : "千歳"}}
+,"chitose" : {v:"千歳", m:{"azur lane" : "千歳(IJN Chitose)"}}
 ,"chitose karasuma" : {v:"烏丸ちとせ", m:{"girlish number" : "烏丸千歳"}}
 ,"chitose kurosaki" : {v:"黒埼ちとせ"}
 ,"chiya ujimatsu" : {v:"宇治松千夜"}
@@ -25587,7 +25824,7 @@ var chars_ejdic = {
 ,"chiyo shimada" : {v:"島田千代"}
 ,"chiyo shirayuki" : {v:"白雪千夜"}
 ,"chiyo-chichi" : {v:"ちよ父"}
-,"chiyoda" : {v:"千代田(IJN Chiyoda)", m:{"kantai collection" : "千代田", "oshiro project" : "千代田城"}}
+,"chiyoda" : {v:"千代田", m:{"azur lane" : "千代田(IJN Chiyoda)", "oshiro project" : "千代田城"}}
 ,"chiyoko sonoda" : {v:"園田智代子"}
 ,"chiyomi anzai" : {v:"安斎千代美(アンチョビ)"}
 ,"chiyuki kuwayama" : {v:"桑山千雪"}
@@ -25600,7 +25837,7 @@ var chars_ejdic = {
 ,"chloe von einzbern" : {v:"クロエ・フォン・アインツベルン"}
 ,"choromatsu matsuno" : {v:"松野チョロ松"}
 ,"chougei" : {v:"長鯨"}
-,"choukai" : {v:"鳥海(IJN Chōkai)", m:{"kantai collection" : "鳥海"}}
+,"choukai" : {v:"鳥海", m:{"azur lane" : "鳥海(IJN Chōkai)"}}
 ,"chris" : {v:"クリス"}
 ,"chris yukine" : {v:"雪音クリス"}
 ,"christie" : {v:"クリスティ"}
@@ -25609,7 +25846,7 @@ var chars_ejdic = {
 ,"chuuei toutaku" : {v:"月(董卓 仲頴)"}
 ,"chuukou kyocho" : {v:"季衣(許緒 仲康)"}
 ,"cidala" : {v:"シンダラ"}
-,"ciel" : {v:"シエル", m:{"god eater" : "シエル・アランソン", "tsukihime" : "エレイシア(シエル)"}}
+,"ciel" : {v:"シエル", m:{"tsukihime" : "エレイシア(シエル)", "god eater" : "シエル・アランソン"}}
 ,"ciel phantomhive" : {v:"シエル・ファントムハイヴ"}
 ,"cilan" : {v:"デント"}
 ,"cinccino" : {v:"チラチーノ"}
@@ -25622,8 +25859,7 @@ var chars_ejdic = {
 ,"clarice" : {v:"クラリス"}
 ,"clarisse" : {v:"クラリス"}
 ,"clavell" : {v:"クラベル"}
-,"clay" : {v:"どぐろう", m:{"pokemon" : "ヤーコン"}}
-,"clefable" : {v:"ピクシー"}
+,"clay" : {v:"ヤーコン", m:{"animal crossing" : "どぐろう"}}
 ,"clefairy" : {v:"ピッピ"}
 ,"clemont" : {v:"クレモント", m:{"pokemon" : "シトロン"}}
 ,"cleric" : {v:"僧侶"}
@@ -25639,7 +25875,7 @@ var chars_ejdic = {
 ,"cofagrigus" : {v:"デスカーン"}
 ,"cogita" : {v:"コギト"}
 ,"collet farandole" : {v:"コレット・ファランドール"}
-,"colorado" : {v:"コロラド", m:{"azur lane" : "コロラド(USS Colorado)", "kantai collection" : "Colorado(コロラド)"}}
+,"colorado" : {v:"コロラド", m:{"kantai collection" : "Colorado(コロラド)", "azur lane" : "コロラド(USS Colorado)"}}
 ,"colress" : {v:"アクロマ"}
 ,"columbia" : {v:"コロンビア", m:{"azur lane" : "コロンビア(USS Columbia)"}}
 ,"combee" : {v:"ミツハニー"}
@@ -25648,7 +25884,7 @@ var chars_ejdic = {
 ,"compa" : {v:"コンパちゃん"}
 ,"conan edogawa" : {v:"江戸川コナン"}
 ,"concord" : {v:"コンコード(USS Concord)"}
-,"conte di cavour" : {v:"コンテ・ディ・カブール", m:{"azur lane" : "コンテ・ディ・カブール(RN Conte di Cavour)", "kantai collection" : "Conte di Cavour(カブール)"}}
+,"conte di cavour" : {v:"コンテ・ディ・カブール", m:{"kantai collection" : "Conte di Cavour(カブール)", "azur lane" : "コンテ・ディ・カブール(RN Conte di Cavour)"}}
 ,"cooper" : {v:"クーパー", m:{"azur lane" : "クーパー(USS Cooper)"}}
 ,"coquelicot" : {v:"コクリコ"}
 ,"corin wickes" : {v:"カリン・ウィクス"}
@@ -25658,6 +25894,7 @@ var chars_ejdic = {
 ,"courtney" : {v:"コートニー", m:{"pokemon" : "カガリ"}}
 ,"cow girl" : {v:"牛飼娘"}
 ,"cradily" : {v:"ユレイドル"}
+,"craven" : {v:"クレイヴン"}
 ,"crawdaunt" : {v:"シザリガー"}
 ,"cress" : {v:"クレス", m:{"pokemon" : "コーン"}}
 ,"cresselia" : {v:"クレセリア"}
@@ -25795,7 +26032,7 @@ var chars_ejdic = {
 ,"dido" : {v:"ダイドー", m:{"azur lane" : "ダイドー(HMS Dido)"}}
 ,"diglett" : {v:"ディグダ"}
 ,"ditto" : {v:"メタモン"}
-,"dizzy" : {v:"ヒュージ", m:{"guilty gear" : "ディズィー"}}
+,"dizzy" : {v:"ディズィー", m:{"animal crossing" : "ヒュージ"}}
 ,"djeeta" : {v:"ジータ"}
 ,"doctor" : {v:"ドクター"}
 ,"dola" : {v:"ドーラ"}
@@ -25807,7 +26044,7 @@ var chars_ejdic = {
 ,"dragon shiryu" : {v:"ドラゴン紫龍"}
 ,"dragonair" : {v:"ハクリュー"}
 ,"dragonite" : {v:"カイリュー"}
-,"drake" : {v:"ドレイク", m:{"animal crossing" : "フォアグラ", "azur lane" : "ドレイク(HMS Drake)", "pokemon" : "ゲンジ"}}
+,"drake" : {v:"ドレイク", m:{"pokemon" : "ゲンジ", "azur lane" : "ドレイク(HMS Drake)", "animal crossing" : "フォアグラ"}}
 ,"drang" : {v:"ドランク"}
 ,"drapion" : {v:"ドラピオン"}
 ,"drasna" : {v:"ドラセナ"}
@@ -25819,7 +26056,7 @@ var chars_ejdic = {
 ,"drowzee" : {v:"スリープ"}
 ,"druddigon" : {v:"クリムガン"}
 ,"drum" : {v:"ドラム", m:{"kantai collection" : "Drum(ドラム)"}}
-,"duca degli abruzzi" : {v:"ドゥーカ・デッリ・アブルッツィ", m:{"azur lane" : "ドゥーカ・デッリ・アブルッツィ(RN Duca degli Abruzzi)", "kantai collection" : "L.d.S.D.d.Abruzzi(アブルッツィ)"}}
+,"duca degli abruzzi" : {v:"ドゥーカ・デッリ・アブルッツィ", m:{"kantai collection" : "L.d.S.D.d.Abruzzi(アブルッツィ)", "azur lane" : "ドゥーカ・デッリ・アブルッツィ(RN Duca degli Abruzzi)"}}
 ,"duke of york" : {v:"デューク・オブ・ヨーク", m:{"azur lane" : "デューク・オブ・ヨーク(HMS Duke of York)"}}
 ,"dunkerque" : {v:"ダンケルク", m:{"azur lane" : "ダンケルク(MNF Dunkerque)"}}
 ,"dusk" : {v:"ダスク"}
@@ -25858,7 +26095,7 @@ var chars_ejdic = {
 ,"eli ayase" : {v:"絢瀬絵里"}
 ,"elio" : {v:"エリオ", m:{"pokemon" : "ヨウ"}}
 ,"elis" : {v:"Elis"}
-,"elise" : {v:"モンこ", m:{"bungou stray dogs" : "エリス", "fire emblem" : "エリーゼ", "fire emblem fates" : "エリーゼ", "fire emblem heroes" : "エリーゼ", "league of legends" : "エリス"}}
+,"elise" : {v:"エリス", m:{"fire emblem" : "エリーゼ", "fire emblem fates" : "エリーゼ", "animal crossing" : "モンこ", "fire emblem heroes" : "エリーゼ"}}
 ,"elizabeth" : {v:"エリザベス"}
 ,"elizabeth bathory" : {v:"エリザベート・バートリー"}
 ,"ellen joe" : {v:"エレン・ジョー"}
@@ -25891,8 +26128,8 @@ var chars_ejdic = {
 ,"erica fontaine" : {v:"エリカ・フォンティーヌ"}
 ,"erica hartmann" : {v:"エーリカ・ハルトマン"}
 ,"erich von rerugen" : {v:"エーリッヒ・フォン・レルゲン"}
-,"erik" : {v:"エリク", m:{"animal crossing" : "チャック", "dragon quest xi" : "カミュ", "fairy tail" : "エリック(毒竜のコブラ)", "pokemon" : "マサシ"}}
-,"erika" : {v:"北見エリカ", m:{"hime-chans ribbon" : "エリカ", "pokemon" : "エリカ", "shadowverse" : "エリカ", "shuumatsu no harem" : "エリカ", "toushou daimos" : "エリカ"}}
+,"erik" : {v:"エリク", m:{"pokemon" : "マサシ", "fairy tail" : "エリック(毒竜のコブラ)", "dragon quest xi" : "カミュ", "animal crossing" : "チャック"}}
+,"erika" : {v:"エリカ", m:{"beatmania" : "北見エリカ"}}
 ,"erika akanishi" : {v:"赤西瑛梨華"}
 ,"erika hatami" : {v:"旗見エリカ"}
 ,"erika itsumi" : {v:"逸見エリカ"}
@@ -25920,7 +26157,7 @@ var chars_ejdic = {
 ,"euryale" : {v:"エウリュアレ", m:{"granblue fantasy" : "エウリュアレー"}}
 ,"eusine" : {v:"ミナキ"}
 ,"evangeline a.k. mcdowell" : {v:"エヴァンジェリン・A・K・マクダウェル"}
-,"eve" : {v:"イヴ", m:{"needless" : "イヴ・ノイシュヴァンシュタイン", "parasite eve" : "イヴ・ブレア", "to love-ru" : "イヴ(金色の闇)"}}
+,"eve" : {v:"イヴ", m:{"to love-ru" : "イヴ(金色の闇)", "parasite eve" : "イヴ・ブレア", "needless" : "イヴ・ノイシュヴァンシュタイン"}}
 ,"eve neuschwanstein" : {v:"イヴ・ノイシュヴァンシュタイン"}
 ,"eve santaclaus" : {v:"イヴ・サンタクロース"}
 ,"evelyn" : {v:"ルスワール"}
@@ -25928,7 +26165,7 @@ var chars_ejdic = {
 ,"evelynn" : {v:"イブリン"}
 ,"exusiai" : {v:"エクシア"}
 ,"fancy" : {v:"ファンシー"}
-,"fang" : {v:"ファング", m:{"animal crossing" : "シベリア", "arknights" : "フェン", "street fighter" : "ファン"}}
+,"fang" : {v:"ファング", m:{"arknights" : "フェン", "street fighter" : "ファン", "animal crossing" : "シベリア"}}
 ,"fantina" : {v:"メリッサ"}
 ,"farigiraf" : {v:"リキキリン"}
 ,"faruzan" : {v:"ファルザン"}
@@ -25944,7 +26181,7 @@ var chars_ejdic = {
 ,"ferrothorn" : {v:"ナットレイ"}
 ,"ferry" : {v:"フェリ"}
 ,"fiji" : {v:"フィジー", m:{"azur lane" : "フィジー(HMS Fiji)"}}
-,"fine" : {v:"ファイン", m:{"senki zesshou symphogear" : "フィーネ"}}
+,"fine" : {v:"フィーネ", m:{"fushigiboshi no futagohime" : "ファイン"}}
 ,"firefly" : {v:"ホタル"}
 ,"firefox-tan" : {v:"ふぉくす子"}
 ,"fischl" : {v:"フィッシュル"}
@@ -25952,8 +26189,9 @@ var chars_ejdic = {
 ,"flandre scarlet" : {v:"フランドール・スカーレット"}
 ,"flannery" : {v:"フラネリ", m:{"pokemon" : "アスナ"}}
 ,"flareon" : {v:"ブースター"}
+,"flasher" : {v:"フラッシャー"}
 ,"flay allster" : {v:"フレイ・アルスター"}
-,"fletcher" : {v:"フレッチャー", m:{"azur lane" : "フレッチャー(USS Fletcher)", "kantai collection" : "Fletcher(フレッチャー)"}}
+,"fletcher" : {v:"フレッチャー", m:{"kantai collection" : "Fletcher(フレッチャー)", "azur lane" : "フレッチャー(USS Fletcher)"}}
 ,"fletchling" : {v:"ヤヤコマ"}
 ,"flint" : {v:"フリント", m:{"pokemon" : "オーバ"}}
 ,"floatzel" : {v:"フローゼル"}
@@ -25985,7 +26223,7 @@ var chars_ejdic = {
 ,"froslass" : {v:"ユキメノコ"}
 ,"fu shun" : {v:"撫順(PRAN Fu shun)"}
 ,"fu xuan" : {v:"符玄"}
-,"fubuki" : {v:"吹雪(IJN Fubuki)", m:{"baby princess" : "吹雪", "kamen no maid guy" : "フブキ", "kantai collection" : "吹雪", "nige jouzu no wakagimi" : "吹雪", "one punch man" : "地獄のフブキ", "senran kagura" : "雪不帰", "warship girls" : "吹雪"}}
+,"fubuki" : {v:"吹雪", m:{"azur lane" : "吹雪(IJN Fubuki)", "one punch man" : "地獄のフブキ", "senran kagura" : "雪不帰", "kamen no maid guy" : "フブキ"}}
 ,"fubuki nemugaki" : {v:"合歓垣フブキ"}
 ,"fujiko mine" : {v:"峰不二子"}
 ,"fujinami" : {v:"藤波"}
@@ -25998,11 +26236,11 @@ var chars_ejdic = {
 ,"fumika narutaki" : {v:"鳴滝史伽"}
 ,"fumika sagisawa" : {v:"鷺沢文香"}
 ,"fumina hoshino" : {v:"ホシノ・フミナ"}
-,"fumizuki" : {v:"文月(IJN Fumizuki)", m:{"kantai collection" : "文月"}}
+,"fumizuki" : {v:"文月", m:{"azur lane" : "文月(IJN Fumizuki)"}}
 ,"furen e lustario" : {v:"フレン・E・ルスタリオ"}
 ,"furfrou" : {v:"トリミアン"}
 ,"furret" : {v:"オオタチ"}
-,"furutaka" : {v:"古鷹(IJN Furutaka)", m:{"kantai collection" : "古鷹"}}
+,"furutaka" : {v:"古鷹", m:{"azur lane" : "古鷹(IJN Furutaka)"}}
 ,"fusou" : {v:"扶桑(IJN Fuso)"}
 ,"futaba sakura" : {v:"佐倉双葉"}
 ,"futari gotou" : {v:"後藤ふたり"}
@@ -26023,7 +26261,7 @@ var chars_ejdic = {
 ,"galleon" : {v:"ガレヲン"}
 ,"galo thymos" : {v:"ガロ・ティモス"}
 ,"gambier bay" : {v:"ガンビア・ベイ", m:{"kantai collection" : "Gambier Bay(ガンビア・ベイ)"}}
-,"gangut" : {v:"ガングート", m:{"azur lane" : "ガングート(SN Gangut)", "kantai collection" : "Гангут(ガングート)"}}
+,"gangut" : {v:"ガングート", m:{"kantai collection" : "Гангут(ガングート)", "azur lane" : "ガングート(SN Gangut)"}}
 ,"ganyu" : {v:"甘雨"}
 ,"garbodor" : {v:"ダストダス"}
 ,"garchomp" : {v:"ガブリアス"}
@@ -26045,7 +26283,7 @@ var chars_ejdic = {
 ,"genjyo sanzo" : {v:"玄奘三蔵"}
 ,"gentoku ryuubi" : {v:"桃香(劉備 玄徳)"}
 ,"geodude" : {v:"イシツブテ"}
-,"georgia" : {v:"ジョージア", m:{"azur lane" : "ジョージア(USS Georgia)", "pokemon" : "ラングレー"}}
+,"georgia" : {v:"ジョージア", m:{"pokemon" : "ラングレー", "azur lane" : "ジョージア(USS Georgia)"}}
 ,"gertrud barkhorn" : {v:"ゲルトルート・バルクホルン"}
 ,"ghislaine dedoldia" : {v:"ギレーヌ・デドルディア"}
 ,"gholdengo" : {v:"サーフゴー"}
@@ -26058,14 +26296,14 @@ var chars_ejdic = {
 ,"girafarig" : {v:"キリンリキ"}
 ,"giratina" : {v:"ギラティナ"}
 ,"giulio cesare" : {v:"ジュリオ・チェザーレ(RN Giulio Cesare)"}
-,"giuseppe garibaldi" : {v:"ジュゼッペ・ガリバルディ", m:{"azur lane" : "ジュゼッペ・ガリバルディ(RN Giuseppe Garibaldi)", "kantai collection" : "G.Garibaldi(ガリバルディ)"}}
+,"giuseppe garibaldi" : {v:"ジュゼッペ・ガリバルディ", m:{"kantai collection" : "G.Garibaldi(ガリバルディ)", "azur lane" : "ジュゼッペ・ガリバルディ(RN Giuseppe Garibaldi)"}}
 ,"giyuu tomioka" : {v:"冨岡義勇"}
 ,"glaceon" : {v:"グレイシア"}
 ,"glacia" : {v:"プリム"}
 ,"gladion" : {v:"グラジオ"}
 ,"glastrier" : {v:"ブリザポス"}
 ,"gliscor" : {v:"グライオン"}
-,"gloria" : {v:"グロリア", m:{"animal crossing" : "スワンソン", "pokemon" : "ユウリ"}}
+,"gloria" : {v:"グロリア", m:{"pokemon" : "ユウリ", "animal crossing" : "スワンソン"}}
 ,"glorious" : {v:"グロリアス", m:{"azur lane" : "グロリアス(HMS Glorious)"}}
 ,"gloucester" : {v:"グロスター", m:{"azur lane" : "グロスター(HMS Gloucester)"}}
 ,"gneisenau" : {v:"グナイゼナウ", m:{"azur lane" : "グナイゼナウ(KMS Gneisenau)"}}
@@ -26087,7 +26325,7 @@ var chars_ejdic = {
 ,"gourgeist" : {v:"パンプジン"}
 ,"grace" : {v:"グレース", m:{"pokemon" : "サキ"}}
 ,"grace howard" : {v:"グレース・ハワード"}
-,"graf zeppelin" : {v:"グラーフ・ツェッペリン(KMS Graf Zeppelin)", m:{"kantai collection" : "Graf Zeppelin(グラーフ・ツェッペリン)"}}
+,"graf zeppelin" : {v:"Graf Zeppelin(グラーフ・ツェッペリン)", m:{"azur lane" : "グラーフ・ツェッペリン(KMS Graf Zeppelin)"}}
 ,"gran" : {v:"グラン"}
 ,"granbull" : {v:"グランブル"}
 ,"grapploct" : {v:"オトスパス"}
@@ -26122,7 +26360,7 @@ var chars_ejdic = {
 ,"hacka doll no.3" : {v:"ハッカドール3号"}
 ,"hacka doll no.4" : {v:"ハッカドール4号"}
 ,"hagikaze" : {v:"萩風"}
-,"haguro" : {v:"羽黒(IJN Haguro)", m:{"kantai collection" : "羽黒"}}
+,"haguro" : {v:"羽黒", m:{"azur lane" : "羽黒(IJN Haguro)"}}
 ,"haine" : {v:"ハイネ"}
 ,"hajime fujiwara" : {v:"藤原肇"}
 ,"hajime hinata" : {v:"日向創"}
@@ -26158,14 +26396,14 @@ var chars_ejdic = {
 ,"haru okumura" : {v:"奥村春"}
 ,"haru yuuki" : {v:"結城晴"}
 ,"haruhi suzumiya" : {v:"涼宮ハルヒ"}
-,"haruka" : {v:"ハルカ", m:{"dream c club" : "遙華", "senran kagura" : "春花", "sister princess" : "春歌", "tactics" : "春華"}}
+,"haruka" : {v:"ハルカ", m:{"senran kagura" : "春花", "sister princess" : "春歌", "dream c club" : "遙華", "tactics" : "春華"}}
 ,"haruka amami" : {v:"天海春香"}
 ,"haruka igusa" : {v:"伊草ハルカ"}
 ,"haruka morishima" : {v:"森島はるか"}
 ,"haruka nanase" : {v:"七瀬遙"}
 ,"haruka yuzuhara" : {v:"柚原春夏"}
 ,"harukaze" : {v:"春風"}
-,"haruna" : {v:"榛名", m:{"arpeggio of blue steel" : "ハルナ", "azur lane" : "榛名(IJN Haruna)", "kore wa zombie desu ka" : "ハルナ"}}
+,"haruna" : {v:"榛名", m:{"azur lane" : "榛名(IJN Haruna)", "arpeggio of blue steel" : "ハルナ", "kore wa zombie desu ka" : "ハルナ"}}
 ,"haruna kamijou" : {v:"上条春菜"}
 ,"haruna kurodate" : {v:"黒舘ハルナ"}
 ,"haruna sairenji" : {v:"西連寺春奈"}
@@ -26177,14 +26415,14 @@ var chars_ejdic = {
 ,"hasumi hanekawa" : {v:"羽川ハスミ"}
 ,"hasumi nagatomi" : {v:"長富蓮実"}
 ,"hata no kokoro" : {v:"秦こころ"}
-,"hatakaze" : {v:"旗風(IJN Hatakaze)", m:{"kantai collection" : "旗風"}}
+,"hatakaze" : {v:"旗風", m:{"azur lane" : "旗風(IJN Hatakaze)"}}
 ,"hatate himekaidou" : {v:"姫海棠はたて"}
-,"hatsuharu" : {v:"初春(IJN Hatsuharu)", m:{"kantai collection" : "初春"}}
+,"hatsuharu" : {v:"初春", m:{"azur lane" : "初春(IJN Hatsuharu)"}}
 ,"hatsukaze" : {v:"初風"}
 ,"hatsune kashiwazaki" : {v:"柏崎初音"}
-,"hatsushimo" : {v:"初霜(IJN Hatsushimo)", m:{"kantai collection" : "初霜"}}
+,"hatsushimo" : {v:"初霜", m:{"azur lane" : "初霜(IJN Hatsushimo)"}}
 ,"hatsuyuki" : {v:"初雪"}
-,"hatsuzuki" : {v:"初月(IJN Hatsuzuki)", m:{"kantai collection" : "初月"}}
+,"hatsuzuki" : {v:"初月", m:{"azur lane" : "初月(IJN Hatsuzuki)"}}
 ,"hatterene" : {v:"ブリムオン"}
 ,"hau" : {v:"ハウ"}
 ,"haunter" : {v:"ゴースト"}
@@ -26202,9 +26440,9 @@ var chars_ejdic = {
 ,"hecatia lapislazuli" : {v:"ヘカーティア・ラピスラズリ"}
 ,"hei" : {v:"黒"}
 ,"heian maru" : {v:"平安丸"}
-,"heidi" : {v:"ハイジ", m:{"arknights" : "ハイディ"}}
+,"heidi" : {v:"ハイディ", m:{"alps no shoujo heidi" : "ハイジ"}}
 ,"helen" : {v:"ヘレン"}
-,"helena" : {v:"ヘレナ", m:{"azur lane" : "ヘレナ(USS Helena)", "dead or alive" : "エレナ・ダグラス", "kantai collection" : "Helena(ヘレナ)", "pokemon" : "ヒマワリ"}}
+,"helena" : {v:"ヘレナ", m:{"kantai collection" : "Helena(ヘレナ)", "pokemon" : "ヒマワリ", "azur lane" : "ヘレナ(USS Helena)", "dead or alive" : "エレナ・ダグラス"}}
 ,"helena blavatsky" : {v:"エレナ・ブラヴァツキー"}
 ,"helena douglas" : {v:"エレナ・ダグラス"}
 ,"heles" : {v:"ヘルエス"}
@@ -26212,11 +26450,11 @@ var chars_ejdic = {
 ,"henrietta de tristain" : {v:"アンリエッタ・ド・トリステイン"}
 ,"herdier" : {v:"ハーデリア"}
 ,"hermione" : {v:"ハーマイオニー", m:{"azur lane" : "ハーマイオニー(HMS Hermione)"}}
-,"hero" : {v:"ヒーロー(HMS Hero)", m:{"dragon quest" : "勇者", "dragon quest iii" : "勇者", "etrian odyssey" : "ヒーロー", "goblin slayer" : "ゴブリンスレイヤー", "omori" : "ヒロ"}}
+,"hero" : {v:"ヒーロー(HMS Hero)", m:{"dragon quest iii" : "勇者", "dragon quest" : "勇者", "goblin slayer" : "ゴブリンスレイヤー", "etrian odyssey" : "ヒーロー", "omori" : "ヒロ"}}
 ,"hestia" : {v:"ヘスティア"}
 ,"hex maniac" : {v:"オカルトマニア"}
 ,"heywood l.e." : {v:"Heywood L.E.(ヘイウッド)"}
-,"hibari" : {v:"ヒバリ", m:{"one piece" : "ひばり", "river city girls" : "ひばり", "senran kagura" : "雲雀"}}
+,"hibari" : {v:"ヒバリ", m:{"one piece" : "ひばり", "senran kagura" : "雲雀", "river city girls" : "ひばり"}}
 ,"hibari hanakoganei" : {v:"放虎原ひばり"}
 ,"hibiki" : {v:"響", m:{"azur lane" : "響(IJN Hibiki)", "gundam build fighters try" : "ヒビキ"}}
 ,"hibiki ganaha" : {v:"我那覇響"}
@@ -26264,7 +26502,7 @@ var chars_ejdic = {
 ,"hiro shinosawa" : {v:"篠澤広"}
 ,"hiromi seki" : {v:"関裕美"}
 ,"hiroyuki fujita" : {v:"藤田浩之"}
-,"hiryuu" : {v:"飛龍(IJN Hiryū)", m:{"kantai collection" : "飛龍"}}
+,"hiryuu" : {v:"飛龍", m:{"azur lane" : "飛龍(IJN Hiryū)"}}
 ,"hisami yomotsu" : {v:"豫母都日狭美"}
 ,"hitagi senjougahara" : {v:"戦場ヶ原ひたぎ"}
 ,"hitoha marui" : {v:"丸井ひとは"}
@@ -26273,7 +26511,7 @@ var chars_ejdic = {
 ,"hitori gotou" : {v:"後藤ひとり"}
 ,"hiyori harusaki" : {v:"春咲ひより"}
 ,"hiyori tsuchinaga" : {v:"槌永ヒヨリ"}
-,"hiyou" : {v:"飛鷹(IJN Hiyō)", m:{"kantai collection" : "飛鷹"}}
+,"hiyou" : {v:"飛鷹", m:{"azur lane" : "飛鷹(IJN Hiyō)"}}
 ,"hk416" : {v:"HK416"}
 ,"hobby" : {v:"ホビー", m:{"azur lane" : "ホビー(USS Hobby)"}}
 ,"hokuto ijuuin" : {v:"伊集院 北斗"}
@@ -26284,13 +26522,13 @@ var chars_ejdic = {
 ,"hong meiling" : {v:"紅美鈴"}
 ,"honoka ayase" : {v:"綾瀬穂乃香"}
 ,"honoka kosaka" : {v:"高坂穂乃果"}
-,"honolulu" : {v:"ホノルル(USS Honolulu)", m:{"kantai collection" : "Honolulu(ホノルル)"}}
+,"honolulu" : {v:"Honolulu(ホノルル)", m:{"azur lane" : "ホノルル(USS Honolulu)"}}
 ,"hood" : {v:"フッド", m:{"azur lane" : "フッド(HMS Hood)"}}
 ,"ho-oh" : {v:"ホウオウ"}
 ,"hoozuki" : {v:"ほおずき", m:{"flower knight girl" : "ホオズキ", "hoozuki no reitetsu" : "鬼灯", "otome youkai zakuro" : "鬼灯"}}
 ,"hop" : {v:"ホップ"}
 ,"horizon ariadust" : {v:"ホライゾン・アリアダスト"}
-,"hornet" : {v:"ホーネット", m:{"azur lane" : "ホーネット(USS Hornet)", "kantai collection" : "Hornet(ホーネット)"}}
+,"hornet" : {v:"ホーネット", m:{"kantai collection" : "Hornet(ホーネット)", "azur lane" : "ホーネット(USS Hornet)"}}
 ,"hoshikawa sara" : {v:"星川サラ"}
 ,"hoshimachi suisei" : {v:"星街すいせい"}
 ,"hoshino takanashi" : {v:"小鳥遊ホシノ"}
@@ -26301,9 +26539,9 @@ var chars_ejdic = {
 ,"houndour" : {v:"デルビル"}
 ,"hourai" : {v:"蓬莱"}
 ,"housen ryofu" : {v:"恋(呂布 奉先)"}
-,"houshou" : {v:"鳳翔(IJN Hōshō)", m:{"kantai collection" : "鳳翔"}}
+,"houshou" : {v:"鳳翔", m:{"azur lane" : "鳳翔(IJN Hōshō)"}}
 ,"houshou marine" : {v:"宝鐘マリン"}
-,"houston" : {v:"ヒューストン", m:{"azur lane" : "ヒューストン(USS Houston)", "kantai collection" : "Houston(ヒューストン)"}}
+,"houston" : {v:"ヒューストン", m:{"kantai collection" : "Houston(ヒューストン)", "azur lane" : "ヒューストン(USS Houston)"}}
 ,"houtarou oreki" : {v:"折木奉太郎"}
 ,"howe" : {v:"ハウ", m:{"azur lane" : "ハウ(HMS Howe)"}}
 ,"hsien-ko" : {v:"レイレイ"}
@@ -26317,15 +26555,15 @@ var chars_ejdic = {
 ,"hyuuga" : {v:"日向", m:{"azur lane" : "日向(IJN Hyūga)"}}
 ,"i-13" : {v:"伊13(IJN I13)"}
 ,"i-14" : {v:"伊14"}
-,"i-168" : {v:"伊168(IJN I168)", m:{"kantai collection" : "伊168"}}
-,"i-19" : {v:"伊19(IJN I19)", m:{"kantai collection" : "伊19"}}
+,"i-168" : {v:"伊168", m:{"azur lane" : "伊168(IJN I168)"}}
+,"i-19" : {v:"伊19", m:{"azur lane" : "伊19(IJN I19)"}}
 ,"i-201" : {v:"伊201"}
 ,"i-203" : {v:"伊203"}
-,"i-26" : {v:"伊26(IJN I26)", m:{"kantai collection" : "伊26"}}
+,"i-26" : {v:"伊26", m:{"azur lane" : "伊26(IJN I26)"}}
 ,"i-400" : {v:"伊400"}
 ,"i-401" : {v:"伊401"}
 ,"i-47" : {v:"伊47"}
-,"i-58" : {v:"伊58(IJN I58)", m:{"kantai collection" : "伊58"}}
+,"i-58" : {v:"伊58", m:{"azur lane" : "伊58(IJN I58)"}}
 ,"i-8" : {v:"伊8"}
 ,"ibaraki douji" : {v:"茨木童子"}
 ,"ibuki" : {v:"伊吹(IJN Ibuki)"}
@@ -26346,8 +26584,8 @@ var chars_ejdic = {
 ,"if" : {v:"アイエフちゃん"}
 ,"ika musume" : {v:"イカ娘"}
 ,"ikaruga" : {v:"斑鳩"}
-,"ikazuchi" : {v:"雷(IJN Ikazuchi)", m:{"kantai collection" : "雷"}}
-,"ike" : {v:"ダイク", m:{"fire emblem" : "アイク", "fire emblem heroes" : "アイク", "fire emblem path of radiance" : "アイク", "fire emblem radiant dawn" : "アイク"}}
+,"ikazuchi" : {v:"雷", m:{"azur lane" : "雷(IJN Ikazuchi)"}}
+,"ike" : {v:"アイク", m:{"animal crossing" : "ダイク"}}
 ,"ikoma" : {v:"生駒"}
 ,"iku nagae" : {v:"永江衣玖"}
 ,"iku nakatani" : {v:"中谷育"}
@@ -26363,7 +26601,7 @@ var chars_ejdic = {
 ,"impidimp" : {v:"ベロバー"}
 ,"implacable" : {v:"インプラカブル", m:{"azur lane" : "インプラカブル(HMS Implacable)"}}
 ,"inagi" : {v:"稲木"}
-,"inazuma" : {v:"電(IJN Inazuma)", m:{"kantai collection" : "電"}}
+,"inazuma" : {v:"電", m:{"azur lane" : "電(IJN Inazuma)"}}
 ,"incineroar" : {v:"ガオガエン"}
 ,"indeedee" : {v:"イエッサン"}
 ,"index librorum prohibitorum" : {v:"インデックス"}
@@ -26371,11 +26609,11 @@ var chars_ejdic = {
 ,"indianapolis" : {v:"インディアナポリス", m:{"azur lane" : "インディアナポリス(USS Indianapolis)"}}
 ,"indomitable" : {v:"インドミタブル", m:{"azur lane" : "インドミタブル(HMS Indomitable)"}}
 ,"infernape" : {v:"ゴウカザル"}
-,"ingrid" : {v:"イングリッド", m:{"atelier elie" : "イングリド", "atelier lilie" : "イングリド", "atelier marie" : "イングリド", "makai kishi ingrid" : "魔界騎士イングリッド", "nelke to densetsu no renkinjutsushi-tachi" : "イングリド", "resident evil" : "イングリド", "sennen sensou aigis" : "魔戦団長イングリッド", "taimanin asagi" : "魔界騎士イングリッド"}}
+,"ingrid" : {v:"イングリッド", m:{"resident evil" : "イングリド", "taimanin asagi" : "魔界騎士イングリッド", "sennen sensou aigis" : "魔戦団長イングリッド", "makai kishi ingrid" : "魔界騎士イングリッド", "atelier marie" : "イングリド", "atelier elie" : "イングリド", "atelier lilie" : "イングリド", "nelke to densetsu no renkinjutsushi-tachi" : "イングリド"}}
 ,"inkling" : {v:"インクリング"}
 ,"ino yamanaka" : {v:"山中いの"}
 ,"inteleon" : {v:"インテレオン"}
-,"intrepid" : {v:"イントレピッド", m:{"azur lane" : "イントレピッド(USS Intrepid)", "kantai collection" : "Intrepid(イントレピッド)"}}
+,"intrepid" : {v:"イントレピッド", m:{"kantai collection" : "Intrepid(イントレピッド)", "azur lane" : "イントレピッド(USS Intrepid)"}}
 ,"inugami korone" : {v:"戌神ころね"}
 ,"inui toko" : {v:"戌亥とこ"}
 ,"inuyasha" : {v:"犬夜叉"}
@@ -26390,7 +26628,7 @@ var chars_ejdic = {
 ,"iris chateaubriand" : {v:"イリス・シャトーブリアン"}
 ,"iris heart" : {v:"アイリスハート(プルルート)"}
 ,"irisviel von einzbern" : {v:"アイリスフィール・フォン・アインツベルン"}
-,"iroha" : {v:"いろは", m:{"beatmania" : "彩葉", "blue archive" : "棗イロハ"}}
+,"iroha" : {v:"いろは", m:{"blue archive" : "棗イロハ", "beatmania" : "彩葉"}}
 ,"iroha isshiki" : {v:"一色いろは"}
 ,"iroha natsume" : {v:"棗イロハ"}
 ,"iroha tamaki" : {v:"環いろは"}
@@ -26403,10 +26641,10 @@ var chars_ejdic = {
 ,"ishihara" : {v:"Mr.イシハラ"}
 ,"ishtar" : {v:"イシュタル"}
 ,"iskandar" : {v:"イスカンダル"}
-,"isokaze" : {v:"磯風(IJN Isokaze)", m:{"kantai collection" : "磯風"}}
+,"isokaze" : {v:"磯風", m:{"azur lane" : "磯風(IJN Isokaze)"}}
 ,"isonami" : {v:"磯波"}
 ,"issei hyoudou" : {v:"兵藤一誠"}
-,"isuzu" : {v:"五十鈴(IJN Isuzu)", m:{"kantai collection" : "五十鈴"}}
+,"isuzu" : {v:"五十鈴", m:{"azur lane" : "五十鈴(IJN Isuzu)"}}
 ,"isuzu sento" : {v:"千斗いすず"}
 ,"italia" : {v:"イタリア"}
 ,"itsuki manabe" : {v:"真鍋いつき"}
@@ -26425,24 +26663,24 @@ var chars_ejdic = {
 ,"jamaica" : {v:"ジャマイカ", m:{"azur lane" : "ジャマイカ(HMS Jamaica)"}}
 ,"jane doe" : {v:"ジェーン・ドゥ"}
 ,"janine" : {v:"アンズ"}
-,"janus" : {v:"ジェーナス", m:{"azur lane" : "ジェーナス(HMS Janus)", "kantai collection" : "Janus(ジェーナス)"}}
+,"janus" : {v:"ジェーナス", m:{"kantai collection" : "Janus(ジェーナス)", "azur lane" : "ジェーナス(HMS Janus)"}}
 ,"jasmine" : {v:"ジャスミン", m:{"pokemon" : "ミカン"}}
-,"javelin" : {v:"ジャベリン", m:{"azur lane" : "ジャベリン(HMS Javelin)", "kantai collection" : "Javelin(ジャヴェリン)"}}
-,"jean bart" : {v:"ジャン・バール", m:{"azur lane" : "ジャン・バール(MNF Jean Bart)", "kantai collection" : "Jean Bart(ジャン・バール)"}}
+,"javelin" : {v:"ジャベリン", m:{"kantai collection" : "Javelin(ジャヴェリン)", "azur lane" : "ジャベリン(HMS Javelin)"}}
+,"jean bart" : {v:"ジャン・バール", m:{"kantai collection" : "Jean Bart(ジャン・バール)", "azur lane" : "ジャン・バール(MNF Jean Bart)"}}
 ,"jean gunnhildr" : {v:"ジン・グンヒルド"}
 ,"jean kirschtein" : {v:"ジャン・キルシュタイン"}
 ,"jeanne alter" : {v:"ジャンヌ［オルタ］"}
 ,"jeanne alter lily" : {v:"ジャンヌ・ダルク・オルタ・サンタ・リリィ"}
-,"jeanne darc" : {v:"ジャンヌ・ダルク(FFNF Jeanne D'Arc)", m:{"fate apocrypha" : "ジャンヌ・ダルク", "fate grand order" : "ジャンヌ・ダルク", "granblue fantasy" : "ジャンヌダルク"}}
+,"jeanne darc" : {v:"ジャンヌ・ダルク", m:{"azur lane" : "ジャンヌ・ダルク(FFNF Jeanne D'Arc)", "granblue fantasy" : "ジャンヌダルク"}}
 ,"jennifer" : {v:"ジェニファー", m:{"pokemon" : "ユカ"}}
-,"jervis" : {v:"ジャーヴィス", m:{"azur lane" : "ジャーヴィス(HMS Jervis)", "kantai collection" : "Jervis(ジャーヴィス)"}}
+,"jervis" : {v:"ジャーヴィス", m:{"kantai collection" : "Jervis(ジャーヴィス)", "azur lane" : "ジャーヴィス(HMS Jervis)"}}
 ,"jessica" : {v:"ジェシカ", m:{"pokemon" : "ナツキ"}}
 ,"jessica albert" : {v:"ゼシカ・アルバート"}
 ,"jigglypuff" : {v:"プリン"}
 ,"jigoku no fubuki" : {v:"地獄のフブキ"}
 ,"jill valentine" : {v:"ジル・バレンタイン"}
 ,"jingei" : {v:"迅鯨"}
-,"jintsuu" : {v:"神通(IJN Jintsū)", m:{"kantai collection" : "神通"}}
+,"jintsuu" : {v:"神通", m:{"azur lane" : "神通(IJN Jintsū)"}}
 ,"jinx" : {v:"ジンクス"}
 ,"jirachi" : {v:"ジラーチ"}
 ,"joe" : {v:"ジョー"}
@@ -26458,7 +26696,7 @@ var chars_ejdic = {
 ,"jtf mob" : {v:"JTFモブ"}
 ,"juana" : {v:"フアナ"}
 ,"judy hopps" : {v:"ジュディ・ホップス"}
-,"julia" : {v:"フミコ", m:{"the idolmaster" : "ジュリア"}}
+,"julia" : {v:"ジュリア", m:{"pokemon" : "フミコ"}}
 ,"juliana" : {v:"ジュリアナ", m:{"pokemon" : "アオイ"}}
 ,"jun sagami" : {v:"佐上ジュン"}
 ,"jun shirogane" : {v:"白銀純"}
@@ -26467,9 +26705,9 @@ var chars_ejdic = {
 ,"junko" : {v:"純狐"}
 ,"junko akashi" : {v:"赤司ジュンコ"}
 ,"junko enoshima" : {v:"江ノ島盾子"}
-,"juno" : {v:"ジュノー", m:{"azur lane" : "ジュノー(HMS Juno)", "beastars" : "ジュノ", "fire emblem the binding blade" : "ユーノ", "overwatch" : "ジュノ"}}
+,"juno" : {v:"ジュノー", m:{"azur lane" : "ジュノー(HMS Juno)", "overwatch" : "ジュノ", "beastars" : "ジュノ", "fire emblem the binding blade" : "ユーノ"}}
 ,"junpei manaka" : {v:"真中淳平"}
-,"junyou" : {v:"隼鷹(IJN Jun'yō)", m:{"kantai collection" : "隼鷹"}}
+,"junyou" : {v:"隼鷹", m:{"azur lane" : "隼鷹(IJN Jun'yō)"}}
 ,"juri han" : {v:"ハン・ジュリ"}
 ,"juri saijo" : {v:"西城樹里"}
 ,"juri ushimaki" : {v:"牛牧ジュリ"}
@@ -26496,21 +26734,21 @@ var chars_ejdic = {
 ,"kaho mizuki" : {v:"観月歌帆"}
 ,"kai nishijima" : {v:"西島櫂"}
 ,"kai shintani" : {v:"申谷カイ"}
-,"kaito" : {v:"海斗", m:{"vocaloid" : "KAITO"}}
+,"kaito" : {v:"KAITO", m:{"ajin" : "海斗"}}
 ,"kajika" : {v:"鰍"}
 ,"kaju nukumizu" : {v:"温水佳樹"}
 ,"kakashi hatake" : {v:"はたけカカシ"}
 ,"kakei mihaya" : {v:"掛居美早(ブラッド・レパード)"}
-,"kako" : {v:"加古(IJN Kako)", m:{"kantai collection" : "加古"}}
+,"kako" : {v:"加古", m:{"azur lane" : "加古(IJN Kako)"}}
 ,"kako takafuji" : {v:"鷹富士茄子"}
 ,"kalk" : {v:"カーク", m:{"azur lane" : "カーク(USS Kalk)"}}
 ,"kallen stadtfeld" : {v:"紅月カレン"}
 ,"kaltsit" : {v:"ケルシー"}
 ,"kama" : {v:"カーマ"}
-,"kamikaze" : {v:"神風(IJN Kamikaze)", m:{"kantai collection" : "神風"}}
+,"kamikaze" : {v:"神風", m:{"azur lane" : "神風(IJN Kamikaze)"}}
 ,"kamina" : {v:"カミナ"}
 ,"kamoi" : {v:"神威"}
-,"kamui" : {v:"カムイ", m:{"gintama" : "神威", "tokyo afterschool summoners" : "ホロケウカムイ"}}
+,"kamui" : {v:"カムイ", m:{"tokyo afterschool summoners" : "ホロケウカムイ", "gintama" : "神威"}}
 ,"kana anaberal" : {v:"カナ・アナベラル"}
 ,"kana arima" : {v:"有馬かな"}
 ,"kana imai" : {v:"今井加奈"}
@@ -26532,7 +26770,7 @@ var chars_ejdic = {
 ,"kanon konomori" : {v:"小之森夏音"}
 ,"kanu unchou" : {v:"関羽雲長", m:{"koihime musou" : "愛紗(関羽 雲長)"}}
 ,"kaolla su" : {v:"カオラ・スゥ"}
-,"kaori" : {v:"かおりん", m:{"generation of chaos" : "香莉", "persona 2" : "香", "princess connect" : "カオリ", "river city girls" : "カオリ", "super real mahjong" : "香織"}}
+,"kaori" : {v:"カオリ", m:{"azumanga daioh" : "かおりん", "super real mahjong" : "香織", "persona 2" : "香", "generation of chaos" : "香莉"}}
 ,"kaori kanzaki" : {v:"神裂火織"}
 ,"kaori kyan" : {v:"喜屋武香織"}
 ,"kaori nishino" : {v:"西野かおり"}
@@ -26555,7 +26793,7 @@ var chars_ejdic = {
 ,"kasen ibara" : {v:"茨木華扇"}
 ,"kashima" : {v:"鹿島"}
 ,"kashino" : {v:"樫野(IJN Kashino)"}
-,"kasumi" : {v:"カスミ", m:{"azur lane" : "霞(IJN Kasumi)", "blue archive" : "鬼怒川カスミ", "dead or alive" : "霞", "kantai collection" : "霞"}}
+,"kasumi" : {v:"カスミ", m:{"blue archive" : "鬼怒川カスミ", "kantai collection" : "霞", "azur lane" : "霞(IJN Kasumi)", "dead or alive" : "霞"}}
 ,"kasumi chigusa" : {v:"千種霞"}
 ,"kasumi kinugawa" : {v:"鬼怒川カスミ"}
 ,"kasumi kirihara" : {v:"霧原かすみ"}
@@ -26565,16 +26803,16 @@ var chars_ejdic = {
 ,"kate" : {v:"ケイト"}
 ,"katori" : {v:"香取", m:{"phantasy star online 2" : "カトリ"}}
 ,"katsuki bakugou" : {v:"爆豪勝己"}
-,"katsuragi" : {v:"葛城(IJN Katsuragi)", m:{"kantai collection" : "葛城"}}
+,"katsuragi" : {v:"葛城", m:{"azur lane" : "葛城(IJN Katsuragi)"}}
 ,"katsushika hokusai" : {v:"葛飾北斎"}
 ,"katy" : {v:"カティ", m:{"pokemon" : "カエデ"}}
 ,"katyusha" : {v:"カチューシャ"}
-,"kawakaze" : {v:"江風(IJN Kawakaze)", m:{"kantai collection" : "江風"}}
+,"kawakaze" : {v:"江風", m:{"azur lane" : "江風(IJN Kawakaze)"}}
 ,"kaworu nagisa" : {v:"渚カヲル"}
 ,"kay" : {v:"ケイ"}
 ,"kaya shiranui" : {v:"不知火カヤ"}
 ,"kayoko onikata" : {v:"鬼方カヨコ"}
-,"kazagumo" : {v:"風雲(IJN Kazagumo)", m:{"kantai collection" : "風雲"}}
+,"kazagumo" : {v:"風雲", m:{"azur lane" : "風雲(IJN Kazagumo)"}}
 ,"kazama iroha" : {v:"風真いろは"}
 ,"kazari uiharu" : {v:"初春飾利"}
 ,"kazuhiko nukumizu" : {v:"温水和彦"}
@@ -26625,8 +26863,8 @@ var chars_ejdic = {
 ,"king" : {v:"キング"}
 ,"king george v" : {v:"キング・ジョージ5世(HMS King George V)"}
 ,"kingdra" : {v:"キングドラ"}
-,"kinu" : {v:"キヌ", m:{"azur lane" : "鬼怒(IJN Kinu)", "kantai collection" : "鬼怒"}}
-,"kinugasa" : {v:"衣笠(IJN Kinugasa)", m:{"kantai collection" : "衣笠"}}
+,"kinu" : {v:"キヌ", m:{"kantai collection" : "鬼怒", "azur lane" : "鬼怒(IJN Kinu)"}}
+,"kinugasa" : {v:"衣笠", m:{"azur lane" : "衣笠(IJN Kinugasa)"}}
 ,"kira yamato" : {v:"キラ・ヤマト"}
 ,"kirara" : {v:"キララ", m:{"blue archive" : "夜桜キララ", "genshin impact" : "綺良々", "inuyasha" : "雲母", "kirara fantasia" : "きらら"}}
 ,"kirara yozakura" : {v:"夜桜キララ"}
@@ -26635,20 +26873,20 @@ var chars_ejdic = {
 ,"kiri" : {v:"キリ"}
 ,"kirika akatsuki" : {v:"暁切歌"}
 ,"kiriko yukoku" : {v:"幽谷霧子"}
-,"kirin" : {v:"麒麟", m:{"monster hunter" : "キリン"}}
+,"kirin" : {v:"キリン", m:{"hoozuki no reitetsu" : "麒麟"}}
 ,"kirino kousaka" : {v:"高坂桐乃"}
 ,"kirino nakatsukasa" : {v:"中務キリノ"}
-,"kirishima" : {v:"キリシマ", m:{"azur lane" : "霧島(IJN Kirishima)", "kantai collection" : "霧島", "my hero academia" : "切島鋭児郎"}}
+,"kirishima" : {v:"霧島", m:{"azur lane" : "霧島(IJN Kirishima)", "my hero academia" : "切島鋭児郎", "arpeggio of blue steel" : "キリシマ"}}
 ,"kiritan tohoku" : {v:"東北きりたん"}
 ,"kirlia" : {v:"キルリア"}
 ,"kisaki ryuuge" : {v:"竜華キサキ"}
-,"kisaragi" : {v:"如月(IJN Kisaragi)", m:{"kantai collection" : "如月"}}
+,"kisaragi" : {v:"如月", m:{"azur lane" : "如月(IJN Kisaragi)"}}
 ,"kishinami" : {v:"岸波"}
 ,"kiso" : {v:"木曾"}
 ,"kisume" : {v:"キスメ"}
 ,"kitakami" : {v:"北上"}
 ,"kitakaze" : {v:"北風(IJN Kitakaze)"}
-,"kitt" : {v:"アップリケ", m:{"pokemon" : "ルッコラ"}}
+,"kitt" : {v:"ルッコラ", m:{"animal crossing" : "アップリケ"}}
 ,"kiyohime" : {v:"清姫"}
 ,"kiyomi saejima" : {v:"冴島清美"}
 ,"kiyone makibi" : {v:"真備清音"}
@@ -26661,7 +26899,7 @@ var chars_ejdic = {
 ,"koakuma" : {v:"小悪魔"}
 ,"kobachi osaragi" : {v:"大仏こばち"}
 ,"kobato hasegawa" : {v:"羽瀬川小鳩"}
-,"kobayashi" : {v:"小林", m:{"kobayashi-san-chi no maid dragon" : "小林さん"}}
+,"kobayashi" : {v:"小林さん", m:{"knights of sidonia" : "小林"}}
 ,"kobayashi-san" : {v:"小林さん"}
 ,"kodaka hasegawa" : {v:"羽瀬川小鷹"}
 ,"koffing" : {v:"ドガース"}
@@ -26669,7 +26907,7 @@ var chars_ejdic = {
 ,"kogane tsukioka" : {v:"月岡恋鐘"}
 ,"kogasa tatara" : {v:"多々良小傘"}
 ,"kogitsune" : {v:"子狐"}
-,"kohaku" : {v:"コハク", m:{"inuyasha" : "琥珀", "tsukihime" : "琥珀"}}
+,"kohaku" : {v:"コハク", m:{"tsukihime" : "琥珀", "inuyasha" : "琥珀"}}
 ,"kohaku okuzora" : {v:"奥空心白"}
 ,"koharu koga" : {v:"古賀小春"}
 ,"koharu shimoe" : {v:"下江コハル"}
@@ -26688,7 +26926,7 @@ var chars_ejdic = {
 ,"kommo-o" : {v:"ジャラランガ"}
 ,"kon the knight" : {v:"ジャミ"}
 ,"konata izumi" : {v:"泉こなた"}
-,"kongou" : {v:"金剛", m:{"arpeggio of blue steel" : "コンゴウ", "azur lane" : "金剛(IJN Kongō)"}}
+,"kongou" : {v:"金剛", m:{"azur lane" : "金剛(IJN Kongō)", "arpeggio of blue steel" : "コンゴウ"}}
 ,"konoka" : {v:"コノカ"}
 ,"konoka konoe" : {v:"近衛木乃香"}
 ,"konomi baba" : {v:"馬場このみ"}
@@ -26732,17 +26970,17 @@ var chars_ejdic = {
 ,"krystal" : {v:"クリスタル"}
 ,"ku fei" : {v:"古菲"}
 ,"kuma" : {v:"球磨", m:{"persona 4" : "クマ", "tekken" : "クマ"}}
-,"kumano" : {v:"熊野(IJN Kumano)", m:{"kantai collection" : "熊野"}}
+,"kumano" : {v:"熊野", m:{"azur lane" : "熊野(IJN Kumano)"}}
 ,"kumbhira" : {v:"クビラ"}
 ,"kumiko matsuyama" : {v:"松山久美子"}
 ,"kunashiri" : {v:"国後"}
 ,"kurenai yuhi" : {v:"夕日紅"}
 ,"kurisu makise" : {v:"牧瀬紅莉栖"}
 ,"kuroko shirai" : {v:"白井黒子"}
-,"kuroshio" : {v:"黒潮(IJN Kuroshio)", m:{"kantai collection" : "黒潮"}}
+,"kuroshio" : {v:"黒潮", m:{"azur lane" : "黒潮(IJN Kuroshio)"}}
 ,"kuroyukihime" : {v:"黒雪姫(ブラック・ロータス)"}
 ,"kursk" : {v:"クルスク", m:{"azur lane" : "クルスク(SN Kursk)"}}
-,"kurumi" : {v:"クルミ", m:{"murenase seton gakuen" : "猫米クルミ", "steel angel kurumi" : "くるみ"}}
+,"kurumi" : {v:"クルミ", m:{"steel angel kurumi" : "くるみ", "murenase seton gakuen" : "猫米クルミ"}}
 ,"kurumi kuribayashi" : {v:"栗林くるみ"}
 ,"kurumi ohnuma" : {v:"大沼くるみ"}
 ,"kurumi tokisaki" : {v:"時崎狂三"}
@@ -26774,13 +27012,13 @@ var chars_ejdic = {
 ,"lain iwakura" : {v:"岩倉玲音"}
 ,"lala satalin deviluke" : {v:"ララ・サタリン・デビルーク"}
 ,"lamretta" : {v:"ラムレッダ"}
-,"lana" : {v:"ラナ", m:{"fire emblem genealogy of the holy war" : "ラーナ", "mega man star force" : "ラーナ", "pokemon" : "スイレン"}}
+,"lana" : {v:"ラナ", m:{"pokemon" : "スイレン", "mega man star force" : "ラーナ", "fire emblem genealogy of the holy war" : "ラーナ"}}
 ,"lanas mom" : {v:"スイレンママ"}
 ,"lance" : {v:"ランス", m:{"pokemon" : "ワタル"}}
 ,"lancelot" : {v:"ランスロット", m:{"fate grand order" : "ランスロット(セイバー)", "fate zero" : "ランスロット(バーサーカー)"}}
 ,"lancer" : {v:"ランサー", m:{"goblin slayer" : "槍使い"}}
 ,"langa hasegawa" : {v:"馳河ランガ"}
-,"langley" : {v:"ラングレー", m:{"azur lane" : "ラングレー(USS Langley)", "kantai collection" : "Langley(ラングレー)"}}
+,"langley" : {v:"ラングレー", m:{"kantai collection" : "Langley(ラングレー)", "azur lane" : "ラングレー(USS Langley)"}}
 ,"lanzhu zhong" : {v:"鐘嵐珠"}
 ,"laplus darknesss" : {v:"ラプラス・ダークネス"}
 ,"lapras" : {v:"ラプラス"}
@@ -26806,14 +27044,14 @@ var chars_ejdic = {
 ,"lemon yakishio" : {v:"焼塩檸檬"}
 ,"len kagamine" : {v:"鏡音レン"}
 ,"lenora" : {v:"レノラ", m:{"pokemon" : "アロエ"}}
-,"leon" : {v:"レオン", m:{"pokemon" : "ダンデ", "the idolmaster" : "玲音"}}
+,"leon" : {v:"レオン", m:{"the idolmaster" : "玲音", "pokemon" : "ダンデ"}}
 ,"leona heidern" : {v:"レオナ・ハイデルン"}
 ,"leonardo da vinci" : {v:"レオナルド・ダ・ヴィンチ"}
 ,"leonardo watch" : {v:"レオナルド・ウォッチ"}
 ,"letty whiterock" : {v:"レティ・ホワイトロック"}
 ,"levi ackerman" : {v:"レヴィ・アッカーマン"}
-,"lexington" : {v:"レキシントン", m:{"azur lane" : "レキシントン(USS Lexington)", "kantai collection" : "Lexington(レキシントン)"}}
-,"libeccio" : {v:"リベッチオ(RN Libeccio)", m:{"kantai collection" : "Libeccio(リベッチオ)"}}
+,"lexington" : {v:"レキシントン", m:{"kantai collection" : "Lexington(レキシントン)", "azur lane" : "レキシントン(USS Lexington)"}}
+,"libeccio" : {v:"Libeccio(リベッチオ)", m:{"azur lane" : "リベッチオ(RN Libeccio)"}}
 ,"lickitung" : {v:"ベロリンガ"}
 ,"liepard" : {v:"レパルダス"}
 ,"lighter" : {v:"ライト"}
@@ -26837,7 +27075,7 @@ var chars_ejdic = {
 ,"lisia" : {v:"リシア", m:{"pokemon" : "ルチア"}}
 ,"litten" : {v:"ニャビー"}
 ,"little red riding hood" : {v:"赤ずきん"}
-,"littorio" : {v:"リットリオ", m:{"azur lane" : "リットリオ(RN Littorio)", "kantai collection" : "Littorio(リットリオ)"}}
+,"littorio" : {v:"リットリオ", m:{"kantai collection" : "Littorio(リットリオ)", "azur lane" : "リットリオ(RN Littorio)"}}
 ,"liza" : {v:"リザ", m:{"pokemon" : "ラン"}}
 ,"lize helesta" : {v:"リゼ・ヘルエスタ"}
 ,"loid forger" : {v:"ロイド・フォージャー"}
@@ -26865,7 +27103,7 @@ var chars_ejdic = {
 ,"lum" : {v:"ラム"}
 ,"luminary" : {v:"勇者"}
 ,"lumine" : {v:"蛍"}
-,"luna" : {v:"ルナ", m:{"defense of the ancients" : "Luna", "queens blade" : "月影の踊り手ルナルナ", "yu-gi-oh zexal" : "瑠那"}}
+,"luna" : {v:"ルナ", m:{"queens blade" : "月影の踊り手ルナルナ", "yu-gi-oh zexal" : "瑠那", "defense of the ancients" : "Luna"}}
 ,"luna child" : {v:"ルナチャイルド"}
 ,"lunala" : {v:"ルナアーラ"}
 ,"lunamaria hawke" : {v:"ルナマリア・ホーク"}
@@ -26894,7 +27132,7 @@ var chars_ejdic = {
 ,"madoka higuchi" : {v:"樋口円香"}
 ,"madoka kaname" : {v:"鹿目まどか"}
 ,"madoka kugimiya" : {v:"釘宮円"}
-,"maestrale" : {v:"マエストラーレ", m:{"azur lane" : "マエストラーレ(RN Maestrale)", "kantai collection" : "Maestrale(マエストラーレ)"}}
+,"maestrale" : {v:"マエストラーレ", m:{"kantai collection" : "Maestrale(マエストラーレ)", "azur lane" : "マエストラーレ(RN Maestrale)"}}
 ,"mafuyu kirisu" : {v:"桐須真冬"}
 ,"magdeburg" : {v:"マクデブルク(KMS Magdeburg)"}
 ,"magikarp" : {v:"コイキング"}
@@ -26955,6 +27193,7 @@ var chars_ejdic = {
 ,"mano sakuragi" : {v:"櫻木真乃"}
 ,"mao arimura" : {v:"有村麻央"}
 ,"maou" : {v:"魔王"}
+,"maractus" : {v:"マラカッチ"}
 ,"marblehead" : {v:"マーブルヘッド", m:{"azur lane" : "マーブルヘッド(USS Marblehead)"}}
 ,"march 7th" : {v:"三月なのか"}
 ,"marcille donato" : {v:"マルシル・ドナトー"}
@@ -26974,7 +27213,7 @@ var chars_ejdic = {
 ,"marie" : {v:"マリー", m:{"pokemon" : "オハギ"}}
 ,"marilyn catto" : {v:"マリリン・キャット"}
 ,"marin kitagawa" : {v:"喜多川海夢"}
-,"marina" : {v:"マリーナ", m:{"animal crossing" : "タコリーナ", "pokemon" : "マリン"}}
+,"marina" : {v:"マリーナ", m:{"pokemon" : "マリン", "animal crossing" : "タコリーナ"}}
 ,"marina ikekura" : {v:"池倉マリナ"}
 ,"marina sawada" : {v:"沢田麻理菜"}
 ,"marisa kirisame" : {v:"霧雨魔理沙"}
@@ -26982,25 +27221,25 @@ var chars_ejdic = {
 ,"marley" : {v:"マーレイ", m:{"pokemon" : "マイ"}}
 ,"marller" : {v:"マーラー"}
 ,"marlon" : {v:"シズイ"}
-,"marnie" : {v:"マーニー", m:{"pokemon" : "マリィ"}}
+,"marnie" : {v:"マリィ", m:{"omoide no marnie" : "マーニー"}}
 ,"marowak" : {v:"ガラガラ"}
 ,"mars" : {v:"マーズ"}
 ,"marseillaise" : {v:"マルセイエーズ", m:{"azur lane" : "マルセイエーズ(MNF Marseillaise)"}}
 ,"marshadow" : {v:"マーシャドー"}
-,"marshal" : {v:"マーシャル", m:{"animal crossing" : "ジュン", "pokemon" : "レンブ"}}
+,"marshal" : {v:"マーシャル", m:{"pokemon" : "レンブ", "animal crossing" : "ジュン"}}
 ,"martial artist" : {v:"武闘家"}
 ,"martina" : {v:"マルティナ"}
 ,"maruyu" : {v:"まるゆ"}
 ,"mary cochran" : {v:"メアリー・コクラン"}
 ,"mary stuart" : {v:"メアリ"}
-,"maryland" : {v:"メリーランド", m:{"azur lane" : "メリーランド(USS Maryland)", "kantai collection" : "Maryland(メリーランド)"}}
+,"maryland" : {v:"メリーランド", m:{"kantai collection" : "Maryland(メリーランド)", "azur lane" : "メリーランド(USS Maryland)"}}
 ,"masamune izumi" : {v:"和泉正宗"}
 ,"masazumi honda" : {v:"本多・正純"}
 ,"mashiro shizuyama" : {v:"静山マシロ"}
-,"massachusetts" : {v:"マサチューセッツ", m:{"azur lane" : "マサチューセッツ(USS Massachusetts)", "kantai collection" : "Massachusetts(マサチューセッツ)"}}
+,"massachusetts" : {v:"マサチューセッツ", m:{"kantai collection" : "Massachusetts(マサチューセッツ)", "azur lane" : "マサチューセッツ(USS Massachusetts)"}}
 ,"master roshi" : {v:"亀仙人"}
-,"matsu" : {v:"マツ(ベニチドリ)", m:{"kantai collection" : "松", "sekirei" : "松", "sengoku basara" : "まつ"}}
-,"matsukaze" : {v:"松風(IJN Matsukaze)", m:{"kantai collection" : "松風"}}
+,"matsu" : {v:"松", m:{"dungeon meshi" : "マツ(ベニチドリ)", "sengoku basara" : "まつ"}}
+,"matsukaze" : {v:"松風", m:{"azur lane" : "松風(IJN Matsukaze)"}}
 ,"matsuri tokugawa" : {v:"徳川まつり"}
 ,"matsuwa" : {v:"松輪"}
 ,"matt" : {v:"マット", m:{"pokemon" : "ウシオ"}}
@@ -27008,7 +27247,7 @@ var chars_ejdic = {
 ,"maury" : {v:"モーリー", m:{"azur lane" : "モーリー(USS Maury)"}}
 ,"mawile" : {v:"クチート"}
 ,"may" : {v:"メイ", m:{"pokemon" : "ハルカ"}}
-,"maya" : {v:"マヤ", m:{"azur lane" : "摩耶(IJN Maya)", "dragon quest" : "マーニャ", "dragon quest iv" : "マーニャ", "kantai collection" : "摩耶"}}
+,"maya" : {v:"マヤ", m:{"kantai collection" : "摩耶", "azur lane" : "摩耶(IJN Maya)", "dragon quest iv" : "マーニャ", "dragon quest" : "マーニャ"}}
 ,"maya ibuki" : {v:"伊吹マヤ"}
 ,"maya jouga" : {v:"条河麻耶"}
 ,"maya takahashi" : {v:"高橋麻耶"}
@@ -27021,8 +27260,8 @@ var chars_ejdic = {
 ,"medb" : {v:"メイヴ"}
 ,"medicham" : {v:"チャーレム"}
 ,"medicine melancholy" : {v:"メディスン・メランコリー"}
-,"medusa" : {v:"メデューサ", m:{"fate grand order" : "メドゥーサ(ライダー)", "fate stay night" : "メドゥーサ(ライダー)", "ghost sweeper mikami" : "メドーサ", "kid icarus" : "冥界女王メデューサ"}}
-,"meena" : {v:"ミーナ", m:{"dragon quest" : "ミネア", "dragon quest heroes" : "ミネア", "dragon quest iv" : "ミネア", "dragon quest v" : "ミネア"}}
+,"medusa" : {v:"メデューサ", m:{"fate grand order" : "メドゥーサ(ライダー)", "fate stay night" : "メドゥーサ(ライダー)", "kid icarus" : "冥界女王メデューサ", "ghost sweeper mikami" : "メドーサ"}}
+,"meena" : {v:"ミネア", m:{"brave story" : "ミーナ"}}
 ,"meer campbell" : {v:"ミーア・キャンベル"}
 ,"meganium" : {v:"メガニウム"}
 ,"megu shimokura" : {v:"下倉メグ"}
@@ -27083,9 +27322,9 @@ var chars_ejdic = {
 ,"mikan yuuki" : {v:"結城美柑"}
 ,"mikasa" : {v:"三笠", m:{"azur lane" : "三笠(IJN Mikasa)"}}
 ,"mikasa ackerman" : {v:"ミカサ・アッカーマン"}
-,"mikazuki" : {v:"三日月(IJN Mikazuki)", m:{"kantai collection" : "三日月"}}
+,"mikazuki" : {v:"三日月", m:{"azur lane" : "三日月(IJN Mikazuki)"}}
 ,"mikazuki munechika" : {v:"三日月宗近"}
-,"mike" : {v:"マイク", m:{"koihime musou" : "ミケ"}}
+,"mike" : {v:"ミケ", m:{"jinrou judgement" : "マイク"}}
 ,"mike goutokuji" : {v:"豪徳寺ミケ"}
 ,"miki hoshii" : {v:"星井美希"}
 ,"miko iino" : {v:"伊井野ミコ"}
@@ -27095,7 +27334,7 @@ var chars_ejdic = {
 ,"miku hatsune" : {v:"初音ミク"}
 ,"miku maekawa" : {v:"前川みく"}
 ,"miku nakano" : {v:"中野美玖"}
-,"mikuma" : {v:"三隈(IJN Mikuma)", m:{"kantai collection" : "三隈"}}
+,"mikuma" : {v:"三隈", m:{"azur lane" : "三隈(IJN Mikuma)"}}
 ,"mikura" : {v:"御蔵"}
 ,"mikuru asahina" : {v:"朝比奈ミクル"}
 ,"miles tails prower" : {v:"マイルス“テイルス”パウアー"}
@@ -27112,7 +27351,7 @@ var chars_ejdic = {
 ,"mimikyu" : {v:"ミミッキュ"}
 ,"mimlemel" : {v:"ミムルメモル"}
 ,"mimori mizuha" : {v:"水羽ミモリ"}
-,"mina" : {v:"ミナ", m:{"granblue fantasy" : "マイム", "pokemon" : "マツリカ", "rage of bahamut" : "マイム", "samurai spirits" : "真鏡名ミナ"}}
+,"mina" : {v:"ミナ", m:{"pokemon" : "マツリカ", "granblue fantasy" : "マイム", "samurai spirits" : "真鏡名ミナ", "rage of bahamut" : "マイム"}}
 ,"mina ashido" : {v:"芦戸三奈"}
 ,"mina konoe" : {v:"近衛ミナ"}
 ,"mina majikina" : {v:"真鏡名ミナ"}
@@ -27122,7 +27361,7 @@ var chars_ejdic = {
 ,"minamo kurosawa" : {v:"黒沢みなも"}
 ,"minamoto no raikou" : {v:"源頼光"}
 ,"minato aqua" : {v:"湊あくあ"}
-,"minazuki" : {v:"水無月(IJN Minazuki)", m:{"kantai collection" : "水無月"}}
+,"minazuki" : {v:"水無月", m:{"azur lane" : "水無月(IJN Minazuki)"}}
 ,"minccino" : {v:"チラーミィ"}
 ,"mine aomori" : {v:"蒼森ミネ"}
 ,"minneapolis" : {v:"ミネアポリス", m:{"azur lane" : "ミネアポリス(USS Minneapolis)"}}
@@ -27137,7 +27376,7 @@ var chars_ejdic = {
 ,"mio sakamoto" : {v:"坂本美緒"}
 ,"mion sonozaki" : {v:"園崎魅音"}
 ,"miorine rembran" : {v:"ミオリネ・レンブラン"}
-,"mira" : {v:"ミラ", m:{"animal crossing" : "ミラコ", "pokemon" : "ミル"}}
+,"mira" : {v:"ミラ", m:{"pokemon" : "ミル", "animal crossing" : "ミラコ"}}
 ,"mirai kamiki" : {v:"カミキ・ミライ"}
 ,"mirai kasuga" : {v:"春日未来"}
 ,"miraidon" : {v:"ミライドン"}
@@ -27184,7 +27423,7 @@ var chars_ejdic = {
 ,"miyu edelfelt" : {v:"美遊・エーデルフェルト"}
 ,"miyu kasumizawa" : {v:"霞沢ミユ"}
 ,"miyu mifune" : {v:"三船美優"}
-,"miyuki" : {v:"深雪(IJN Miyuki)", m:{"kantai collection" : "深雪"}}
+,"miyuki" : {v:"深雪", m:{"azur lane" : "深雪(IJN Miyuki)"}}
 ,"miyuki shiba" : {v:"司波深雪"}
 ,"miyuki shirogane" : {v:"白銀御行"}
 ,"miyuki takara" : {v:"高良みゆき"}
@@ -27198,11 +27437,11 @@ var chars_ejdic = {
 ,"mococo abyssgard" : {v:"モココ・アビスガード"}
 ,"moe kazekura" : {v:"風倉モエ"}
 ,"moeha fujiwara" : {v:"藤原萌葉"}
-,"mogador" : {v:"モガドール", m:{"azur lane" : "モガドール(MNF Mogador)", "kantai collection" : "Mogador(モガドール)"}}
-,"mogami" : {v:"最上(IJN Mogami)", m:{"kantai collection" : "最上"}}
+,"mogador" : {v:"モガドール", m:{"kantai collection" : "Mogador(モガドール)", "azur lane" : "モガドール(MNF Mogador)"}}
+,"mogami" : {v:"最上", m:{"azur lane" : "最上(IJN Mogami)"}}
 ,"momiji akiizumi" : {v:"秋泉モミジ"}
 ,"momiji inubashiri" : {v:"犬走椛"}
-,"momo" : {v:"モモ", m:{"idolish7" : "百", "xenosaga" : "モモ(M.O.M.O.)"}}
+,"momo" : {v:"モモ", m:{"xenosaga" : "モモ(M.O.M.O.)", "idolish7" : "百"}}
 ,"momo ayase" : {v:"綾瀬桃"}
 ,"momo chiyoda" : {v:"千代田桃"}
 ,"momo kawashima" : {v:"河嶋桃"}
@@ -27256,32 +27495,32 @@ var chars_ejdic = {
 ,"murasaki shion" : {v:"紫シオン"}
 ,"murasame" : {v:"村雨", m:{"senren banka" : "ムラサメ"}}
 ,"murrue ramius" : {v:"マリュー・ラミアス"}
-,"musashi" : {v:"武蔵(IJN Musashi)", m:{"ganbare goemon" : "ムサシ", "kantai collection" : "武蔵", "kyoukai senjou no horizon" : "武蔵"}}
+,"musashi" : {v:"武蔵", m:{"azur lane" : "武蔵(IJN Musashi)", "ganbare goemon" : "ムサシ"}}
 ,"musashi miyamoto" : {v:"宮本武蔵"}
 ,"musharna" : {v:"ムシャーナ"}
-,"mutsu" : {v:"陸奥(IJN Mutsu)", m:{"kantai collection" : "陸奥", "sekirei" : "陸奥"}}
-,"mutsuki" : {v:"睦月(IJN Mutsuki)", m:{"kantai collection" : "睦月"}}
+,"mutsu" : {v:"陸奥", m:{"azur lane" : "陸奥(IJN Mutsu)"}}
+,"mutsuki" : {v:"睦月", m:{"azur lane" : "睦月(IJN Mutsuki)"}}
 ,"mutsuki asagi" : {v:"浅黄ムツキ"}
 ,"mutsumi otohime" : {v:"乙姫むつみ"}
 ,"mutsumi ujiie" : {v:"氏家むつみ"}
-,"myoukou" : {v:"妙高(IJN Myōkō)", m:{"kantai collection" : "妙高"}}
+,"myoukou" : {v:"妙高", m:{"azur lane" : "妙高(IJN Myōkō)"}}
 ,"myousai kakouen" : {v:"秋蘭(夏侯淵 妙才)"}
 ,"mysterious heroine x" : {v:"謎のヒロインX"}
 ,"mysterious heroine x alter" : {v:"謎のヒロインX［オルタ］"}
 ,"mystia lorelei" : {v:"ミスティア・ローレライ"}
-,"mythra" : {v:"ミスラ", m:{"xenoblade" : "ヒカリ", "xenoblade chronicles 2" : "ヒカリ", "xenoblade chronicles 3" : "ヒカリ"}}
+,"mythra" : {v:"ミスラ", m:{"xenoblade chronicles 2" : "ヒカリ", "xenoblade" : "ヒカリ", "xenoblade chronicles 3" : "ヒカリ"}}
 ,"nabiki tendo" : {v:"天道なびき"}
-,"nachi" : {v:"那智(IJN Nachi)", m:{"kantai collection" : "那智"}}
+,"nachi" : {v:"那智", m:{"azur lane" : "那智(IJN Nachi)"}}
 ,"nadeko sengoku" : {v:"千石撫子"}
 ,"nadeshiko kinomoto" : {v:"木之本撫子"}
 ,"nadia la arwall" : {v:"ナディア・ラ・アルウォール"}
 ,"naga the serpent" : {v:"サーペントのナーガ"}
 ,"naganadel" : {v:"アーゴヨン"}
-,"naganami" : {v:"長波(IJN Naganami)", m:{"kantai collection" : "長波"}}
-,"nagara" : {v:"長良(IJN Nagara)", m:{"kantai collection" : "長良"}}
+,"naganami" : {v:"長波", m:{"azur lane" : "長波(IJN Naganami)"}}
+,"nagara" : {v:"長良", m:{"azur lane" : "長良(IJN Nagara)"}}
 ,"nagato" : {v:"長門", m:{"azur lane" : "長門(IJN Nagato)"}}
-,"nagatsuki" : {v:"長月(IJN Nagatsuki)", m:{"kantai collection" : "長月"}}
-,"nagi" : {v:"ナギ", m:{"harukanaru toki no naka de" : "那岐", "shin megami tensei" : "凪", "tenchi muyo" : "那岐"}}
+,"nagatsuki" : {v:"長月", m:{"azur lane" : "長月(IJN Nagatsuki)"}}
+,"nagi" : {v:"那岐", m:{"kannagi" : "ナギ", "fire emblem mystery of the emblem" : "ナギ", "shin megami tensei" : "凪", "persona q" : "ナギ"}}
 ,"nagi hisakawa" : {v:"久川凪"}
 ,"nagi sanzenin" : {v:"三千院ナギ"}
 ,"nagisa aino" : {v:"愛野渚"}
@@ -27292,7 +27531,7 @@ var chars_ejdic = {
 ,"nagusa goryou" : {v:"御稜ナグサ"}
 ,"nahida" : {v:"ナヒーダ"}
 ,"naho ebihara" : {v:"海老原菜帆"}
-,"naka" : {v:"那珂(IJN Naka)", m:{"kantai collection" : "那珂"}}
+,"naka" : {v:"那珂", m:{"azur lane" : "那珂(IJN Naka)"}}
 ,"nakiri ayame" : {v:"百鬼あやめ"}
 ,"nakoruru" : {v:"ナコルル"}
 ,"nami" : {v:"ナミ"}
@@ -27318,7 +27557,7 @@ var chars_ejdic = {
 ,"natarle badgiruel" : {v:"ナタル・バジルール"}
 ,"nate" : {v:"ネイト", m:{"pokemon" : "キョウヘイ"}}
 ,"nate argente loup mitotsudaira" : {v:"ネイト・ミトツダイラ"}
-,"natori" : {v:"名取(IJN Natori)", m:{"kantai collection" : "名取"}}
+,"natori" : {v:"名取", m:{"azur lane" : "名取(IJN Natori)"}}
 ,"natsu yutori" : {v:"柚鳥ナツ"}
 ,"natsuha arisugawa" : {v:"有栖川夏葉"}
 ,"natsuiro matsuri" : {v:"夏色まつり"}
@@ -27336,7 +27575,7 @@ var chars_ejdic = {
 ,"neko musume" : {v:"ねこ娘"}
 ,"nekomata" : {v:"猫又", m:{"zenless zone zero" : "猫宮又奈"}}
 ,"nekomata okayu" : {v:"猫又おかゆ"}
-,"nelson" : {v:"ネルソン", m:{"azur lane" : "ネルソン(HMS Nelson)", "kantai collection" : "Nelson(ネルソン)"}}
+,"nelson" : {v:"ネルソン", m:{"kantai collection" : "Nelson(ネルソン)", "azur lane" : "ネルソン(HMS Nelson)"}}
 ,"nemesis" : {v:"ネメシス"}
 ,"nemona" : {v:"ネモナ", m:{"pokemon" : "ネモ"}}
 ,"nemuno sakata" : {v:"坂田ネムノ"}
@@ -27348,13 +27587,13 @@ var chars_ejdic = {
 ,"nera briscoletti" : {v:"フローラ"}
 ,"neru mikamo" : {v:"美甘ネル"}
 ,"nessa" : {v:"ネッサ", m:{"pokemon" : "ルリナ"}}
-,"nevada" : {v:"ネバダ", m:{"azur lane" : "ネバダ(USS Nevada)", "kantai collection" : "Nevada(ネヴァダ)"}}
+,"nevada" : {v:"ネバダ", m:{"kantai collection" : "Nevada(ネヴァダ)", "azur lane" : "ネバダ(USS Nevada)"}}
 ,"new jersey" : {v:"ニュージャージー", m:{"azur lane" : "ニュージャージー(USS New Jersey)"}}
 ,"newcastle" : {v:"ニューカッスル", m:{"azur lane" : "ニューカッスル(HMS Newcastle)"}}
 ,"nezuko kamado" : {v:"竈門禰豆子"}
 ,"nia teppelin" : {v:"ニア・テッペリン"}
 ,"nichika nanakusa" : {v:"七草にちか"}
-,"nicholas" : {v:"ニコラス", m:{"azur lane" : "ニコラス(USS Nicholas)", "pokemon" : "ソウスケ"}}
+,"nicholas" : {v:"ニコラス", m:{"pokemon" : "ソウスケ", "azur lane" : "ニコラス(USS Nicholas)"}}
 ,"nick wilde" : {v:"ニック・ワイルド"}
 ,"nickit" : {v:"クスネ"}
 ,"nico robin" : {v:"ニコ・ロビン"}
@@ -27392,13 +27631,13 @@ var chars_ejdic = {
 ,"noa ushio" : {v:"生塩ノア"}
 ,"nobara kugisaki" : {v:"釘崎野薔薇"}
 ,"nobita nobi" : {v:"野比のび太"}
-,"nobunaga oda" : {v:"織田信長", m:{"sengoku collection" : "織田ノブナガ", "sengoku otome" : "織田ノブナガ"}}
+,"nobunaga oda" : {v:"織田信長", m:{"sengoku otome" : "織田ノブナガ", "sengoku collection" : "織田ノブナガ"}}
 ,"nodoka amami" : {v:"天見ノドカ"}
 ,"nodoka haramura" : {v:"原村和"}
 ,"nodoka miyazaki" : {v:"宮崎のどか"}
 ,"noel vermillion" : {v:"ノエル=ヴァーミリオン"}
 ,"noelle" : {v:"ノエル", m:{"deltarune" : "Noelle"}}
-,"noire" : {v:"ノワール", m:{"hyperdimension neptunia" : "ノワール(ブラックハート)"}}
+,"noire" : {v:"ノワール(ブラックハート)", m:{"fire emblem awakening" : "ノワール"}}
 ,"noivern" : {v:"オンバーン"}
 ,"nonna" : {v:"ノンナ"}
 ,"nono morikubo" : {v:"森久保乃々"}
@@ -27409,9 +27648,9 @@ var chars_ejdic = {
 ,"noriko shiina" : {v:"椎名法子"}
 ,"norman" : {v:"ノーマン", m:{"pokemon" : "センリ"}}
 ,"north carolina" : {v:"ノースカロライナ", m:{"azur lane" : "ノースカロライナ(USS North Carolina)"}}
-,"northampton" : {v:"ノーザンプトン(USS Northampton)", m:{"kantai collection" : "Northampton(ノーザンプトン)"}}
-,"noshiro" : {v:"能代(IJN Noshiro)", m:{"kantai collection" : "能代"}}
-,"nowaki" : {v:"野分(IJN Nowaki)", m:{"kantai collection" : "野分"}}
+,"northampton" : {v:"Northampton(ノーザンプトン)", m:{"azur lane" : "ノーザンプトン(USS Northampton)"}}
+,"noshiro" : {v:"能代", m:{"azur lane" : "能代(IJN Noshiro)"}}
+,"nowaki" : {v:"野分", m:{"azur lane" : "野分(IJN Nowaki)"}}
 ,"nozomi sakurai" : {v:"桜井望"}
 ,"nozomi tachibana" : {v:"橘ノゾミ"}
 ,"nozomi tojo" : {v:"東條希"}
@@ -27424,7 +27663,7 @@ var chars_ejdic = {
 ,"nuzleaf" : {v:"コノハナ"}
 ,"nyaruko" : {v:"ニャル子"}
 ,"oberon" : {v:"オベロン", m:{"sword art online" : "須郷伸之(妖精王オベイロン)"}}
-,"oboro" : {v:"オボロ", m:{"basilisk" : "朧", "kantai collection" : "朧", "taimanin asagi" : "朧"}}
+,"oboro" : {v:"オボロ", m:{"kantai collection" : "朧", "taimanin asagi" : "朧", "basilisk" : "朧"}}
 ,"obstagoon" : {v:"タチフサグマ"}
 ,"ochako uraraka" : {v:"麗日お茶子"}
 ,"octillery" : {v:"オクタン"}
@@ -27438,7 +27677,7 @@ var chars_ejdic = {
 ,"olaf" : {v:"オラフ", m:{"animal crossing" : "アントニオ"}}
 ,"oleana" : {v:"オレアナ", m:{"pokemon" : "オリーヴ"}}
 ,"olivia" : {v:"オリビア", m:{"pokemon" : "ライチ"}}
-,"olympia" : {v:"オリンピア", m:{"etrian odyssey" : "オランピア", "pokemon" : "ゴジカ"}}
+,"olympia" : {v:"オリンピア", m:{"pokemon" : "ゴジカ", "etrian odyssey" : "オランピア"}}
 ,"onix" : {v:"オニキス", m:{"pokemon" : "イワーク"}}
 ,"onpu segawa" : {v:"瀬川おんぷ"}
 ,"ooi" : {v:"大井"}
@@ -27457,12 +27696,11 @@ var chars_ejdic = {
 ,"osakabehime" : {v:"刑部姫"}
 ,"oshawott" : {v:"ミジュマル"}
 ,"osomatsu matsuno" : {v:"松野おそ松"}
-,"otogi" : {v:"オトギ"}
 ,"otoha umeki" : {v:"梅木音葉"}
 ,"otto von alvensleben" : {v:"オットー・フォン・アルフェンスレーベン(KMS Otto von Alvensleben)"}
 ,"ouro kronii" : {v:"オーロ・クロニー"}
 ,"owari" : {v:"尾張(IJN Owari)"}
-,"oyashio" : {v:"親潮(IJN Oyashio)", m:{"kantai collection" : "親潮"}}
+,"oyashio" : {v:"親潮", m:{"azur lane" : "親潮(IJN Oyashio)"}}
 ,"pachirisu" : {v:"パチリス"}
 ,"paimon" : {v:"パイモン"}
 ,"palina" : {v:"パウリナ", m:{"pokemon" : "ガラナ"}}
@@ -27503,7 +27741,7 @@ var chars_ejdic = {
 ,"perth" : {v:"パース", m:{"kantai collection" : "Perth(パース)"}}
 ,"peter strasser" : {v:"ペーター・シュトラッサー(KMS Peter Strasser)"}
 ,"pheromosa" : {v:"フェローチェ"}
-,"phoebe" : {v:"フィービー", m:{"granblue fantasy" : "ヴェトル", "pokemon" : "フヨウ"}}
+,"phoebe" : {v:"フィービー", m:{"pokemon" : "フヨウ", "granblue fantasy" : "ヴェトル"}}
 ,"phoenix" : {v:"フェニックス"}
 ,"phoenix wright" : {v:"成歩堂龍一"}
 ,"pichu" : {v:"ピチュー"}
@@ -27522,18 +27760,18 @@ var chars_ejdic = {
 ,"plymouth" : {v:"プリマス(HMS Plymouth)"}
 ,"poipole" : {v:"ベベノム"}
 ,"poison" : {v:"ポイズン"}
-,"pola" : {v:"ポーラ(RN Pola)", m:{"kantai collection" : "Pola(ポーラ)"}}
+,"pola" : {v:"Pola(ポーラ)", m:{"azur lane" : "ポーラ(RN Pola)"}}
 ,"politoed" : {v:"ニョロトノ"}
 ,"poliwrath" : {v:"ニョロボン"}
 ,"ponyta" : {v:"ポニータ"}
 ,"poochyena" : {v:"ポチエナ"}
 ,"poplar taneshima" : {v:"種島ぽぷら"}
 ,"popplio" : {v:"アシマリ"}
-,"poppy" : {v:"グミ", m:{"league of legends" : "ポッピー", "pokemon" : "ポピー", "poppy playtime" : "Poppy"}}
+,"poppy" : {v:"ポピー", m:{"league of legends" : "ポッピー", "animal crossing" : "グミ", "poppy playtime" : "Poppy"}}
 ,"portland" : {v:"ポートランド", m:{"azur lane" : "ポートランド(USS Portland)"}}
 ,"power" : {v:"パワー"}
 ,"prier" : {v:"プリエ"}
-,"priestess" : {v:"プリースティス", m:{"goblin slayer" : "女神官", "ragnarok online" : "プリースト"}}
+,"priestess" : {v:"プリースティス", m:{"ragnarok online" : "プリースト", "goblin slayer" : "女神官"}}
 ,"primarina" : {v:"アシレーヌ"}
 ,"prince of wales" : {v:"プリンス・オブ・ウェールズ", m:{"azur lane" : "プリンス・オブ・ウェールズ(HMS Prince of Wales)"}}
 ,"princess of moonbrook" : {v:"ムーンブルクの王女"}
@@ -27541,7 +27779,7 @@ var chars_ejdic = {
 ,"princess zelda" : {v:"ゼルダ王女"}
 ,"principal" : {v:"校長"}
 ,"prinz adalbert" : {v:"プリンツ・アーダルベルト(KMS Prinz Adalbert)"}
-,"prinz eugen" : {v:"プリンツ・オイゲン", m:{"azur lane" : "プリンツ・オイゲン(KMS Prinz Eugen)", "kantai collection" : "Prinz Eugen(プリンツ・オイゲン)"}}
+,"prinz eugen" : {v:"プリンツ・オイゲン", m:{"kantai collection" : "Prinz Eugen(プリンツ・オイゲン)", "azur lane" : "プリンツ・オイゲン(KMS Prinz Eugen)"}}
 ,"prinz heinrich" : {v:"プリンツ・ハインリヒ", m:{"azur lane" : "プリンツ・ハインリヒ(KMS Prinz Heinrich)"}}
 ,"producer" : {v:"プロデューサー"}
 ,"professor juniper" : {v:"アララギ博士"}
@@ -27581,9 +27819,9 @@ var chars_ejdic = {
 ,"rampardos" : {v:"ラムパルド"}
 ,"ran mouri" : {v:"毛利蘭"}
 ,"ran yakumo" : {v:"八雲藍"}
-,"rana" : {v:"ラーナ", m:{"queens blade" : "ラナ"}}
+,"rana" : {v:"ラナ", m:{"mega man star force" : "ラーナ", "langrisser" : "ラーナ"}}
 ,"rance" : {v:"ランス"}
-,"ranger" : {v:"レンジャー", m:{"azur lane" : "レンジャー(USS Ranger)", "kantai collection" : "Ranger(レンジャー)"}}
+,"ranger" : {v:"レンジャー", m:{"kantai collection" : "Ranger(レンジャー)", "azur lane" : "レンジャー(USS Ranger)"}}
 ,"rangiku matsumoto" : {v:"松本乱菊"}
 ,"ranka lee" : {v:"ランカ・リー"}
 ,"ranko kanzaki" : {v:"神崎蘭子"}
@@ -27591,7 +27829,7 @@ var chars_ejdic = {
 ,"ranpha franboise" : {v:"蘭花・フランボワーズ"}
 ,"rapidash" : {v:"ギャロップ"}
 ,"rattata" : {v:"コラッタ"}
-,"raven" : {v:"レイヴン", m:{"ben 10" : "レイブン", "fire emblem the blazing blade" : "レイモンド", "gravity rush" : "グラビティ・クロウ", "rune factory 3" : "トゥーナ", "teen titans" : "レイブン"}}
+,"raven" : {v:"レイヴン", m:{"fire emblem the blazing blade" : "レイモンド", "teen titans" : "レイブン", "ben 10" : "レイブン", "gravity rush" : "グラビティ・クロウ", "rune factory 3" : "トゥーナ"}}
 ,"ray" : {v:"レイ", m:{"pokemon" : "コウタ"}}
 ,"rayquaza" : {v:"レックウザ"}
 ,"razor" : {v:"レザー", m:{"robopon" : "マーシャル", "swat kats" : "Jake Clawson(Razor)"}}
@@ -27605,7 +27843,7 @@ var chars_ejdic = {
 ,"regina" : {v:"レジーナ", m:{"pokemon" : "チホコ"}}
 ,"reginald kastle" : {v:"神代凌牙"}
 ,"regu" : {v:"レグ"}
-,"rei" : {v:"レイ", m:{"goddess of victory nikke" : "ライ", "pokemon" : "テル"}}
+,"rei" : {v:"レイ", m:{"pokemon" : "テル", "goddess of victory nikke" : "ライ"}}
 ,"rei ayanami" : {v:"綾波レイ"}
 ,"rei furuya" : {v:"降谷零(安室透)"}
 ,"rei miyamoto" : {v:"宮本麗"}
@@ -27641,11 +27879,11 @@ var chars_ejdic = {
 ,"reshiram" : {v:"レシラム"}
 ,"reuniclus" : {v:"ランクルス"}
 ,"revy" : {v:"レヴィ"}
-,"rex" : {v:"サンデー", m:{"xenoblade chronicles 2" : "レックス"}}
+,"rex" : {v:"レックス", m:{"animal crossing" : "サンデー"}}
 ,"rhydon" : {v:"サイドン"}
 ,"riamu yumemi" : {v:"夢見りあむ"}
 ,"rias gremory" : {v:"リアス・グレモリー"}
-,"richelieu" : {v:"リシュリュー", m:{"azur lane" : "リシュリュー(FFNF Richelieu)", "kantai collection" : "Richelieu(リシュリュー)"}}
+,"richelieu" : {v:"リシュリュー", m:{"kantai collection" : "Richelieu(リシュリュー)", "azur lane" : "リシュリュー(FFNF Richelieu)"}}
 ,"rider" : {v:"ライダー"}
 ,"riesz" : {v:"リーズ"}
 ,"rihoko sakurai" : {v:"桜井梨穂子"}
@@ -27666,7 +27904,7 @@ var chars_ejdic = {
 ,"rillaboom" : {v:"ゴリランダー"}
 ,"rimuru tempest" : {v:"リムル=テンペスト"}
 ,"rimururu" : {v:"リムルル"}
-,"rin" : {v:"リン", m:{"bunny garden" : "凜", "inuyasha" : "りん", "kamen rider zero-one" : "厘", "kemurikusa" : "りん", "king of fighters" : "麟", "nagasarete airantou" : "りん", "needless" : "凜", "senran kagura" : "凜"}}
+,"rin" : {v:"リン", m:{"king of fighters" : "麟", "senran kagura" : "凜", "inuyasha" : "りん", "kamen rider zero-one" : "厘", "nagasarete airantou" : "りん", "bunny garden" : "凜", "kemurikusa" : "りん", "needless" : "凜"}}
 ,"rin hoshizora" : {v:"星空凛"}
 ,"rin kaenbyou" : {v:"火焔猫燐"}
 ,"rin kagamine" : {v:"鏡音リン"}
@@ -27709,31 +27947,31 @@ var chars_ejdic = {
 ,"rize tedeza" : {v:"天々座理世"}
 ,"ro-500" : {v:"呂500"}
 ,"roaring moon" : {v:"トドロクツキ"}
-,"robin" : {v:"パーチク", m:{"arknights" : "ロビン", "batman" : "ロビン", "fire emblem gaiden" : "ロビン", "honkai star rail" : "ロビン", "moero robocon" : "ロビン", "teen titans" : "ロビン"}}
+,"robin" : {v:"ロビン", m:{"animal crossing" : "パーチク"}}
 ,"rockruff" : {v:"イワンコ"}
 ,"roco handa" : {v:"伴田路子(ロコ)"}
-,"rodney" : {v:"ロドニー", m:{"azur lane" : "ロドニー(HMS Rodney)", "kantai collection" : "Rodney(ロドニー)"}}
+,"rodney" : {v:"ロドニー", m:{"kantai collection" : "Rodney(ロドニー)", "azur lane" : "ロドニー(HMS Rodney)"}}
 ,"rokuro okajima" : {v:"岡島緑郎"}
 ,"roll" : {v:"ロールちゃん"}
-,"roma" : {v:"ローマ", m:{"azur lane" : "ローマ(RN Rome)", "kantai collection" : "Roma(ローマ)"}}
+,"roma" : {v:"ローマ", m:{"kantai collection" : "Roma(ローマ)", "azur lane" : "ローマ(RN Rome)"}}
 ,"roon" : {v:"ローン", m:{"azur lane" : "ローン(KMS Roon)"}}
 ,"roronoa zoro" : {v:"ロロノア・ゾロ"}
-,"rosa" : {v:"ローザ", m:{"arknights" : "ロサ", "dragon quest iv" : "ロザリー", "king of fighters" : "エル・ローザ", "pokemon" : "メイ"}}
+,"rosa" : {v:"ローザ", m:{"pokemon" : "メイ", "arknights" : "ロサ", "king of fighters" : "エル・ローザ", "dragon quest iv" : "ロザリー"}}
 ,"rosaria" : {v:"ロサリア"}
-,"rose" : {v:"ローズ", m:{"dragon quest iv" : "ロザリー", "elsword" : "ロゼ", "epic seven" : "カーマイン・ローズ", "king of fighters" : "ローズ・バーンシュタイン", "tales of zestiria" : "ロゼ", "the legend of dragoon" : "ロゼ", "tiger and bunny" : "ブルーローズ(カリーナ・ライル)"}}
+,"rose" : {v:"ローズ", m:{"king of fighters" : "ローズ・バーンシュタイン", "dragon quest iv" : "ロザリー", "elsword" : "ロゼ", "tiger and bunny" : "ブルーローズ(カリーナ・ライル)", "tales of zestiria" : "ロゼ", "epic seven" : "カーマイン・ローズ", "the legend of dragoon" : "ロゼ"}}
 ,"roselia" : {v:"ロゼリア"}
 ,"roserade" : {v:"ロズレイド"}
 ,"rosie" : {v:"ロジー", m:{"pokemon" : "ラプラ"}}
 ,"rotom" : {v:"ロトム"}
 ,"rouge the bat" : {v:"ルージュ・ザ・バット"}
-,"rover" : {v:"ハウンド", m:{"wuthering waves" : "漂泊者"}}
-,"roxanne" : {v:"ロクサーヌ", m:{"kyonyuu fantasy" : "ロクサーヌ・ド・デジール", "pokemon" : "ツツジ"}}
+,"rover" : {v:"漂泊者", m:{"etrian odyssey" : "ハウンド"}}
+,"roxanne" : {v:"ロクサーヌ", m:{"pokemon" : "ツツジ", "kyonyuu fantasy" : "ロクサーヌ・ド・デジール"}}
 ,"roxie" : {v:"ロキシー", m:{"pokemon" : "ホミカ"}}
 ,"roxy migurdia" : {v:"ロキシー・ミグルディア"}
 ,"roy mustang" : {v:"ロイ・マスタング"}
 ,"royal fortune" : {v:"ロイヤル・フォーチュン", m:{"azur lane" : "ロイヤル・フォーチュン(MOT Royal Fortune)"}}
 ,"ruan mei" : {v:"ルアン・メェイ"}
-,"ruby" : {v:"ルビー", m:{"animal crossing" : "ルナ", "fate kaleid liner prisma illya" : "マジカルルビー", "final fantasy ix" : "ルビィ", "lunar eternal blue" : "ルビィ", "rwby" : "ルビー・ローズ", "unlimited saga" : "ルビィ"}}
+,"ruby" : {v:"ルビー", m:{"fate kaleid liner prisma illya" : "マジカルルビー", "animal crossing" : "ルナ", "rwby" : "ルビー・ローズ", "final fantasy ix" : "ルビィ", "lunar eternal blue" : "ルビィ", "unlimited saga" : "ルビィ"}}
 ,"ruby kurosawa" : {v:"黒澤ルビィ"}
 ,"ruby moon" : {v:"ルビー・ムーン(秋月奈久留)"}
 ,"rudeus greyrat" : {v:"ルーデウス・グレイラット"}
@@ -27757,15 +27995,15 @@ var chars_ejdic = {
 ,"ryoga hibiki" : {v:"響良牙"}
 ,"ryoji kaji" : {v:"加持リョウジ"}
 ,"ryoken kogami" : {v:"鴻上了見"}
-,"ryoko asakura" : {v:"麻倉良子", m:{"the melancholy of haruhi suzumiya" : "朝倉涼子"}}
+,"ryoko asakura" : {v:"朝倉涼子", m:{"kuromajo-san ga tooru" : "麻倉良子"}}
 ,"ryoko hakubi" : {v:"魎呼"}
 ,"ryou yamada" : {v:"山田リョウ"}
 ,"ryouko mikado" : {v:"御門涼子"}
 ,"ryouta kise" : {v:"黄瀬涼太"}
 ,"ryu" : {v:"リュウ"}
-,"ryuuhou" : {v:"龍鳳(IJN Ryūhō)", m:{"kantai collection" : "龍鳳"}}
+,"ryuuhou" : {v:"龍鳳", m:{"azur lane" : "龍鳳(IJN Ryūhō)"}}
 ,"ryuuji takasu" : {v:"高須竜児"}
-,"ryuujou" : {v:"龍驤(IJN Ryūjō)", m:{"kantai collection" : "龍驤"}}
+,"ryuujou" : {v:"龍驤", m:{"azur lane" : "龍驤(IJN Ryūjō)"}}
 ,"ryuuko matoi" : {v:"纏流子"}
 ,"saber" : {v:"セイバー"}
 ,"saber alter" : {v:"セイバー［オルタ］"}
@@ -27784,7 +28022,7 @@ var chars_ejdic = {
 ,"sagiri" : {v:"狭霧"}
 ,"sagiri izumi" : {v:"和泉紗霧"}
 ,"sagume kishin" : {v:"稀神サグメ"}
-,"sai" : {v:"祭", m:{"naruto" : "サイ", "one piece" : "サイ"}}
+,"sai" : {v:"サイ", m:{"koihime musou" : "祭"}}
 ,"sailor chibi moon" : {v:"ちびうさ(セーラーちびムーン)"}
 ,"sailor jupiter" : {v:"木野まこと(セーラージュピター)"}
 ,"sailor mars" : {v:"火野レイ(セーラーマーズ)"}
@@ -27801,13 +28039,13 @@ var chars_ejdic = {
 ,"saito hiraga" : {v:"平賀才人"}
 ,"sakaki" : {v:"榊"}
 ,"sakamata chloe" : {v:"沙花叉クロヱ"}
-,"sakawa" : {v:"酒匂(IJN Sakawa)", m:{"kantai collection" : "酒匂"}}
+,"sakawa" : {v:"酒匂", m:{"azur lane" : "酒匂(IJN Sakawa)"}}
 ,"saki hanami" : {v:"花海咲季"}
 ,"saki kurokoma" : {v:"驪駒早鬼"}
 ,"saki miyanaga" : {v:"宮永咲"}
 ,"saki sorai" : {v:"空井サキ"}
 ,"saki yoshioka" : {v:"吉岡沙紀"}
-,"sakura" : {v:"サクラ", m:{"ijiranaide nagatoro-san" : "桜", "isekai wa smartphone to tomo ni." : "桜", "naruto" : "春野サクラ", "street fighter" : "春日野さくら", "tsubasa reservoir chronicle" : "サクラ姫", "urusei yatsura" : "サクラ先生"}}
+,"sakura" : {v:"サクラ", m:{"naruto" : "春野サクラ", "street fighter" : "春日野さくら", "urusei yatsura" : "サクラ先生", "ijiranaide nagatoro-san" : "桜", "isekai wa smartphone to tomo ni." : "桜", "tsubasa reservoir chronicle" : "サクラ姫"}}
 ,"sakura haruno" : {v:"春野サクラ"}
 ,"sakura igawa" : {v:"井河さくら"}
 ,"sakura kasugano" : {v:"春日野さくら"}
@@ -27818,7 +28056,7 @@ var chars_ejdic = {
 ,"sakura shinguji" : {v:"真宮寺さくら"}
 ,"sakurako shiina" : {v:"椎名桜子"}
 ,"sakurako utazumi" : {v:"歌住サクラコ"}
-,"sakuya" : {v:"サクヤ", m:{"okami" : "木精サクヤ姫", "puzzle and dragons" : "麒麟の化身・サクヤ", "rune factory 3" : "さくや", "shining blade" : "サクヤ・マキシマ・エンフィールド", "sister princess" : "咲耶", "touhou project" : "十六夜咲夜"}}
+,"sakuya" : {v:"サクヤ", m:{"touhou project" : "十六夜咲夜", "sister princess" : "咲耶", "puzzle and dragons" : "麒麟の化身・サクヤ", "shining blade" : "サクヤ・マキシマ・エンフィールド", "okami" : "木精サクヤ姫", "rune factory 3" : "さくや"}}
 ,"sakuya izayoi" : {v:"十六夜咲夜"}
 ,"sakuya shirase" : {v:"白瀬咲耶"}
 ,"salandit" : {v:"ヤトウモリ"}
@@ -27845,11 +28083,11 @@ var chars_ejdic = {
 ,"saori kido" : {v:"城戸沙織"}
 ,"saori okuyama" : {v:"奥山沙織"}
 ,"saori takebe" : {v:"武部沙織"}
-,"sara" : {v:"サラ", m:{"genshin impact" : "九条サラ", "jewelpet tinkle" : "沙羅", "pokemon" : "マリ", "tenshi ni narumon" : "サーラ"}}
+,"sara" : {v:"サラ", m:{"pokemon" : "マリ", "genshin impact" : "九条サラ", "jewelpet tinkle" : "沙羅", "tenshi ni narumon" : "サーラ"}}
 ,"sara kujou" : {v:"九条裟羅"}
 ,"sarada uchiha" : {v:"うちはサラダ"}
 ,"sarah" : {v:"サラ", m:{"pokemon" : "スイ"}}
-,"saratoga" : {v:"サラトガ", m:{"azur lane" : "サラトガ(USS Saratoga)", "kantai collection" : "Saratoga(サラトガ)"}}
+,"saratoga" : {v:"サラトガ", m:{"kantai collection" : "Saratoga(サラトガ)", "azur lane" : "サラトガ(USS Saratoga)"}}
 ,"saren sasaki" : {v:"佐々木咲恋(サレン)"}
 ,"sariel" : {v:"サリエル", m:{"touhou project" : "Sariel"}}
 ,"sarina matsumoto" : {v:"松本沙理奈"}
@@ -27866,7 +28104,7 @@ var chars_ejdic = {
 ,"satori komeiji" : {v:"古明地さとり"}
 ,"satoru gojo" : {v:"五条悟"}
 ,"satoshi tainaka" : {v:"田井中聡"}
-,"satsuki" : {v:"京極サツキ", m:{"kantai collection" : "皐月", "my neighbor totoro" : "サツキ", "quiz magic academy" : "サツキ"}}
+,"satsuki" : {v:"京極サツキ", m:{"kantai collection" : "皐月", "quiz magic academy" : "サツキ", "my neighbor totoro" : "サツキ"}}
 ,"satsuki kiryuuin" : {v:"鬼龍院皐月"}
 ,"satsuki kitaoji" : {v:"北大路さつき"}
 ,"satsuki yotsuba" : {v:"四葉五月"}
@@ -27916,7 +28154,7 @@ var chars_ejdic = {
 ,"selvaria bles" : {v:"セルベリア・ブレス"}
 ,"sena himuro" : {v:"氷室セナ"}
 ,"sena kashiwazaki" : {v:"柏崎星奈"}
-,"sendai" : {v:"川内(IJN Sendai)", m:{"kantai collection" : "川内"}}
+,"sendai" : {v:"川内", m:{"azur lane" : "川内(IJN Sendai)"}}
 ,"senritsu no tatsumaki" : {v:"戦慄のタツマキ"}
 ,"sensei" : {v:"先生"}
 ,"seofon" : {v:"シエテ"}
@@ -27947,7 +28185,7 @@ var chars_ejdic = {
 ,"shauna" : {v:"サナ"}
 ,"shauntal" : {v:"シキミ"}
 ,"shaymin" : {v:"シェイミ"}
-,"sheffield" : {v:"シェフィールド", m:{"azur lane" : "シェフィールド(HMS Sheffield)", "kantai collection" : "Sheffield(シェフィールド)"}}
+,"sheffield" : {v:"シェフィールド", m:{"kantai collection" : "Sheffield(シェフィールド)", "azur lane" : "シェフィールド(HMS Sheffield)"}}
 ,"sheffy" : {v:"シェフィ"}
 ,"shelly" : {v:"シェリー", m:{"pokemon" : "イズミ"}}
 ,"shenhe" : {v:"申鶴"}
@@ -27966,13 +28204,13 @@ var chars_ejdic = {
 ,"shiina yuika" : {v:"椎名唯華"}
 ,"shika" : {v:"詩花"}
 ,"shikamaru nara" : {v:"奈良シカマル"}
-,"shiki" : {v:"シキ", m:{"beatmania" : "識", "durarara" : "四木", "samurai spirits" : "色", "senran kagura" : "四季", "tsuki ga michibiku isekai douchuu" : "識", "tsukihime" : "遠野志貴"}}
+,"shiki" : {v:"シキ", m:{"samurai spirits" : "色", "senran kagura" : "四季", "tsukihime" : "遠野志貴", "durarara" : "四木", "beatmania" : "識", "tsuki ga michibiku isekai douchuu" : "識"}}
 ,"shiki ichinose" : {v:"一ノ瀬志希"}
 ,"shiki tohno" : {v:"遠野志貴"}
 ,"shikikan" : {v:"指揮官"}
 ,"shikinami" : {v:"敷波"}
 ,"shima katase" : {v:"片瀬志麻"}
-,"shimakaze" : {v:"島風(IJN Shimakaze)", m:{"kantai collection" : "島風"}}
+,"shimakaze" : {v:"島風", m:{"azur lane" : "島風(IJN Shimakaze)"}}
 ,"shimanto" : {v:"四万十(IJN Shimanto)"}
 ,"shimiko endou" : {v:"円堂シミコ"}
 ,"shimushu" : {v:"占守"}
@@ -28000,7 +28238,7 @@ var chars_ejdic = {
 ,"shinx" : {v:"コリンク"}
 ,"shiny luminous" : {v:"九条ひかり(シャイニールミナス)"}
 ,"shinyou" : {v:"神鷹"}
-,"shion" : {v:"シオン", m:{"king of fighters" : "紫苑", "no. 6" : "紫苑", "shinrabansho" : "征嵐剣シオン", "xenosaga" : "シオン・ウヅキ"}}
+,"shion" : {v:"シオン", m:{"king of fighters" : "紫苑", "shinrabansho" : "征嵐剣シオン", "xenosaga" : "シオン・ウヅキ", "no. 6" : "紫苑"}}
 ,"shion yorigami" : {v:"依神紫苑"}
 ,"shiori fujisaki" : {v:"藤崎詩織"}
 ,"shiori kashiwazaki" : {v:"柏崎栞"}
@@ -28009,11 +28247,11 @@ var chars_ejdic = {
 ,"shirabe tsukuyomi" : {v:"月読調"}
 ,"shirakami fubuki" : {v:"白上フブキ"}
 ,"shirakumo" : {v:"白雲"}
-,"shiranui" : {v:"不知火(IJN Shiranui)", m:{"kantai collection" : "不知火"}}
+,"shiranui" : {v:"不知火", m:{"azur lane" : "不知火(IJN Shiranui)"}}
 ,"shiranui flare" : {v:"不知火フレア"}
 ,"shiranui mizuki" : {v:"水城不知火"}
-,"shiratsuyu" : {v:"白露(IJN Shiratsuyu)", m:{"kantai collection" : "白露"}}
-,"shirayuki" : {v:"白雪(IJN Shirayuki)", m:{"kantai collection" : "白雪", "sister princess" : "白雪", "warship girls" : "白雪"}}
+,"shiratsuyu" : {v:"白露", m:{"azur lane" : "白露(IJN Shiratsuyu)"}}
+,"shirayuki" : {v:"白雪", m:{"azur lane" : "白雪(IJN Shirayuki)"}}
 ,"shirayuki tomoe" : {v:"白雪巴"}
 ,"shirley fenette" : {v:"シャーリー・フェネット"}
 ,"shirogane noel" : {v:"白銀ノエル"}
@@ -28035,8 +28273,8 @@ var chars_ejdic = {
 ,"shizuru hoshino" : {v:"星野静流"}
 ,"shokudaikiri mitsutada" : {v:"燭台切光忠"}
 ,"shou toramaru" : {v:"寅丸星"}
-,"shouhou" : {v:"祥鳳(IJN Shōhō)", m:{"kantai collection" : "祥鳳"}}
-,"shoukaku" : {v:"翔鶴(IJN Shōkaku)", m:{"kantai collection" : "翔鶴"}}
+,"shouhou" : {v:"祥鳳", m:{"azur lane" : "祥鳳(IJN Shōhō)"}}
+,"shoukaku" : {v:"翔鶴", m:{"azur lane" : "翔鶴(IJN Shōkaku)"}}
 ,"shouko komi" : {v:"古見硝子"}
 ,"shounan" : {v:"昭南"}
 ,"shouta magatsuchi" : {v:"真ヶ土翔太"}
@@ -28061,13 +28299,13 @@ var chars_ejdic = {
 ,"silva" : {v:"シルバ"}
 ,"silver" : {v:"シルバー"}
 ,"silver wolf" : {v:"銀狼", m:{"langrisser" : "シルバーウルフ"}}
-,"simon" : {v:"エテキチ", m:{"tengen toppa gurren lagann" : "シモン"}}
+,"simon" : {v:"シモン", m:{"animal crossing" : "エテキチ"}}
 ,"sims" : {v:"シムス(USS Sims)"}
 ,"sina" : {v:"ジーナ"}
 ,"sinbad" : {v:"シンドバッド"}
 ,"sirius" : {v:"シリウス", m:{"azur lane" : "シリアス(HMS Sirius)"}}
 ,"sister claire" : {v:"シスター・クレア"}
-,"skadi" : {v:"スカディ", m:{"arknights" : "スカジ", "fate grand order" : "スカサハ=スカディ"}}
+,"skadi" : {v:"スカディ", m:{"fate grand order" : "スカサハ=スカディ", "arknights" : "スカジ"}}
 ,"skitty" : {v:"エネコ"}
 ,"skuld" : {v:"スクルド"}
 ,"skuntank" : {v:"スカタンク"}
@@ -28085,7 +28323,7 @@ var chars_ejdic = {
 ,"snivy" : {v:"ツタージャ"}
 ,"snorlax" : {v:"カビゴン"}
 ,"societte" : {v:"ソシエ"}
-,"sofia" : {v:"ソフィア", m:{"dragon quest" : "勇者ソフィア", "dragon quest iv" : "勇者ソフィア", "punishing gray raven" : "ソフィア・銀牙"}}
+,"sofia" : {v:"ソフィア", m:{"dragon quest iv" : "勇者ソフィア", "dragon quest" : "勇者ソフィア", "punishing gray raven" : "ソフィア・銀牙"}}
 ,"soga no tojiko" : {v:"蘇我屠自古"}
 ,"soi fon" : {v:"砕蜂"}
 ,"solana" : {v:"ソラーナ", m:{"pokemon" : "ヒナタ"}}
@@ -28103,14 +28341,14 @@ var chars_ejdic = {
 ,"sora" : {v:"ソラ", m:{"genshin impact" : "空", "no game no life" : "空"}}
 ,"sora hasegawa" : {v:"長谷川空"}
 ,"sora nonomura" : {v:"野々村そら"}
-,"sorceress" : {v:"ソーサレス", m:{"goblin slayer" : "魔女"}}
+,"sorceress" : {v:"魔女", m:{"dragons crown" : "ソーサレス", "diablo" : "ソーサレス"}}
 ,"souji okita" : {v:"沖田総司", m:{"sengoku collection" : "白蓮・沖田総司"}}
 ,"soukaku" : {v:"蒼角"}
 ,"souma yukihira" : {v:"幸平創真"}
-,"souryuu" : {v:"蒼龍(IJN Sōryū)", m:{"kantai collection" : "蒼龍"}}
+,"souryuu" : {v:"蒼龍", m:{"azur lane" : "蒼龍(IJN Sōryū)"}}
 ,"souseiseki" : {v:"蒼星石"}
 ,"sousuke yamazaki" : {v:"山崎宗介"}
-,"south dakota" : {v:"サウスダコタ", m:{"azur lane" : "サウスダコタ(USS South Dakota)", "kantai collection" : "South Dakota(サウスダコタ)"}}
+,"south dakota" : {v:"サウスダコタ", m:{"kantai collection" : "South Dakota(サウスダコタ)", "azur lane" : "サウスダコタ(USS South Dakota)"}}
 ,"souya" : {v:"宗谷"}
 ,"sovetskaya belorussiya" : {v:"ソビエツカヤ・ベラルーシア", m:{"azur lane" : "ソビエツカヤ・ベラルーシア(SN Sovetskaya Belarusia)"}}
 ,"sovetskaya rossiya" : {v:"ソビエツカヤ・ロシア(SN Sovetskaya Rossiya)"}
@@ -28173,7 +28411,7 @@ var chars_ejdic = {
 ,"suzumi morizuki" : {v:"守月スズミ"}
 ,"suzuna minami" : {v:"美波鈴奈"}
 ,"suzuran" : {v:"スズラン", m:{"monster strike" : "鈴蘭"}}
-,"suzutsuki" : {v:"涼月(IJN Suzutsuki)", m:{"kantai collection" : "涼月"}}
+,"suzutsuki" : {v:"涼月", m:{"azur lane" : "涼月(IJN Suzutsuki)"}}
 ,"suzuya" : {v:"鈴谷", m:{"azur lane" : "鈴谷(IJN Suzuya)"}}
 ,"swadloon" : {v:"クルマユ"}
 ,"swampert" : {v:"ラグラージ"}
@@ -28187,7 +28425,7 @@ var chars_ejdic = {
 ,"sylveon" : {v:"ニンフィア"}
 ,"syoko hoshi" : {v:"星輝子"}
 ,"syuko shiomi" : {v:"塩見周子"}
-,"tabitha" : {v:"タバサ", m:{"dragon quest" : "タバサ王女", "dragon quest v" : "タバサ王女", "pokemon" : "ホムラ"}}
+,"tabitha" : {v:"タバサ", m:{"pokemon" : "ホムラ", "dragon quest v" : "タバサ王女", "dragon quest" : "タバサ王女"}}
 ,"tabitha helene orleans de gallia" : {v:"タバサ(シャルロット・エレーヌ・オルレアン・デ・ガリア)"}
 ,"tadakatsu honda" : {v:"本多・忠勝"}
 ,"tai kamiya" : {v:"八神太一"}
@@ -28218,7 +28456,7 @@ var chars_ejdic = {
 ,"takumi mukai" : {v:"向井拓海"}
 ,"takumu mayuzumi" : {v:"黛拓武(シアン・パイル)"}
 ,"talia gladys" : {v:"タリア・グラディス"}
-,"tama" : {v:"多摩", m:{"nyan koi" : "タマ", "selector infected wixoss" : "タマ"}}
+,"tama" : {v:"多摩", m:{"selector infected wixoss" : "タマ", "nyan koi" : "タマ"}}
 ,"tamaki kousaka" : {v:"向坂環"}
 ,"tamaki miyasaka" : {v:"宮坂たまき"}
 ,"tamaki ogami" : {v:"大神環"}
@@ -28228,7 +28466,7 @@ var chars_ejdic = {
 ,"tamao suzumi" : {v:"涼水玉青"}
 ,"tangela" : {v:"モンジャラ"}
 ,"tangrowth" : {v:"モジャンボ"}
-,"tanikaze" : {v:"谷風(IJN Tanikaze)", m:{"kantai collection" : "谷風"}}
+,"tanikaze" : {v:"谷風", m:{"azur lane" : "谷風(IJN Tanikaze)"}}
 ,"tanjirou kamado" : {v:"竈門炭治郎"}
 ,"tanya von degurechaff" : {v:"ターニャ・デグレチャフ"}
 ,"tapu fini" : {v:"カプ・レヒレ"}
@@ -28236,7 +28474,7 @@ var chars_ejdic = {
 ,"tartaglia" : {v:"タルタリヤ"}
 ,"tartu" : {v:"タルテュ(MNF Tartu)"}
 ,"tashigi" : {v:"たしぎ"}
-,"tashkent" : {v:"タシュケント", m:{"azur lane" : "タシュケント(SN Tashkent)", "kantai collection" : "Ташкент(タシュケント)"}}
+,"tashkent" : {v:"タシュケント", m:{"kantai collection" : "Ташкент(タシュケント)", "azur lane" : "タシュケント(SN Tashkent)"}}
 ,"tate" : {v:"フウ"}
 ,"tatsugiri" : {v:"シャリタツ"}
 ,"tatsuta" : {v:"龍田"}
@@ -28279,7 +28517,7 @@ var chars_ejdic = {
 ,"tierno" : {v:"ティエルノ"}
 ,"tifa lockhart" : {v:"ティファ・ロックハート"}
 ,"tiffania westwood" : {v:"ティファニア・ウエストウッド"}
-,"tiki" : {v:"ティキ", m:{"fire emblem" : "チキ", "fire emblem awakening" : "チキ", "fire emblem heroes" : "チキ", "fire emblem mystery of the emblem" : "チキ", "pangya" : "ティッキー"}}
+,"tiki" : {v:"ティキ", m:{"fire emblem" : "チキ", "fire emblem awakening" : "チキ", "fire emblem mystery of the emblem" : "チキ", "fire emblem heroes" : "チキ", "pangya" : "ティッキー"}}
 ,"tina armstrong" : {v:"ティナ・アームストロング"}
 ,"ting an" : {v:"定安", m:{"azur lane" : "定安(ROC Ting An)"}}
 ,"tingyun" : {v:"停雲"}
@@ -28406,15 +28644,15 @@ var chars_ejdic = {
 ,"umi sonoda" : {v:"園田海未"}
 ,"umi sugisaka" : {v:"杉坂海"}
 ,"umika satohama" : {v:"里浜ウミカ"}
-,"umikaze" : {v:"海風(IJN Umikaze)", m:{"kantai collection" : "海風"}}
+,"umikaze" : {v:"海風", m:{"azur lane" : "海風(IJN Umikaze)"}}
 ,"ump45" : {v:"UMP45"}
 ,"unicorn" : {v:"ユニコーン", m:{"azur lane" : "ユニコーン(HMS Unicorn)"}}
 ,"universal bulin" : {v:"汎用型ブリ(UNIV Universal Bulin)"}
 ,"unryuu" : {v:"雲龍"}
 ,"unzan" : {v:"雲山"}
 ,"unzen" : {v:"雲仙", m:{"azur lane" : "雲仙(IJN Unzen)"}}
-,"urakaze" : {v:"浦風(IJN Urakaze)", m:{"kantai collection" : "浦風"}}
-,"uranami" : {v:"浦波(IJN Uranami)", m:{"kantai collection" : "浦波"}}
+,"urakaze" : {v:"浦風", m:{"azur lane" : "浦風(IJN Urakaze)"}}
+,"uranami" : {v:"浦波", m:{"azur lane" : "浦波(IJN Uranami)"}}
 ,"urd" : {v:"ウルド"}
 ,"ursaluna" : {v:"ガチグマ"}
 ,"ursaring" : {v:"リングマ"}
@@ -28430,12 +28668,12 @@ var chars_ejdic = {
 ,"utai shinomiya" : {v:"四埜宮謡(アーダー・メイデン)"}
 ,"utsuho reiuji" : {v:"霊烏路空"}
 ,"uxie" : {v:"ユクシー"}
-,"uzuki" : {v:"卯月(IJN Uzuki)", m:{"kantai collection" : "卯月", "touken ranbu" : "卯月"}}
+,"uzuki" : {v:"卯月", m:{"azur lane" : "卯月(IJN Uzuki)"}}
 ,"uzuki shimamura" : {v:"島村卯月"}
 ,"vajra" : {v:"ヴァジラ"}
 ,"valerie" : {v:"バレリー", m:{"pokemon" : "マーシュ"}}
-,"valiant" : {v:"ヴァリアント(HMS Valiant)", m:{"kantai collection" : "ヴァリアント(Valiant)"}}
-,"valkyrie" : {v:"ヴァルキリー", m:{"fate grand order" : "ワルキューレ", "galzoo island" : "バルキリー", "ufo princess valkyrie" : "ワるきゅーレ", "valkyrie no bouken" : "ワルキューレ"}}
+,"valiant" : {v:"ヴァリアント(Valiant)", m:{"azur lane" : "ヴァリアント(HMS Valiant)"}}
+,"valkyrie" : {v:"ヴァルキリー", m:{"fate grand order" : "ワルキューレ", "valkyrie no bouken" : "ワルキューレ", "ufo princess valkyrie" : "ワるきゅーレ", "galzoo island" : "バルキリー"}}
 ,"vampire" : {v:"ヴァンパイア", m:{"azur lane" : "ヴァンパイア(HMS Vampire)", "etrian odyssey" : "闇の眷属"}}
 ,"vanguard" : {v:"ヴァンガード(HMS Vanguard)"}
 ,"vanilla h" : {v:"ヴァニラ・H"}
@@ -28454,7 +28692,7 @@ var chars_ejdic = {
 ,"victini" : {v:"ビクティニ"}
 ,"victor" : {v:"ヴィクトル", m:{"pokemon" : "マサル"}}
 ,"victor nikiforov" : {v:"ビクター・ニキフォロフ"}
-,"victorious" : {v:"ヴィクトリアス", m:{"azur lane" : "ヴィクトリアス(HMS Victorious)", "kantai collection" : "Victorious(ヴィクトリアス)"}}
+,"victorious" : {v:"ヴィクトリアス", m:{"kantai collection" : "Victorious(ヴィクトリアス)", "azur lane" : "ヴィクトリアス(HMS Victorious)"}}
 ,"victreebel" : {v:"ウツボット"}
 ,"videl" : {v:"ビーデル"}
 ,"vikala" : {v:"ビカラ"}
@@ -28462,11 +28700,11 @@ var chars_ejdic = {
 ,"villager" : {v:"村人"}
 ,"villetta nu" : {v:"ヴィレッタ・ヌゥ"}
 ,"viola" : {v:"ビオラ"}
-,"viper" : {v:"バイパー", m:{"keroro gunsou" : "ヴァイパー", "kung fu panda" : "マスター・バイパー", "sentouin hakenshimasu" : "魔王バイパー", "street fighter" : "クリムゾン・ヴァイパー", "valorant" : "Viper"}}
+,"viper" : {v:"バイパー", m:{"street fighter" : "クリムゾン・ヴァイパー", "keroro gunsou" : "ヴァイパー", "kung fu panda" : "マスター・バイパー", "sentouin hakenshimasu" : "魔王バイパー", "valorant" : "Viper"}}
 ,"vira" : {v:"ヴィーラ", m:{"punishing gray raven" : "ヴィラ"}}
 ,"virizion" : {v:"ビリジオン"}
 ,"vista-tan" : {v:"Vistaたん"}
-,"vita" : {v:"ヴィタ", m:{"mahou shoujo lyrical nanoha" : "ヴィータ"}}
+,"vita" : {v:"ヴィータ", m:{"honkai gakuen" : "ヴィタ"}}
 ,"vittorio veneto" : {v:"ヴィットリオ・ヴェネト", m:{"azur lane" : "ヴィットリオ・ヴェネト(RN Vittorio Veneto)"}}
 ,"vivi nefertari" : {v:"ネフェルタリ・ビビ"}
 ,"vivian banshee" : {v:"ビビアン・バンシー"}
@@ -28481,7 +28719,7 @@ var chars_ejdic = {
 ,"vyrn" : {v:"ビィ"}
 ,"w" : {v:"W"}
 ,"wa2000" : {v:"WA2000"}
-,"wakaba" : {v:"若葉(IJN Wakaba)", m:{"kantai collection" : "若葉", "kemurikusa" : "わかば"}}
+,"wakaba" : {v:"若葉", m:{"azur lane" : "若葉(IJN Wakaba)", "kemurikusa" : "わかば"}}
 ,"wakaba kusakabe" : {v:"日下部若葉"}
 ,"wakamo kosaka" : {v:"狐坂ワカモ"}
 ,"wakana gojou" : {v:"五条新菜"}
@@ -28493,9 +28731,9 @@ var chars_ejdic = {
 ,"wanda" : {v:"ワンダ", m:{"pokemon" : "ミチル"}}
 ,"wang liu mei" : {v:"王留美"}
 ,"warrior" : {v:"戦士"}
-,"warspite" : {v:"ウォースパイト", m:{"azur lane" : "ウォースパイト(HMS Warspite)", "kantai collection" : "Warspite(ウォースパイト)"}}
+,"warspite" : {v:"ウォースパイト", m:{"kantai collection" : "Warspite(ウォースパイト)", "azur lane" : "ウォースパイト(HMS Warspite)"}}
 ,"wartortle" : {v:"カメール"}
-,"washington" : {v:"ワシントン", m:{"azur lane" : "ワシントン(USS Washington)", "kantai collection" : "Washington(ワシントン)"}}
+,"washington" : {v:"ワシントン", m:{"kantai collection" : "Washington(ワシントン)", "azur lane" : "ワシントン(USS Washington)"}}
 ,"washu hakubi" : {v:"白眉鷲羽"}
 ,"wasp" : {v:"ワスプ", m:{"azur lane" : "ワスプ(USS Wasp)"}}
 ,"watatsuki no toyohime" : {v:"綿月豊姫"}
@@ -28510,7 +28748,7 @@ var chars_ejdic = {
 ,"wendy marvell" : {v:"ウェンディ・マーベル"}
 ,"whimsicott" : {v:"エルフーン"}
 ,"white heart" : {v:"ホワイトハート(ブラン)"}
-,"whitney" : {v:"ホイットニー", m:{"animal crossing" : "ビアンカ", "pokemon" : "アカネ"}}
+,"whitney" : {v:"ホイットニー", m:{"pokemon" : "アカネ", "animal crossing" : "ビアンカ"}}
 ,"wichita" : {v:"ウィチタ(USS Wichita)"}
 ,"wicke" : {v:"ビッケ"}
 ,"wiglett" : {v:"ウミディグダ"}
@@ -28543,15 +28781,16 @@ var chars_ejdic = {
 ,"yaichi kuzuryuu" : {v:"九頭竜八一"}
 ,"yakumo aramaki" : {v:"荒槇ヤクモ"}
 ,"yakumo tsukamoto" : {v:"塚本八雲"}
-,"yamakaze" : {v:"山風(IJN Yamakaze)", m:{"kantai collection" : "山風"}}
+,"yamakaze" : {v:"山風", m:{"azur lane" : "山風(IJN Yamakaze)"}}
 ,"yamame kurodani" : {v:"黒谷ヤマメ"}
-,"yamashiro" : {v:"山城(IJN Yamashiro)", m:{"kantai collection" : "山城"}}
+,"yamashiro" : {v:"山城", m:{"azur lane" : "山城(IJN Yamashiro)"}}
 ,"yamask" : {v:"デスマス"}
-,"yamato" : {v:"ヤマト", m:{"kantai collection" : "大和"}}
+,"yamato" : {v:"大和", m:{"one piece" : "ヤマト", "naruto" : "ヤマト", "arpeggio of blue steel" : "ヤマト"}}
 ,"yamper" : {v:"ワンパチ"}
 ,"yanagi tsukishiro" : {v:"月城柳"}
 ,"yancy" : {v:"ルリ"}
 ,"yao fueifuei" : {v:"楊菲菲"}
+,"yashiro" : {v:"屋代"}
 ,"yasuha okazaki" : {v:"岡崎泰葉"}
 ,"yasutomo arakita" : {v:"荒北靖友"}
 ,"yat sen" : {v:"逸仙", m:{"azur lane" : "逸仙(ROC Yat Sen)"}}
@@ -28562,7 +28801,7 @@ var chars_ejdic = {
 ,"yelan" : {v:"夜蘭"}
 ,"ying swei" : {v:"応瑞", m:{"azur lane" : "応瑞(ROC Ying Swei)"}}
 ,"yixuan" : {v:"儀玄"}
-,"ymir" : {v:"ユーミル", m:{"shingeki no kyojin" : "ユミル"}}
+,"ymir" : {v:"ユミル", m:{"queens blade" : "ユーミル", "queens blade rebellion" : "ユーミル"}}
 ,"yoichi isagi" : {v:"潔世一"}
 ,"yoimiya naganohara" : {v:"長野原宵宮"}
 ,"yoizuki" : {v:"宵月", m:{"azur lane" : "宵月(IJN Yoizuki)"}}
@@ -28595,7 +28834,7 @@ var chars_ejdic = {
 ,"yuel" : {v:"ユエル"}
 ,"yuffie kisaragi" : {v:"ユフィ・キサラギ"}
 ,"yugi mutou" : {v:"武藤遊戯"}
-,"yui" : {v:"ユイ", m:{"jigokuraku" : "結", "lucky star" : "成実ゆい", "mitsuboshi colors" : "結衣", "persona 5" : "YUI", "sakuna of rice and ruin" : "ゆい", "sekirei" : "結"}}
+,"yui" : {v:"ユイ", m:{"persona 5" : "YUI", "lucky star" : "成実ゆい", "sekirei" : "結", "jigokuraku" : "結", "mitsuboshi colors" : "結衣", "sakuna of rice and ruin" : "ゆい"}}
 ,"yui hirasawa" : {v:"平沢唯"}
 ,"yui kotegawa" : {v:"小手川唯"}
 ,"yui kusano" : {v:"草野優衣(ユイ)"}
@@ -28638,15 +28877,15 @@ var chars_ejdic = {
 ,"yumeko" : {v:"夢子"}
 ,"yumeko sakurai" : {v:"桜井夢子"}
 ,"yumemi okazaki" : {v:"岡崎夢美"}
-,"yumi" : {v:"ユミ", m:{"ape escape" : "サヤカ", "senran kagura" : "雪泉"}}
+,"yumi" : {v:"ユミ", m:{"senran kagura" : "雪泉", "ape escape" : "サヤカ"}}
 ,"yumi aiba" : {v:"相葉夕美"}
 ,"yumi fukuzawa" : {v:"福沢祐巳"}
-,"yuna" : {v:"ユウナ", m:{"kuma kuma kuma bear" : "ユナ", "mega man legends" : "ユーナ", "onidere" : "鈴音由那", "sword art online" : "ユナ", "tales of" : "ユナ・アゼッタ"}}
+,"yuna" : {v:"ユウナ", m:{"sword art online" : "ユナ", "mega man legends" : "ユーナ", "tales of" : "ユナ・アゼッタ", "onidere" : "鈴音由那", "kuma kuma kuma bear" : "ユナ"}}
 ,"yuni shingyouji" : {v:"真行寺由仁(ユニ)"}
 ,"yuniko kouzuki" : {v:"上月由仁子(スカーレット・レイン)"}
 ,"yunyun" : {v:"ゆんゆん"}
-,"yura" : {v:"ゆら", m:{"azur lane" : "由良(IJN Yura)", "kantai collection" : "由良"}}
-,"yuri" : {v:"ユリ", m:{"harvest moon" : "ユーリ", "yu-gi-oh arc-v" : "ユーリ"}}
+,"yura" : {v:"ゆら", m:{"kantai collection" : "由良", "azur lane" : "由良(IJN Yura)"}}
+,"yuri" : {v:"ユリ", m:{"yu-gi-oh arc-v" : "ユーリ", "harvest moon" : "ユーリ"}}
 ,"yuri sakazaki" : {v:"ユリ・サカザキ"}
 ,"yurika misumaru" : {v:"ミスマル・ユリカ"}
 ,"yuriko nanao" : {v:"七尾百合子"}
@@ -28656,8 +28895,8 @@ var chars_ejdic = {
 ,"yuu morisawa" : {v:"森沢優"}
 ,"yuu narukami" : {v:"鳴上悠"}
 ,"yuu ohta" : {v:"太田優"}
-,"yuubari" : {v:"夕張(IJN Yūbari)", m:{"kantai collection" : "夕張"}}
-,"yuudachi" : {v:"夕立(IJN Yūdachi)", m:{"kantai collection" : "夕立"}}
+,"yuubari" : {v:"夕張", m:{"azur lane" : "夕張(IJN Yūbari)"}}
+,"yuudachi" : {v:"夕立", m:{"azur lane" : "夕立(IJN Yūdachi)"}}
 ,"yuugi hoshiguma" : {v:"星熊勇儀"}
 ,"yuugumo" : {v:"夕雲"}
 ,"yuugure" : {v:"夕暮"}
@@ -28680,7 +28919,7 @@ var chars_ejdic = {
 ,"yuzuki choco" : {v:"癒月ちょこ"}
 ,"yuzuru otonashi" : {v:"音無結弦"}
 ,"yveltal" : {v:"イベルタル"}
-,"z1" : {v:"Z1", m:{"azur lane" : "Z1(KMS Leberecht Maass)", "kantai collection" : "Z1(レーベレヒト・マース)"}}
+,"z1" : {v:"Z1", m:{"kantai collection" : "Z1(レーベレヒト・マース)", "azur lane" : "Z1(KMS Leberecht Maass)"}}
 ,"z18" : {v:"Z18(KMS Hans Lüdemann)"}
 ,"z19" : {v:"Z19(KMS Hermann Künne)"}
 ,"z20" : {v:"Z20", m:{"azur lane" : "Z20(KMS Karl Galster)"}}
@@ -28698,7 +28937,7 @@ var chars_ejdic = {
 ,"zange" : {v:"ざんげちゃん"}
 ,"zangoose" : {v:"ザングース"}
 ,"zanmu nippaku" : {v:"日白残無"}
-,"zara" : {v:"ザラ(RN Zara)", m:{"kantai collection" : "Zara(ザラ)"}}
+,"zara" : {v:"Zara(ザラ)", m:{"azur lane" : "ザラ(RN Zara)"}}
 ,"zarude" : {v:"ザルード"}
 ,"zazie rainyday" : {v:"ザジ・レイニーデイ"}
 ,"zebstrika" : {v:"ゼブライカ"}
@@ -28713,8 +28952,8 @@ var chars_ejdic = {
 ,"zoroark" : {v:"ゾロアーク"}
 ,"zorua" : {v:"ゾロア"}
 ,"zossie" : {v:"アマモ"}
-,"zuihou" : {v:"瑞鳳(IJN Zuihou)", m:{"kantai collection" : "瑞鳳"}}
-,"zuikaku" : {v:"瑞鶴(IJN Zuikaku)", m:{"kantai collection" : "瑞鶴"}}
+,"zuihou" : {v:"瑞鳳", m:{"azur lane" : "瑞鳳(IJN Zuihou)"}}
+,"zuikaku" : {v:"瑞鶴", m:{"azur lane" : "瑞鶴(IJN Zuikaku)"}}
 ,"zweilous" : {v:"ジヘッド"}
 ,"zygarde" : {v:"ジガルデ"}
 };
